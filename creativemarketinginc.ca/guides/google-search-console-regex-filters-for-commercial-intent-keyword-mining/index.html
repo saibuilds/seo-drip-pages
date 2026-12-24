@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Google Search Console Regex for Commercial Keyword Mining | Creative Marketing Inc.</title>
+<meta name="description" content="Mine commercial-intent keywords in Google Search Console using regex filters. Step-by-step patterns, Boolean logic, and Ontario-specific workflow tips.">
+<link rel="canonical" href="https://creativemarketinginc.ca/guides/google-search-console-regex-filters-for-commercial-intent-keyword-mining/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "Creative Marketing Inc.", "url": "https://creativemarketinginc.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What regex syntax does Google Search Console support?", "acceptedAnswer": {"@type": "Answer", "text": "Google Search Console uses RE2 syntax, which supports most standard regex features but excludes lookarounds and backreferences. Patterns are case-insensitive by default. Keep expressions under 4,096 characters and test them in the filter preview before applying to live data."}}, {"@type": "Question", "name": "Can I use regex to filter by location in Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add city or regional tokens like Toronto, Mississauga, Vaughan, Peel, or Durham to your query regex. Combine with a country filter for Canada to isolate local commercial intent. Remember that filters combine with AND logic, so test each layer separately."}}, {"@type": "Question", "name": "Why do my regex-filtered queries show zero results?", "acceptedAnswer": {"@type": "Answer", "text": "Search Console hides low-volume queries for privacy, and large sites may be sampled. A pattern that matches nothing may be too narrow or filtering out anonymised rows. Compare filtered totals against unfiltered totals and widen the date range before assuming the pattern is wrong."}}, {"@type": "Question", "name": "How often should I update my regex patterns?", "acceptedAnswer": {"@type": "Answer", "text": "Review patterns monthly for active campaigns and quarterly for broader SEO strategy. Seasonal shifts in Ontario, such as heating and cooling demand, can change query volume quickly. Retire patterns that no longer surface actionable commercial intent and document what works."}}, {"@type": "Question", "name": "Can regex filters improve Google Ads targeting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Export commercial query clusters from Search Console and use them to build ad groups, negative keyword lists, and landing page briefs. Aligning organic query patterns with paid search terms improves message match and can raise conversion rates for contractor campaigns."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Creative Marketing Inc.", "item": "https://creativemarketinginc.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://creativemarketinginc.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Regex Keyword Mining in Google Search Console for Commercial Intent", "item": "https://creativemarketinginc.ca/guides/google-search-console-regex-filters-for-commercial-intent-keyword-mining/"}]}]}</script>
+<style>
+:root{--bg:#f7f8fc;--ink:#0f172a;--acc:#4f46e5;--soft:rgba(79,70,229,.12);--line:#e2e6f3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;width:27%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.blk h2{margin:0 0 10px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 10px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://creativemarketinginc.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#0f172a">Creative Marketing Inc.</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#4f46e5;font-weight:700">Performance Lead Generation</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#4f46e5">Request Growth Audit</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://creativemarketinginc.ca/">Creative Marketing Inc.</a> &rsaquo; <a href="https://creativemarketinginc.ca/guides/">In-Depth Guides</a></div>
+    <h1>Regex Keyword Mining in Google Search Console for Commercial Intent</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Google Search Console regex filters let you isolate commercial-intent queries by matching patterns like service words, location terms, and high-value modifiers. In Toronto and the GTA, where competition for contractor keywords is fierce, a tight regex reduces noise from informational searches and surfaces queries that actually generate service calls or quote requests. Build patterns around verbs and nouns your buyers use, apply them to the Queries tab, and export filtered rows for clustering before you brief content or ad groups.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Isolate commercial-intent queries (e.g., &#x27;hire&#x27;, &#x27;near me&#x27;, &#x27;service&#x27;, &#x27;cost&#x27;) from informational searches so you can prioritise content, ad groups, and landing pages with realistic conversion potential.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Key Technical Spec</th><td>Google Search Console supports RE2 syntax, case-insensitive by default, with no backreferences or lookarounds. Keep patterns under 4,096 characters and test with the built-in filter preview before applying.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Common Mistake</th><td>Building one giant regex that matches everything. Over-broad patterns inflate impressions with brand or navigational queries and hide the long-tail service terms that actually drive contractor leads in Ontario.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Ontario Context</th><td>Add city and regional tokens (Toronto, Vaughan, Mississauga, Durham, Peel) to separate local commercial intent from province-wide informational traffic, then compare performance by service area.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Next Step</th><td>Export filtered queries weekly, cluster by intent and service line, then map each cluster to a landing page or ad group and monitor clicks, impressions, and CTR changes over four to six weeks.</td><td>Creative Marketing Inc.</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Regex Beats Manual Filtering for Commercial Intent</h2><p>Manual filtering in Google Search Console is slow and inconsistent. A regex filter lets you capture dozens of commercial patterns in one pass, such as service nouns (installation, repair, replacement), buyer verbs (hire, book, get a quote), and urgency modifiers (same-day, emergency). For Ontario contractors, this matters because a single landing page may target twenty or more query variations across Toronto, Peel, York, and Durham.</p><p>Regex also reduces the noise that inflates reported impressions. Informational queries like 'how much does a roof cost' can look valuable until you realise they rarely convert without a service-specific angle. By separating commercial from research intent, you can decide which pages to optimise for lead generation and which to treat as top-of-funnel content.</p><p>Start with a narrow pattern and expand only when you see gaps. Over-broad regex hides the long-tail phrases that often produce the best-qualified calls for renovation firms and trade businesses across the GTA.</p></section>
+    <section class="blk"><h2>Building Your First Commercial Intent Regex Pattern</h2><p>Google Search Console uses RE2 syntax, which means no lookarounds, no backreferences, and case-insensitive matching by default. A practical starting pattern might be: (hire|book|quote|estimate|service|repair|install|replace|near me). This captures the most common commercial modifiers without pulling in every branded search.</p><p>Test the pattern in the filter preview before applying it to the Queries tab. Watch for false positives: a query like 'how to repair a deck' contains 'repair' but is informational. You can reduce this by combining terms with anchors or excluding question words with a negative pattern in a separate filter.</p><ul><li>Use non-capturing groups like (?:hire|book|quote) to keep patterns readable.</li><li>Escape special characters if your niche uses them, such as plus signs for '24/7' services.</li><li>Keep the pattern under 4,096 characters; split into multiple filters if needed.</li><li>Apply property-level filters first, then query-level regex to reduce processing load.</li><li>Save successful patterns in a shared document so your team reuses them consistently.</li></ul></section>
+    <section class="blk"><h2>Combining Regex with Property and Page Filters</h2><p>Regex works best when layered with other Search Console filters. Apply a page filter to isolate a specific service page or directory, then add a query regex to see which commercial terms that page actually ranks for. This is especially useful for multi-service contractors in Toronto whose site covers roofing, siding, windows, and gutters under one domain.</p><p>Page-level filtering also helps you compare performance across location pages. A Vaughan page and a Mississauga page may target similar commercial queries but show very different click-through rates. By filtering each URL pattern separately, you can spot title and meta description weaknesses that suppress clicks even when impressions are healthy.</p><p>Remember that filters combine with AND logic in Search Console. If you add a country filter for Canada alongside a query regex, you will only see Canadian impressions. That is often what you want for local SEO, but double-check before drawing conclusions about international demand.</p></section>
+    <section class="blk"><h2>Mining Long-Tail Commercial Queries in Ontario Markets</h2><p>Long-tail queries are where commercial intent hides. Patterns like (cost|price|how much) combined with service nouns can surface pricing questions, while (best|top|trusted|licensed) captures comparison intent. In Ontario, adding geographic tokens such as 'GTA', 'Durham Region', or 'Peel' helps separate local buyers from province-wide researchers.</p><p>Export the filtered queries to a spreadsheet and cluster them by service line and intent stage. A query like 'emergency furnace repair Mississauga' signals immediate need, while 'furnace installation cost Toronto' suggests a planning stage. Treat these clusters differently in your content and ad strategy.</p><p>Pay attention to queries that include 'near me'. These often have high conversion rates but are hard to target with static content. Use them to inform local landing page copy and Google Business Profile posts rather than creating a separate page for every variation.</p></section>
+    <section class="blk"><h2>Avoiding Regex Pitfalls and Data Distortion</h2><p>The most common regex mistake is over-broad matching. A pattern like (a|e|i|o|u) will match almost everything and distort your data. Always test with a small date range first, then widen the period once you confirm the filter behaves as expected.</p><p>Another pitfall is ignoring branded queries. If your regex includes your company name or a competitor's, you may misread commercial demand. Add negative filters or use separate views for branded and non-branded traffic.</p><p>Google Search Console also samples data for large sites and hides low-volume queries for privacy. A regex that looks empty may simply be filtering out anonymised rows. Compare filtered totals against unfiltered totals to understand how much data you are missing.</p></section>
+    <section class="blk"><h2>Turning Regex Output into Content and Ad Group Briefs</h2><p>Filtered queries are raw material for briefs. Group them by intent: emergency, comparison, pricing, and location. Each group should map to a landing page section, a meta description, or a negative keyword list for Google Ads.</p><p>For renovation firms, a cluster like 'kitchen renovation cost Toronto' belongs on a pricing page, while 'kitchen renovators near me' belongs on a local service page. For B2B trade companies, queries containing 'wholesale', 'supplier', or 'contractor pricing' may warrant a separate page aimed at trade buyers.</p><p>Share the clustered export with your content and paid media teams. The same regex logic can inform ad group structure, ensuring that search terms and landing page headlines stay aligned across organic and paid channels.</p></section>
+    <section class="blk"><h2>Monitoring Regex Performance Over Time</h2><p>Regex filters are not set-and-forget. Save your patterns and re-run them monthly to track changes in impression volume, average position, and CTR for commercial queries. A sudden drop in impressions may indicate a ranking shift or a seasonal lull, not a regex error.</p><p>Compare year-over-year data where available. Ontario contractors often see strong seasonal patterns, such as heating queries peaking in autumn and cooling in summer. Regex filters help you separate seasonal demand from genuine growth or decline.</p><p>Document which patterns produce actionable insights and retire those that do not. Over time, your regex library becomes a reusable asset for quarterly SEO reviews and lead-generation forecasting.</p></section>
+    <section class="blk"><h2>Integrating Regex Insights with CRM and Lead Attribution</h2><p>Commercial queries are only valuable if they lead to booked jobs. Connect Search Console regex exports with your CRM to see which query clusters produce qualified leads. This closes the loop between organic visibility and revenue.</p><p>For home-service contractors, a query like 'emergency plumber Toronto' may generate many calls but few high-value jobs, while 'bathroom renovation quote' may produce fewer leads with higher average job value. Regex filtering helps you quantify these differences.</p><p>Use UTM parameters and call tracking alongside regex analysis to attribute leads accurately. Respect CASL and PIPEDA by ensuring consent records are maintained for any marketing follow-up. Review performance quarterly and adjust content and ad spend toward clusters that convert.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What regex syntax does Google Search Console support?</summary><p>Google Search Console uses RE2 syntax, which supports most standard regex features but excludes lookarounds and backreferences. Patterns are case-insensitive by default. Keep expressions under 4,096 characters and test them in the filter preview before applying to live data.</p></details>
+    <details class="fq"><summary>Can I use regex to filter by location in Ontario?</summary><p>Yes. Add city or regional tokens like Toronto, Mississauga, Vaughan, Peel, or Durham to your query regex. Combine with a country filter for Canada to isolate local commercial intent. Remember that filters combine with AND logic, so test each layer separately.</p></details>
+    <details class="fq"><summary>Why do my regex-filtered queries show zero results?</summary><p>Search Console hides low-volume queries for privacy, and large sites may be sampled. A pattern that matches nothing may be too narrow or filtering out anonymised rows. Compare filtered totals against unfiltered totals and widen the date range before assuming the pattern is wrong.</p></details>
+    <details class="fq"><summary>How often should I update my regex patterns?</summary><p>Review patterns monthly for active campaigns and quarterly for broader SEO strategy. Seasonal shifts in Ontario, such as heating and cooling demand, can change query volume quickly. Retire patterns that no longer surface actionable commercial intent and document what works.</p></details>
+    <details class="fq"><summary>Can regex filters improve Google Ads targeting?</summary><p>Yes. Export commercial query clusters from Search Console and use them to build ad groups, negative keyword lists, and landing page briefs. Aligning organic query patterns with paid search terms improves message match and can raise conversion rates for contractor campaigns.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Virtual Consult Quiz</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Growth Priority</h3>
+      <button type="button" class="qopt" data-v="Meta & Google Paid Funnel Scaling"><span>A</span><strong>Meta & Google Paid Funnel Scaling</strong></button>
+      <button type="button" class="qopt" data-v="Local SEO & AI Overview Authority"><span>B</span><strong>Local SEO & AI Overview Authority</strong></button>
+      <button type="button" class="qopt" data-v="Tracking, CAPI & CRM Automation"><span>C</span><strong>Tracking, CAPI & CRM Automation</strong></button>
+      <button type="button" class="qopt" data-v="Full Multi-Channel Growth Audit"><span>D</span><strong>Full Multi-Channel Growth Audit</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Contact Details</h3>
+      <div class="fld"><label for="vName">Full Name</label><input id="vName" placeholder="Your name" required></div>
+      <div class="fld"><label for="vPhone">Mobile Number</label><input id="vPhone" type="tel" placeholder="(647) 555-0199" required></div>
+      <button type="button" class="btn" id="vNext">Continue To Step 3 &rarr;</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Consultation Format &amp; City</h3>
+      <div class="fld"><label for="vMode">Preferred Format</label><select id="vMode"><option>Virtual Review (Fastest)</option><option>On-Site / Phone Follow-Up</option></select></div>
+      <div class="fld"><label for="vAddr">City / Postal Area</label><input id="vAddr" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="vSend">Request My Review &rarr;</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Confirmed</h3>
+      <p style="font-size:14px;color:#475569;margin:0">Thank you. Our Ontario specialist desk has received your details and will follow up promptly.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 Creative Marketing Inc. &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var st={source:'guides/google-search-console-regex-filters-for-commercial-intent-keyword-mining',domain:'creativemarketinginc.ca',pick:''};
+  function go(n){document.querySelectorAll('.st').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===String(n));});}
+  document.querySelectorAll('.qopt').forEach(function(b){b.addEventListener('click',function(){st.pick=b.getAttribute('data-v');go(2);});});
+  document.getElementById('vNext').addEventListener('click',function(){
+    var n=document.getElementById('vName').value.trim(),ph=document.getElementById('vPhone').value.trim();
+    if(!n||ph.replace(/\D/g,'').length<7){alert('Please enter your name and mobile number.');return;}
+    st.name=n;st.phone=ph;
+    try{navigator.sendBeacon('/api/lead',new Blob([JSON.stringify({...st,stage:'q2'})],{type:'application/json'}));}catch(e){}
+    go(3);
+  });
+  document.getElementById('vSend').addEventListener('click',async function(){
+    st.mode=document.getElementById('vMode').value;st.address=document.getElementById('vAddr').value.trim();
+    try{await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...st,stage:'complete'})});}catch(e){}
+    go(4);
+  });
+})();
+</script>
+</body></html>

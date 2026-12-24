@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Edge Caching &amp; WebP Optimization for Canadian Landing Pages | Creative Marketing Inc.</title>
+<meta name="description" content="Edge caching and WebP image optimization cut landing page load times for Ontario contractors. Learn CDN rules, cache headers, image transforms, and testing for fast pages.">
+<link rel="canonical" href="https://creativemarketinginc.ca/guides/edge-caching-and-image-webp-optimization-for-fast-canadian-landing-pages/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "Creative Marketing Inc.", "url": "https://creativemarketinginc.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does edge caching actually improve Google Ads landing page experience?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google Ads landing page experience factors consider load speed, and Google's Core Web Vitals data feeds both Ads quality signals and SEO rankings. Faster responses from a Toronto-area edge node reduce bounce and improve conversion rate, which in turn lowers cost per lead. Measure TTFB and LCP from a Canadian test location before and after enabling edge caching so the improvement is provable."}}, {"@type": "Question", "name": "Which image format wins for renovation before-and-after galleries on the web?", "acceptedAnswer": {"@type": "Answer", "text": "WebP usually wins for photographic galleries because it compresses 25-40% smaller than JPEG at equivalent quality. For illustrations, logos, and flat graphics use SVG where practical. Pair WebP with explicit width and height attributes and responsive srcset sizes so mobile visitors in Ontario do not download desktop-sized files. Always keep a JPEG fallback for legacy browsers."}}, {"@type": "Question", "name": "What cache headers should I set on HTML landing pages?", "acceptedAnswer": {"@type": "Answer", "text": "Use a short max-age such as 300 seconds combined with stale-while-revalidate so visitors get instant cached responses while the CDN refreshes from origin. Avoid no-store on marketing pages because it disables caching entirely. For hashed static assets use max-age=31536000 with immutable. Keep personal or form-success routes out of the cache and document the rules."}}, {"@type": "Question", "name": "How do I stop UTM parameters from causing cache misses on paid campaigns?", "acceptedAnswer": {"@type": "Answer", "text": "Configure your CDN to cache on the URL path and a whitelist of meaningful query parameters rather than every query string. Strip or ignore UTM parameters at the edge for cache keying, or rewrite them into headers for analytics before caching. This keeps one cache entry per landing page even when dozens of ad variations append different tracking parameters."}}, {"@type": "Question", "name": "Are edge caching and WebP enough, or do I also need server-side analytics?", "acceptedAnswer": {"@type": "Answer", "text": "They solve different problems. Edge caching and WebP reduce byte weight and latency, which improves Core Web Vitals. Server-side analytics handles attribution when browser-based tracking is blocked by ad blockers or privacy tools. For Ontario contractors running Google Ads and Meta Ads, combine both: fast pages for conversion, and server-side tracking so lead attribution remains accurate."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Creative Marketing Inc.", "item": "https://creativemarketinginc.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://creativemarketinginc.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How Edge Caching and WebP Images Make Canadian Landing Pages Load Faster", "item": "https://creativemarketinginc.ca/guides/edge-caching-and-image-webp-optimization-for-fast-canadian-landing-pages/"}]}]}</script>
+<style>
+:root{--bg:#f7f8fc;--ink:#0f172a;--acc:#4f46e5;--soft:rgba(79,70,229,.12);--line:#e2e6f3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;width:27%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.blk h2{margin:0 0 10px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 10px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://creativemarketinginc.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#0f172a">Creative Marketing Inc.</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#4f46e5;font-weight:700">Performance Lead Generation</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#4f46e5">Request Growth Audit</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://creativemarketinginc.ca/">Creative Marketing Inc.</a> &rsaquo; <a href="https://creativemarketinginc.ca/guides/">In-Depth Guides</a></div>
+    <h1>How Edge Caching and WebP Images Make Canadian Landing Pages Load Faster</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Edge caching stores your landing page HTML, assets, and images on CDN servers close to visitors, while WebP compression reduces image file sizes by 25-40% versus JPEG at equivalent visual quality. For Toronto and GTA contractors, combining both means a click from a Vaughan or Mississauga homeowner gets a near-instant response from a nearby edge node rather than a round-trip to a distant origin server. This directly improves Core Web Vitals, lowers bounce rates on Google Ads traffic, and strengthens local SEO signals across Ontario.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Speeding up landing pages for Ontario home-service and renovation campaigns by caching HTML and assets at CDN edges near Toronto, Ottawa, and southern Ontario visitors.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Key Technical Spec</th><td>Cache-Control max-age of 31536000 for static assets, must-revalidate for HTML, stale-while-revalidate for origin resilience; WebP quality 75-85 with progressive JPEG fallback via picture element.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Common Mistake</th><td>Caching personalized or geo-targeted landing pages at the edge without varying on cookies or query strings, causing one visitor&#x27;s CRM form state or promo to leak to another.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Ontario Context</th><td>CN2 and peering nodes in Toronto and Mississauga handle most GTA traffic; rural Ontario clicks from Sudbury or Thunder Bay benefit most from edge caching since origin latency is highest.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Next Step</th><td>Audit your largest landing page assets in PageSpeed Insights, set cache headers at the CDN, convert hero and gallery images to WebP, then retest with WebPageTest from Toronto.</td><td>Creative Marketing Inc.</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>How Edge Caching Works for Canadian Landing Pages</h2><p>Edge caching places copies of your landing page HTML, CSS, JavaScript, fonts, and images on servers distributed geographically so that a visitor in Mississauga or Hamilton is served from a Toronto-area point of presence rather than your origin server in another region. When a request arrives, the CDN checks whether a fresh cached copy exists; if so, it responds in milliseconds. If not, it fetches from origin, caches the response, and serves it. For contractors running Google Ads or Local Services Ads across the GTA, this reduces time-to-first-byte dramatically.</p><p>Configure your CDN with a sensible cache hierarchy. Static assets such as images, fonts, and versioned JavaScript files can use a long max-age with immutable directives because their filenames change when content changes. HTML pages need shorter TTLs or stale-while-revalidate so content updates propagate quickly. Vary caching on host, path, and selected query parameters to prevent one campaign's tracking parameters from polluting another's cache entry.</p><p>Watch for origin shielding: enabling a shield node between edge and origin cuts origin load and keeps your hosting costs predictable during a paid-media spike. For Ontario renovation companies running seasonal campaigns, this protects your server during a spring rush of quote requests.</p></section>
+    <section class="blk"><h2>WebP Image Optimization Basics and Browser Support</h2><p>WebP is an image format developed by Google that supports both lossy and lossless compression plus transparency. At comparable visual quality, WebP files are typically 25-40% smaller than JPEG and 25-35% smaller than PNG, according to Google's own benchmarks. Modern browsers including Chrome, Firefox, Safari, and Edge support WebP broadly, so serving it as the default with a fallback is straightforward using the picture element or Accept header negotiation.</p><p>For landing pages, the biggest wins come from hero images, before-and-after renovation galleries, and testimonial headshots. Convert these to WebP at quality settings between 75 and 85; above 85 you gain little visual fidelity but lose much of the compression advantage. Strip EXIF metadata, set explicit width and height attributes to prevent layout shift, and generate responsive srcset variants so a mobile visitor in Kitchener downloads a 640-pixel version rather than a 2400-pixel original.</p><p>Keep the fallback path honest: a JPEG or PNG alternative inside the picture element ensures older Safari versions on legacy iOS devices still render. Test with real Android and iPhone hardware rather than emulators, since Ontario contractors often have clients on mixed device generations.</p></section>
+    <section class="blk"><h2>Cache Headers and CDN Rules That Prevent Stale Content</h2><p>Cache headers are the contract between your origin and the CDN or browser. For CSS, JavaScript, and fonts with content hashes in their filenames, set Cache-Control to public, max-age=31536000, immutable. For HTML landing pages, use a shorter TTL such as 300 seconds combined with stale-while-revalidate=86400 so visitors see fast responses while the CDN refreshes in the background. Avoid no-store on pages you want cached, and avoid no-cache unless you truly need revalidation on every hit.</p><p>CDN-level rules override origin headers when they conflict, so document which layer owns which directive. A common failure: the origin sets a sensible max-age, but a CDN page rule accidentally sets bypass cache for all HTML, defeating the optimization entirely. Audit those rules after any campaign launch or site migration, particularly when a Toronto marketing team hands the account to a new developer.</p><p>For lead forms that render state based on a session cookie, either bypass the edge for those routes or use a separate subdomain for form handling. Caching a personalized thank-you page can leak one prospect's details to another, which becomes a PIPEDA concern as well as a user-experience defect.</p></section>
+    <section class="blk"><h2>Sequencing Edge Caching and Image Optimization Together</h2><p>Order matters. Start by identifying the largest byte contributors on your landing page using Lighthouse or WebPageTest, then convert those images to WebP before finalizing CDN caching rules. If you cache first and recompress afterwards, you may be serving stale oversized assets from edge nodes until TTLs expire, which wastes hours of campaign traffic on slow pages.</p><ul><li>Audit current assets and record baseline LCP and total page weight from a Toronto test node.</li><li>Generate WebP variants with responsive srcset and explicit dimensions, keeping JPEG fallbacks.</li><li>Implement CDN cache rules for static and HTML assets, then purge the full edge cache once.</li><li>Run a second WebPageTest pass from Toronto and Ottawa to confirm LCP improved without regressions.</li><li>Monitor origin hit ratio for the first week; a sudden drop signals a misconfigured rule.</li></ul><p>Enable Brotli compression at the CDN for text assets and let it run alongside WebP delivery. Brotli and WebP solve different problems—text versus image bytes—so they complement each other without overlap.</p></section>
+    <section class="blk"><h2>Measuring Real Performance on Canadian Connections</h2><p>Lab tests tell you half the story; field data tells you the rest. Google's Chrome User Experience Report (CrUX) measures Core Web Vitals on real devices in Ontario and across Canada, and it is the dataset Google's ranking systems use. Compare your CrUX LCP against the 2.5-second threshold; if origin latency pushes your Greater Toronto traffic past that number, edge caching is often the fastest fix available.</p><p>Run WebPageTest from the Toronto Dulles and Ottawa nodes to check TTFB and LCP under throttled Moto G profiles, which mirror many contractor-client devices. Also test with cable and 4G profiles separately—rural Ontario visitors on LTE in Renfrew or Lambton often have higher latency to North American CDN edges than downtown Toronto users, so the edge placement strategy should account for that tail.</p><p>Track origin request counts before and after cache enablement. A healthy static-asset hit ratio often exceeds 90%; if yours sits near 50%, you likely have cookies or query strings defeating cache keys. Fixing that single issue can cut TTFB by hundreds of milliseconds on paid campaigns.</p></section>
+    <section class="blk"><h2>Edge Caching and Canadian Privacy Compliance</h2><p>Edge caching is usually a performance topic, but it has a compliance dimension that matters under PIPEDA and Ontario's private-sector privacy rules. Personal information such as form submissions, contact details, and session identifiers must not be cached at edge nodes accessible to other users. Configure your CDN to bypass cache for POST responses and any route that echoes user-specific data, and ensure your cache keys vary on session cookies where personalization is intentional.</p><p>Review your CDN provider's data residency notes. Many global providers offer Canadian points of presence and Canadian storage options, but data residency policies vary. For lead forms processed by a Toronto CRM integration, confirm that form submissions travel over TLS to your CRM endpoint directly and are never written to edge cache. Log access controls should also be audited, since cached customer information in edge logs is still personal information under PIPEDA.</p><p>Document caching and image pipeline decisions in your agency's compliance notes so future developers understand the rationale. A short README listing which routes are cached, which bypass, and why is enough to prevent accidental leakage during a future migration.</p></section>
+    <section class="blk"><h2>Troubleshooting Common Edge and WebP Failures</h2><p>Several issues recur when marketing teams optimize landing pages. One is mismatched cache keys where a UTM parameter changes per campaign, causing the CDN to cache a fresh copy for every click; fix by stripping irrelevant parameters in the CDN rule or in the origin rewrite. Another is stale HTML after a content update, which usually means a purge was missed—automate purge-on-deploy through your CI pipeline or CMS webhook.</p><p>WebP troubleshooting usually surfaces as broken images on older Safari or in email clients. Safari versions before 14 lack WebP support, so the picture element fallback is essential. On the CDN side, some image transformation services need explicit enablement and may not handle very large originals gracefully; cap upload size and pre-generate responsive variants at build time if transformations prove slow.</p><p>Another trap: HTTP/2 or HTTP/3 misconfiguration after moving to a new CDN can nullify the caching gains. Verify protocol support with a quick online check and confirm TLS certificates cover the apex and all subdomains used on landing pages. A failed certificate handshake can make caching irrelevant because every visitor pays a penalty at the handshake stage.</p></section>
+    <section class="blk"><h2>A Pragmatic Rollout for Ontario Contractors</h2><p>Roll out edge caching and WebP in stages rather than all at once. Start with a single high-traffic landing page—often a Google Ads destination for Toronto bathroom or basement renovation campaigns—and measure before and after. Keep a rollback path via DNS or CDN configuration so a rule change can be reverted quickly if a campaign day goes sideways.</p><p>Next, convert image assets across your top five pages, standardizing on WebP with JPEG fallback and explicit dimensions. This often takes a couple of hours with a proper build step and immediately benefits both mobile and desktop visitors. Then extend CDN cache rules to the full site, using tag-based purges so content editors can push updates without manual intervention.</p><p>Finally, schedule a quarterly review of CrUX scores, cache hit ratio, and image payloads. Ontario SEO competition among home-service contractors is dense, so landing page speed is rarely a one-time project—it is a maintained advantage. Book a consultation with the agency when you are ready to formalize the pipeline and align it with your CRM lead automation.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>Does edge caching actually improve Google Ads landing page experience?</summary><p>Yes. Google Ads landing page experience factors consider load speed, and Google&#x27;s Core Web Vitals data feeds both Ads quality signals and SEO rankings. Faster responses from a Toronto-area edge node reduce bounce and improve conversion rate, which in turn lowers cost per lead. Measure TTFB and LCP from a Canadian test location before and after enabling edge caching so the improvement is provable.</p></details>
+    <details class="fq"><summary>Which image format wins for renovation before-and-after galleries on the web?</summary><p>WebP usually wins for photographic galleries because it compresses 25-40% smaller than JPEG at equivalent quality. For illustrations, logos, and flat graphics use SVG where practical. Pair WebP with explicit width and height attributes and responsive srcset sizes so mobile visitors in Ontario do not download desktop-sized files. Always keep a JPEG fallback for legacy browsers.</p></details>
+    <details class="fq"><summary>What cache headers should I set on HTML landing pages?</summary><p>Use a short max-age such as 300 seconds combined with stale-while-revalidate so visitors get instant cached responses while the CDN refreshes from origin. Avoid no-store on marketing pages because it disables caching entirely. For hashed static assets use max-age=31536000 with immutable. Keep personal or form-success routes out of the cache and document the rules.</p></details>
+    <details class="fq"><summary>How do I stop UTM parameters from causing cache misses on paid campaigns?</summary><p>Configure your CDN to cache on the URL path and a whitelist of meaningful query parameters rather than every query string. Strip or ignore UTM parameters at the edge for cache keying, or rewrite them into headers for analytics before caching. This keeps one cache entry per landing page even when dozens of ad variations append different tracking parameters.</p></details>
+    <details class="fq"><summary>Are edge caching and WebP enough, or do I also need server-side analytics?</summary><p>They solve different problems. Edge caching and WebP reduce byte weight and latency, which improves Core Web Vitals. Server-side analytics handles attribution when browser-based tracking is blocked by ad blockers or privacy tools. For Ontario contractors running Google Ads and Meta Ads, combine both: fast pages for conversion, and server-side tracking so lead attribution remains accurate.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Virtual Consult Quiz</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Growth Priority</h3>
+      <button type="button" class="qopt" data-v="Meta & Google Paid Funnel Scaling"><span>A</span><strong>Meta & Google Paid Funnel Scaling</strong></button>
+      <button type="button" class="qopt" data-v="Local SEO & AI Overview Authority"><span>B</span><strong>Local SEO & AI Overview Authority</strong></button>
+      <button type="button" class="qopt" data-v="Tracking, CAPI & CRM Automation"><span>C</span><strong>Tracking, CAPI & CRM Automation</strong></button>
+      <button type="button" class="qopt" data-v="Full Multi-Channel Growth Audit"><span>D</span><strong>Full Multi-Channel Growth Audit</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Contact Details</h3>
+      <div class="fld"><label for="vName">Full Name</label><input id="vName" placeholder="Your name" required></div>
+      <div class="fld"><label for="vPhone">Mobile Number</label><input id="vPhone" type="tel" placeholder="(647) 555-0199" required></div>
+      <button type="button" class="btn" id="vNext">Continue To Step 3 &rarr;</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Consultation Format &amp; City</h3>
+      <div class="fld"><label for="vMode">Preferred Format</label><select id="vMode"><option>Virtual Review (Fastest)</option><option>On-Site / Phone Follow-Up</option></select></div>
+      <div class="fld"><label for="vAddr">City / Postal Area</label><input id="vAddr" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="vSend">Request My Review &rarr;</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Confirmed</h3>
+      <p style="font-size:14px;color:#475569;margin:0">Thank you. Our Ontario specialist desk has received your details and will follow up promptly.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 Creative Marketing Inc. &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var st={source:'guides/edge-caching-and-image-webp-optimization-for-fast-canadian-landing-pages',domain:'creativemarketinginc.ca',pick:''};
+  function go(n){document.querySelectorAll('.st').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===String(n));});}
+  document.querySelectorAll('.qopt').forEach(function(b){b.addEventListener('click',function(){st.pick=b.getAttribute('data-v');go(2);});});
+  document.getElementById('vNext').addEventListener('click',function(){
+    var n=document.getElementById('vName').value.trim(),ph=document.getElementById('vPhone').value.trim();
+    if(!n||ph.replace(/\D/g,'').length<7){alert('Please enter your name and mobile number.');return;}
+    st.name=n;st.phone=ph;
+    try{navigator.sendBeacon('/api/lead',new Blob([JSON.stringify({...st,stage:'q2'})],{type:'application/json'}));}catch(e){}
+    go(3);
+  });
+  document.getElementById('vSend').addEventListener('click',async function(){
+    st.mode=document.getElementById('vMode').value;st.address=document.getElementById('vAddr').value.trim();
+    try{await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...st,stage:'complete'})});}catch(e){}
+    go(4);
+  });
+})();
+</script>
+</body></html>

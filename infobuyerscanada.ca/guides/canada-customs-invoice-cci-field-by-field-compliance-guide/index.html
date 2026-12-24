@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Canada Customs Invoice (CCI) Field-by-Field Compliance Guide | InfoBuyers Canada</title>
+<meta name="description" content="Field-by-field walkthrough of the Canada Customs Invoice for Ontario importers: vendor details, currency, Incoterms, HS codes, valuation and common CBSA rejection triggers.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/canada-customs-invoice-cci-field-by-field-compliance-guide/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who prepares the Canada Customs Invoice?", "acceptedAnswer": {"@type": "Answer", "text": "The vendor or exporter normally prepares the CCI because it contains vendor, value and origin details. The importer reviews it for accuracy before the customs broker transmits the release. If your supplier cannot complete the form, your broker or procurement desk can help assemble it, but the vendor must confirm the underlying facts."}}, {"@type": "Question", "name": "Is the CCI required for every shipment to Canada?", "acceptedAnswer": {"@type": "Answer", "text": "No. CBSA generally requires the CCI for commercial shipments above the low-value threshold and for goods subject to special measures. Lower-value shipments may clear with a commercial invoice instead. Check the current CBSA guidance for the threshold and any commodity-specific requirements before you assume an exemption."}}, {"@type": "Question", "name": "What Incoterm should appear on the CCI?", "acceptedAnswer": {"@type": "Answer", "text": "Show the exact Incoterm and named place, such as FOB Shanghai or DDP Toronto. The term determines whether freight and insurance are included in the invoice price or must be added for valuation. Keep the CCI and commercial invoice aligned so the broker does not have to interpret the term."}}, {"@type": "Question", "name": "Can a CCI be corrected after the goods arrive?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but corrections should be made promptly and through your customs broker. CBSA may request supporting documents before accepting an amended declaration. Correcting a value or origin error after release may affect duty, taxes and any post-audit assessment, so accurate documentation at the outset is always preferable."}}, {"@type": "Question", "name": "How does the CCI relate to CUSMA origin claims?", "acceptedAnswer": {"@type": "Answer", "text": "The CCI records the country of origin, while a CUSMA claim requires a valid certification of origin. The two must agree. If the CCI states a different origin than the certification, your preferential tariff claim may be denied. Keep the certification, invoice and CCI together in your import file."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Completing the Canada Customs Invoice Without Errors", "item": "https://infobuyerscanada.ca/guides/canada-customs-invoice-cci-field-by-field-compliance-guide/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Completing the Canada Customs Invoice Without Errors</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>The Canada Customs Invoice (CCI) is the CBSA&#x27;s required commercial document for most imports valued above the low-value threshold, and it must be completed by the exporter or vendor before the shipment leaves the factory. Accuracy across vendor identification, currency, Incoterms, HS classification, country of origin and valuation method determines whether your Toronto or GTA clearance brokers can release the goods without a rejected entry, exchange-rate dispute or post-audit adjustment.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Required commercial documentation for CBSA clearance on dutiable goods above the low-value shipment threshold, prepared by the foreign vendor.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>CBSA Form 2400 (CCI) fields must match the commercial invoice, bill of lading and packing list exactly, including currency and Incoterms.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Declaring FOB or EXW values without adding freight and insurance to the transaction value for Duty Paid (DDP) calculations.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>GTA importers clearing through Pearson, Toronto harbour or Fort Erie often face same-day release pressure, so one missing field triggers demurrage.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Request a supplier template audit and pre-clearance checklist before your next production order ships from Asia or the US.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why the CCI Exists and When CBSA Requires It</h2><p>The Canada Customs Invoice is CBSA Form 2400, a standardized document that gives customs officers the information they need to assess duty, taxes and compliance without opening every carton. It is generally required for commercial importations valued above the low-value shipment thresholds and for most goods subject to anti-dumping duties, excise tax or special import measures. A properly prepared CCI is not optional paperwork; it is the evidentiary basis for the valuation and origin declarations on your release request.</p><p>For importers in Ontario, the practical trigger is the release package your customs broker submits. Whether you clear through a bonded warehouse in Mississauga, an air cargo facility at Pearson, or the Fort Erie land border, CBSA can reject an entry when the CCI is missing, unsigned or inconsistent with the commercial invoice. A rejected entry means delayed release, storage charges and possible examination fees. Starting with a clean CCI is cheaper than correcting one after arrival.</p><p>Note that the CCI does not replace your commercial invoice, packing list or certificate of origin. It supplements them. The fields must cross-reference the same shipment so that an officer can reconcile values, quantities and country of origin without asking your broker for clarification.</p></section>
+    <section class="blk"><h2>Vendor and Consignee Fields: Getting the Parties Right</h2><p>Field 1 identifies the vendor, which is the party selling the goods to the importer. This is not always the manufacturer. If you buy through a trading company in Hong Kong or a consolidator in Shenzhen, the vendor is the trading company on the commercial invoice, while the manufacturer may appear in the description or on a separate certificate. Many Ontario importers confuse these parties and create mismatches with their purchase order, which CBSA treats as a documentation error.</p><p>Field 2 identifies the consignee, which is the party receiving the goods in Canada. For a Toronto e-commerce brand importing into a third-party fulfilment centre, the consignee should match the importer of record on the release request. Where the importer of record differs from the physical recipient, the relationship must be clear from the documents; otherwise CBSA may question whether the declared value reflects the actual sale.</p><p>The seller and consignee addresses must be complete, not abbreviated to a city or country. A vendor address missing a province or postal code can slow validation in the CBSA CARM system, especially when the importer uses a customs broker transmitting through EDI. Provide bilingual labels where the vendor's document is being generated for a Canadian buyer, and keep the legal entity name consistent with the invoice and bill of lading.</p></section>
+    <section class="blk"><h2>Goods Description, HS Codes and Country of Origin</h2><p>Field 6 asks for a full description of the goods and their quantity. Customs officers use this field to verify that the goods match the HS classification and the permitted entry. Write specific descriptions that include material, function, model or SKU, and packaging unit. Avoid vague entries like "parts" or "samples" because they invite examination and delay. For mixed shipments, list each commodity line separately with its own quantity, unit value and origin.</p><p>The HS classification and country of origin are critical for duty and trade agreement treatment. Under CUSMA, an Ontario importer may claim preferential tariff treatment only when the origin is supported by a valid certification of origin. The CCI's country-of-origin field must match that certification. Misstating origin on the CCI can void your preferential claim and create penalties during a post-verification audit.</p><p>For regulated goods such as electrical products sold in Canada, the description should align with the Canadian Electrical Code requirements and the certification marks on the product. CSA, cETL or ULC marks may be requested during clearance or inspection. If the CCI describes a product category that requires certification, be ready to show the certificate or the supplier's declaration. Bilingual labelling requirements for consumer goods should also be reflected in the description where relevant.</p></section>
+    <section class="blk"><h2>Currency, Incoterms and Valuation Method</h2><p>Field 7 states the currency of the vendor's invoice. Field 9 or the transportation section identifies the Incoterms, such as FOB, CIF or DDP. These two fields are frequently inconsistent. A vendor may invoice in US dollars but quote FOB Shenzhen, while the freight is arranged separately. The CCI must make clear which costs are included in the invoice value and which are added for customs valuation.</p><p>CBSA values goods using the transaction value method, which generally includes the price paid or payable plus adjustments such as packing costs, selling commissions, royalties and the cost of transportation and insurance to the place of direct shipment to Canada. Where the vendor quotes FOB, the international freight and insurance are usually added to arrive at the value for duty. Where the vendor quotes DDP, the freight is already inside the invoice price and should not be added again. Double-counting freight is a common error.</p><p>Currency conversion matters too. CBSA publishes exchange rates for customs purposes, and the applicable rate depends on the date the goods are released. A CCI prepared weeks before shipment may need the rate verified at entry. Your customs broker typically applies the CBSA rate; your responsibility is to ensure the invoice currency is clearly stated and the values are not rounded arbitrarily.</p></section>
+    <section class="blk"><h2>Freight, Insurance and Other Additions to Value</h2><p>The CCI must show the terms of delivery and any charges not included in the invoice price. If a Toronto importer buys on EXW terms, the buyer arranges the entire movement; those costs may form part of the value for duty depending on the place of direct shipment. If the vendor includes inland freight to a port, the treatment differs from international ocean or air freight. Documenting the allocation avoids disagreements during an audit.</p><p>Insurance can be a small line item with a large compliance impact. When the vendor arranges insurance as part of a CIF or CIP sale, it is included in the invoice value. When the buyer arranges insurance separately, the premium may need to be added to the transaction value if it relates to the transportation of the goods to Canada. The CCI should state whether insurance is included or excluded, and the commercial invoice should show the same treatment.</p><ul><li>State the exact Incoterm and named place, not just the three-letter code.</li><li>Show separately any freight, insurance, packing or commission charges not included in the invoice price.</li><li>Keep the CCI and commercial invoice treatment identical so the broker does not guess.</li><li>Retain the freight forwarder's invoice and insurance certificate for post-audit support.</li></ul></section>
+    <section class="blk"><h2>Supplier Vetting and Inspection Before the CCI Is Issued</h2><p>Most CCI errors originate before the document is drafted. A supplier that cannot produce a consistent commercial invoice, packing list and certificate of origin will likely produce an inconsistent CCI. Vetting the factory or trading company includes reviewing sample documents, confirming the legal entity name and address, and verifying that they understand Canadian documentation requirements. Ontario importers sourcing from new factories should request a sample document set and compare it against CBSA guidance before placing a production order.</p><p>Quality inspection and pre-shipment inspection (PSI) reduce risk when the CCI and invoice quantities must match the actual goods. A pre-shipment inspection using AQL sampling confirms quantity, carton markings and product compliance before the shipment leaves the factory. If the inspection finds shortfalls, the invoice and CCI must be corrected before the goods move; otherwise the declared value and quantity will not match the physical shipment.</p><p>For multi-quote procurement, a procurement desk can consolidate vendor documents and flag discrepancies early. That is especially useful for e-commerce brands shipping mixed SKUs where each line needs its own HS code, origin and value. A practical routine is to require a draft CCI and commercial invoice with every purchase order confirmation, then compare them against the packing list before booking freight.</p></section>
+    <section class="blk"><h2>CBSA CARM, Broker Handoff and Release Sequencing</h2><p>Under CBSA CARM, importers and brokers transmit release and accounting data electronically. The CCI is the source document behind those data elements. When the broker transmits the entry, mismatches between the CCI and the invoice can trigger a system flag, and the broker may need to contact the vendor or importer for clarification. In the GTA, where many shipments are cleared on arrival at Pearson or the Toronto harbour, a delay of a few hours can mean missed pickup windows and demurrage.</p><p>Sequencing matters. The vendor should issue the CCI and commercial invoice before the freight forwarder issues the bill of lading, and the packing list should be finalized before the container is sealed. The importer or broker then reconciles all three documents before transmission. Where a shipment is consolidated, each house shipment needs its own accurate documentation and the master bill must align with the house details.</p><p>For post-release audits, retain the CCI, commercial invoice, packing list, certificate of origin, freight and insurance invoices, and any inspection reports for the required retention period. CBSA can request these documents and compare them to the declaration. An Ontario importer with organized files can respond quickly; one relying on supplier emails will struggle to reconstruct the valuation.</p></section>
+    <section class="blk"><h2>Fixing Common CCI Errors and Building a Repeatable Process</h2><p>The most frequent CCI errors are mismatched currency, missing Incoterms, incomplete vendor addresses, vague goods descriptions and double-counted freight. A practical correction routine is to compare the CCI against the commercial invoice line by line, then against the bill of lading and packing list. Any field that cannot be reconciled should be corrected by the vendor before release, not explained later to a customs officer.</p><p>Build a standard supplier document pack: commercial invoice template with required fields, packing list template, origin declaration and CCI template with instructions. For Canadian importers, adding bilingual field labels and examples of Incoterms helps factories in Asia, the US and Europe complete the form correctly. A pre-clearance checklist signed by the vendor and reviewed by your procurement desk catches most problems before the freight is booked.</p><p>Where compliance-sensitive goods are involved, confirm that product certifications, bilingual labelling and any special import measures are addressed before the CCI is finalized. A supplier that resists accurate documentation is a risk to your customs record. If you are onboarding a new vendor or preparing a mixed container for Ontario distribution, book a consultation to review your document pack and release sequence before the next order ships.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>Who prepares the Canada Customs Invoice?</summary><p>The vendor or exporter normally prepares the CCI because it contains vendor, value and origin details. The importer reviews it for accuracy before the customs broker transmits the release. If your supplier cannot complete the form, your broker or procurement desk can help assemble it, but the vendor must confirm the underlying facts.</p></details>
+    <details class="fq"><summary>Is the CCI required for every shipment to Canada?</summary><p>No. CBSA generally requires the CCI for commercial shipments above the low-value threshold and for goods subject to special measures. Lower-value shipments may clear with a commercial invoice instead. Check the current CBSA guidance for the threshold and any commodity-specific requirements before you assume an exemption.</p></details>
+    <details class="fq"><summary>What Incoterm should appear on the CCI?</summary><p>Show the exact Incoterm and named place, such as FOB Shanghai or DDP Toronto. The term determines whether freight and insurance are included in the invoice price or must be added for valuation. Keep the CCI and commercial invoice aligned so the broker does not have to interpret the term.</p></details>
+    <details class="fq"><summary>Can a CCI be corrected after the goods arrive?</summary><p>Yes, but corrections should be made promptly and through your customs broker. CBSA may request supporting documents before accepting an amended declaration. Correcting a value or origin error after release may affect duty, taxes and any post-audit assessment, so accurate documentation at the outset is always preferable.</p></details>
+    <details class="fq"><summary>How does the CCI relate to CUSMA origin claims?</summary><p>The CCI records the country of origin, while a CUSMA claim requires a valid certification of origin. The two must agree. If the CCI states a different origin than the certification, your preferential tariff claim may be denied. Keep the certification, invoice and CCI together in your import file.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

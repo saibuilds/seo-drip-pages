@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:20:00",
+  "updated_at": "2026-12-24T01:55:00",
   "pages": [
     {
       "site": "cabinetspray.ca",
@@ -2707,6 +2707,46 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/301-redirect-mapping-during-domain-rebrands-without-losing-seo-traffic/",
+      "url": "https://creativemarketinginc.ca/guides/301-redirect-mapping-during-domain-rebrands-without-losing-seo-traffic/",
+      "title": "301 Redirect Mapping for Domain Rebrands: Keep SEO Traffic | Creative Marketing Inc.",
+      "description": "Learn how to build a 301 redirect map during a domain rebrand so you keep rankings and traffic. Step-by-step process for Ontario and Canadian businesses.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/a-b-testing-headline-and-cta-hypotheses-on-low-traffic-local-sites/",
+      "url": "https://creativemarketinginc.ca/guides/a-b-testing-headline-and-cta-hypotheses-on-low-traffic-local-sites/",
+      "title": "A/B Testing Headlines & CTAs on Low-Traffic Local Sites | Creative Marketing Inc.",
+      "description": "Learn how to structure headline and CTA A/B tests on low-traffic local service pages in Ontario using sequential testing, call tracking, and lead quality signals.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/above-the-fold-trust-signals-for-toronto-contractor-landing-pages/",
+      "url": "https://creativemarketinginc.ca/guides/above-the-fold-trust-signals-for-toronto-contractor-landing-pages/",
+      "title": "Above-the-Fold Trust Signals for Toronto Contractor Landing Pages | Creative Marketing Inc.",
+      "description": "Learn which trust signals belong above the fold on Toronto contractor landing pages to lift conversion rates, qualify leads, and stay CASL/PIPEDA compliant.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/agency-client-onboarding-and-90-day-seo-ppc-roadmap-for-gta-trades/",
+      "url": "https://creativemarketinginc.ca/guides/agency-client-onboarding-and-90-day-seo-ppc-roadmap-for-gta-trades/",
+      "title": "Agency Client Onboarding & 90-Day SEO/PPC Roadmap for GTA Trades | Creative Marketing Inc.",
+      "description": "A practical onboarding checklist and 90-day SEO/PPC roadmap for GTA home-service and renovation agencies, including tracking, CRO, CASL compliance, and reporting cadences.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/ai-chat-and-instant-callback-widgets-cro-impact-on-gta-service-sites/",
+      "url": "https://creativemarketinginc.ca/guides/ai-chat-and-instant-callback-widgets-cro-impact-on-gta-service-sites/",
+      "title": "AI Chat & Callback Widgets: CRO Impact for GTA Service Sites | Creative Marketing Inc.",
+      "description": "AI chat and instant callback widgets can lift lead volume on Toronto service sites—if scripts, tracking, and CASL consent are wired correctly. Here's the technical playbook.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/ai-overview-and-geo-content-structure-for-local-service-brands/",
       "url": "https://creativemarketinginc.ca/guides/ai-overview-and-geo-content-structure-for-local-service-brands/",
       "title": "Structuring Local Service Guides to Win Google AI Overviews & Citations",
@@ -2723,11 +2763,123 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/automated-appointment-reminder-sequences-to-cut-consultation-no-shows/",
+      "url": "https://creativemarketinginc.ca/guides/automated-appointment-reminder-sequences-to-cut-consultation-no-shows/",
+      "title": "Automated Appointment Reminder Sequences That Cut No-Shows | Creative Marketing Inc.",
+      "description": "Learn how automated appointment reminder sequences cut consultation no-shows for Ontario contractors using SMS, email, and voice workflows with CASL compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/b2b-cold-email-deliverability-spf-dkim-dmarc-setup-for-canadian-agencies/",
+      "url": "https://creativemarketinginc.ca/guides/b2b-cold-email-deliverability-spf-dkim-dmarc-setup-for-canadian-agencies/",
+      "title": "B2B Cold Email Deliverability: SPF, DKIM, DMARC Setup | Creative Marketing Inc.",
+      "description": "A technical guide for Toronto and Ontario agencies on configuring SPF, DKIM, and DMARC to improve B2B cold email deliverability and stay compliant with Canadian anti-spam law.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/before-and-after-carousel-ad-frameworks-that-pass-meta-policy-review/",
+      "url": "https://creativemarketinginc.ca/guides/before-and-after-carousel-ad-frameworks-that-pass-meta-policy-review/",
+      "title": "Before & After Carousel Ad Frameworks That Pass Meta Policy | Creative Marketing Inc.",
+      "description": "Learn how home-service and renovation marketers build before-and-after carousel ads that pass Meta's policy review, with creative specs, copy rules, and Ontario-specific tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/building-comparison-pages-vs-competitors-for-bottom-of-funnel-seo/",
+      "url": "https://creativemarketinginc.ca/guides/building-comparison-pages-vs-competitors-for-bottom-of-funnel-seo/",
+      "title": "Comparison Pages vs Competitors for Bottom-of-Funnel SEO | Creative Marketing Inc.",
+      "description": "Learn how to build competitor comparison pages that capture bottom-of-funnel SEO demand, convert Ontario searchers, and stay compliant with CASL and PIPEDA.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/call-tracking-dynamic-number-insertion-without-breaking-local-nap-seo/",
+      "url": "https://creativemarketinginc.ca/guides/call-tracking-dynamic-number-insertion-without-breaking-local-nap-seo/",
+      "title": "Call Tracking DNI Without Breaking Local NAP SEO | Creative Marketing Inc.",
+      "description": "Learn how to deploy call tracking with dynamic number insertion for Ontario contractors without confusing Google's local index or diluting your NAP citations.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/canadian-local-citation-building-and-nap-consistency-audit-checklist/",
+      "url": "https://creativemarketinginc.ca/guides/canadian-local-citation-building-and-nap-consistency-audit-checklist/",
+      "title": "Canadian Local Citation Building & NAP Consistency Audit Checklist | Creative Marketing Inc.",
+      "description": "A step-by-step Canadian local citation building and NAP consistency audit checklist for Toronto and GTA contractors, covering directories, duplicates, CASL/PIPEDA, and tracking.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/canonical-tag-and-trailing-slash-normalization-on-cloudflare-workers/",
+      "url": "https://creativemarketinginc.ca/guides/canonical-tag-and-trailing-slash-normalization-on-cloudflare-workers/",
+      "title": "Canonical Tags & Trailing Slash Normalization on Cloudflare Workers | Creative Marketing Inc.",
+      "description": "Learn how to implement canonical tag rewriting and trailing slash normalization on Cloudflare Workers to eliminate duplicate content and boost SEO for Ontario contractors and B2B firms.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/case-study-page-structure-that-converts-commercial-rfq-buyers-in-toronto/",
+      "url": "https://creativemarketinginc.ca/guides/case-study-page-structure-that-converts-commercial-rfq-buyers-in-toronto/",
+      "title": "Case Study Page Structure That Converts Commercial RFQ Buyers | Creative Marketing Inc.",
+      "description": "Learn the exact case study page structure that converts commercial RFQ buyers in Toronto and the GTA. Proven layouts, proof sequencing, and CRO tactics for contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/casl-compliant-email-and-sms-opt-in-workflows-for-canadian-marketers/",
+      "url": "https://creativemarketinginc.ca/guides/casl-compliant-email-and-sms-opt-in-workflows-for-canadian-marketers/",
+      "title": "CASL-Compliant Email and SMS Opt-In Workflows | Creative Marketing Inc.",
+      "description": "A practical guide to CASL-compliant email and SMS opt-in workflows for Canadian marketers, covering consent records, double opt-in, SMS verification, and PIPEDA.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/closed-loop-revenue-reporting-connecting-crm-deals-to-google-ads-gclid/",
+      "url": "https://creativemarketinginc.ca/guides/closed-loop-revenue-reporting-connecting-crm-deals-to-google-ads-gclid/",
+      "title": "Closed-Loop Revenue Reporting: Connect CRM Deals to Google Ads | Creative Marketing Inc.",
+      "description": "Learn how to capture gclid, pass it to your CRM, and import closed deals into Google Ads so you measure true revenue per click across Toronto and Ontario campaigns.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/co-marketing-referral-partnerships-between-gta-realtors-and-trades/",
+      "url": "https://creativemarketinginc.ca/guides/co-marketing-referral-partnerships-between-gta-realtors-and-trades/",
+      "title": "GTA Realtor Trade Co-Marketing Partnerships for Contractors | Creative Marketing Inc.",
+      "description": "How GTA home-service contractors, renovators and builders can structure compliant co-marketing referral partnerships with realtors to generate steady leads.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/competitor-serp-gap-analysis-for-striking-distance-page-two-keywords/",
+      "url": "https://creativemarketinginc.ca/guides/competitor-serp-gap-analysis-for-striking-distance-page-two-keywords/",
+      "title": "Competitor SERP Gap Analysis for Page Two Keywords | Creative Marketing Inc.",
+      "description": "Learn how a competitor SERP gap analysis turns page two keywords into striking-distance wins for Toronto, GTA, and Ontario home-service and trades marketers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/core-web-vitals-lcp-and-inp-fixes-for-image-heavy-renovation-websites/",
+      "url": "https://creativemarketinginc.ca/guides/core-web-vitals-lcp-and-inp-fixes-for-image-heavy-renovation-websites/",
+      "title": "Core Web Vitals: LCP & INP Fixes for Renovation Websites | Creative Marketing Inc.",
+      "description": "Learn how to fix LCP and INP on image-heavy renovation websites. Practical tactics for faster loading, better interaction, and improved local SEO rankings.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/creating-co-branded-partner-checklists-to-earn-local-backlinks/",
       "url": "https://creativemarketinginc.ca/guides/creating-co-branded-partner-checklists-to-earn-local-backlinks/",
       "title": "Turning Industry Checklists Into High-Trust Ontario Editorial Links",
       "description": "Smart preparation around turning industry checklists into high-trust Ontario editorial links throughout Toronto and the GTA pairs clean analytics governance e",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/creative-fatigue-rotation-cadence-for-local-contractor-meta-campaigns/",
+      "url": "https://creativemarketinginc.ca/guides/creative-fatigue-rotation-cadence-for-local-contractor-meta-campaigns/",
+      "title": "Creative Fatigue Rotation Cadence for Contractor Meta Ads | Creative Marketing Inc.",
+      "description": "Learn a practical creative rotation cadence for Meta campaigns so Ontario home-service contractors avoid audience fatigue, stabilize lead flow, and improve cost per qualified lead.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "creativemarketinginc.ca",
@@ -2747,11 +2899,83 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/designing-downloadable-planning-checklists-as-b2b-lead-magnets-in-gta/",
+      "url": "https://creativemarketinginc.ca/guides/designing-downloadable-planning-checklists-as-b2b-lead-magnets-in-gta/",
+      "title": "B2B Lead Magnets: Downloadable Checklists for GTA | Creative Marketing Inc.",
+      "description": "Learn how to design high-converting downloadable planning checklists as B2B lead magnets for GTA contractors and builders, with CASL compliance, tracking, and lead scoring.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/digital-pr-and-local-sponsorship-link-acquisition-for-toronto-trades/",
+      "url": "https://creativemarketinginc.ca/guides/digital-pr-and-local-sponsorship-link-acquisition-for-toronto-trades/",
+      "title": "Digital PR & Local Sponsorship Links for Toronto Trades | Creative Marketing Inc.",
+      "description": "Build local authority for Toronto trades with digital PR and sponsorship link acquisition. Learn outreach, technical SEO, tracking, and CASL-compliant tactics.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/direct-mail-qr-code-and-eddm-neighborhood-retargeting-in-toronto/",
+      "url": "https://creativemarketinginc.ca/guides/direct-mail-qr-code-and-eddm-neighborhood-retargeting-in-toronto/",
+      "title": "Direct Mail QR Codes & EDDM Retargeting in Toronto | Creative Marketing Inc.",
+      "description": "Learn how Toronto and GTA contractors use direct mail QR codes with EDDM neighbourhood targeting to build retargeting audiences, track leads, and stay CASL-compliant.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/edge-caching-and-image-webp-optimization-for-fast-canadian-landing-pages/",
+      "url": "https://creativemarketinginc.ca/guides/edge-caching-and-image-webp-optimization-for-fast-canadian-landing-pages/",
+      "title": "Edge Caching & WebP Optimization for Canadian Landing Pages | Creative Marketing Inc.",
+      "description": "Edge caching and WebP image optimization cut landing page load times for Ontario contractors. Learn CDN rules, cache headers, image transforms, and testing for fast pages.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/editorial-qa-workflows-for-scaling-niche-technical-seo-content-in-canada/",
+      "url": "https://creativemarketinginc.ca/guides/editorial-qa-workflows-for-scaling-niche-technical-seo-content-in-canada/",
+      "title": "Editorial QA Workflows for Scaling Niche Technical SEO | Creative Marketing Inc.",
+      "description": "Build a repeatable editorial QA workflow for niche technical SEO content in Canada. Covers checklists, schema, CASL, bilingual review and scalable approval gates.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/entity-based-local-seo-and-sameas-schema-for-multi-brand-portfolios/",
+      "url": "https://creativemarketinginc.ca/guides/entity-based-local-seo-and-sameas-schema-for-multi-brand-portfolios/",
+      "title": "Entity-Based Local SEO & SameAs Schema for Multi-Brand Portfolios | Creative Marketing Inc.",
+      "description": "Learn how to structure entity-based local SEO and SameAs schema for multi-brand portfolios across Toronto and the GTA, including governance, technical specs, and testing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/exact-vs-phrase-vs-broad-match-bidding-for-gta-trade-lead-generation/",
+      "url": "https://creativemarketinginc.ca/guides/exact-vs-phrase-vs-broad-match-bidding-for-gta-trade-lead-generation/",
+      "title": "Exact vs Phrase vs Broad Match for GTA Trade Lead Generation | Creative Marketing Inc.",
+      "description": "Learn how to choose between exact, phrase, and broad match for GTA home-service lead generation, with bid strategy, negative keywords, and CASL/PIPEDA notes.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/fixing-low-show-up-rates-on-meta-and-google-renovation-leads/",
       "url": "https://creativemarketinginc.ca/guides/fixing-low-show-up-rates-on-meta-and-google-renovation-leads/",
       "title": "Fixing Ghosted Leads & Low Show-Up Rates on Meta & Google Renovation Ads",
       "description": "When scoping Fixing Ghosted Leads & Low Show-Up Rates on Meta & Google Renovation Ads across Southern Ontario, focusing upfront on anti-doorway local authorit",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/ga4-server-side-tagging-and-enhanced-conversions-for-canadian-service-sites/",
+      "url": "https://creativemarketinginc.ca/guides/ga4-server-side-tagging-and-enhanced-conversions-for-canadian-service-sites/",
+      "title": "GA4 Server-Side Tagging & Enhanced Conversions Guide | Creative Marketing Inc.",
+      "description": "Learn how GA4 server-side tagging and enhanced conversions improve lead attribution for Ontario contractors. Practical setup, CASL/PIPEDA compliance, and troubleshooting tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/google-business-profile-category-and-service-area-architecture-for-gta-trades/",
+      "url": "https://creativemarketinginc.ca/guides/google-business-profile-category-and-service-area-architecture-for-gta-trades/",
+      "title": "Google Business Profile Category & Service Area for GTA Trades | Creative Marketing Inc.",
+      "description": "Learn how to choose GBP categories, set service areas, and avoid ranking traps for Toronto and GTA home-service contractors and renovation firms.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "creativemarketinginc.ca",
@@ -2763,11 +2987,27 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/google-review-velocity-and-keyword-rich-customer-feedback-systems-gta/",
+      "url": "https://creativemarketinginc.ca/guides/google-review-velocity-and-keyword-rich-customer-feedback-systems-gta/",
+      "title": "Google Review Velocity & Keyword-Rich Feedback Systems | GTA | Creative Marketing Inc.",
+      "description": "Learn how Toronto and GTA home-service contractors can accelerate Google review velocity with keyword-rich customer feedback systems using compliant requests and CRM automation.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/google-search-ads-vs-meta-ads-for-ontario-home-service-brands/",
       "url": "https://creativemarketinginc.ca/guides/google-search-ads-vs-meta-ads-for-ontario-home-service-brands/",
       "title": "Balancing High-Intent Google Search & Scalable Meta Quiz Funnels",
       "description": "Smart preparation for Balancing High-Intent Google Search & Scalable Meta Quiz Funnels throughout Toronto and the GTA pairs AI Overview direct-answer blocks,",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/google-search-console-regex-filters-for-commercial-intent-keyword-mining/",
+      "url": "https://creativemarketinginc.ca/guides/google-search-console-regex-filters-for-commercial-intent-keyword-mining/",
+      "title": "Google Search Console Regex for Commercial Keyword Mining | Creative Marketing Inc.",
+      "description": "Mine commercial-intent keywords in Google Search Console using regex filters. Step-by-step patterns, Boolean logic, and Ontario-specific workflow tips.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "creativemarketinginc.ca",
@@ -2779,11 +3019,123 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/heatmap-and-session-recording-cro-audits-for-home-service-funnels/",
+      "url": "https://creativemarketinginc.ca/guides/heatmap-and-session-recording-cro-audits-for-home-service-funnels/",
+      "title": "Heatmap & Session Recording CRO Audits for Home Service Funnels | Creative Marketing Inc.",
+      "description": "Learn how heatmaps and session recordings uncover friction in home-service lead funnels, plus Ontario-specific tracking, consent, and privacy rules for CRO audits.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/high-intent-google-search-campaign-structure-for-toronto-renovation-firms/",
+      "url": "https://creativemarketinginc.ca/guides/high-intent-google-search-campaign-structure-for-toronto-renovation-firms/",
+      "title": "High-Intent Google Search Campaign Structure for Toronto Renovation Firms | Creative Marketing Inc.",
+      "description": "A practical campaign architecture for Toronto renovation and home-service firms: tight ad groups, exact-match intent, Ontario geo-targeting, call tracking and CASL-compliant lead follow-up.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/home-service-meta-ads-and-lead-generation-vaughan/",
       "url": "https://creativemarketinginc.ca/guides/home-service-meta-ads-and-lead-generation-vaughan/",
       "title": "Home Service Meta Ads & Lead Funnels in Vaughan (Woodbridge & Surrounding Areas)",
       "description": "Across Southern Ontario, Home Service Meta Ads & Lead Funnels in Vaughan (Woodbridge & Surrounding Areas) delivers dependable results when built around AI Ove",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/interactive-project-scope-quiz-logic-for-higher-sales-qualification/",
+      "url": "https://creativemarketinginc.ca/guides/interactive-project-scope-quiz-logic-for-higher-sales-qualification/",
+      "title": "Interactive Project Scope Quiz Logic for Higher Sales Qualification | Creative Marketing Inc.",
+      "description": "Learn how to build interactive project scope quiz logic that qualifies home-service leads, routes high-intent prospects, and improves conversion rates for Ontario contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/internal-anchor-text-distribution-and-orphan-page-recovery-audits/",
+      "url": "https://creativemarketinginc.ca/guides/internal-anchor-text-distribution-and-orphan-page-recovery-audits/",
+      "title": "Internal Anchor Text & Orphan Page Recovery Audits Explained | Creative Marketing Inc.",
+      "description": "Learn how internal anchor text distribution and orphan page recovery audits uncover hidden SEO gaps, improve crawl paths, and lift rankings for Ontario contractors and B2B firms.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/lead-scoring-criteria-to-prioritize-high-margin-renovation-inquiries/",
+      "url": "https://creativemarketinginc.ca/guides/lead-scoring-criteria-to-prioritize-high-margin-renovation-inquiries/",
+      "title": "Lead Scoring Criteria for High-Margin Renovation Inquiries | Creative Marketing Inc.",
+      "description": "Learn how to score renovation and home-service inquiries by margin, urgency, and project fit so your Toronto/GTA sales team follows up with the right leads first.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/linkedin-account-based-marketing-for-toronto-commercial-general-contractors/",
+      "url": "https://creativemarketinginc.ca/guides/linkedin-account-based-marketing-for-toronto-commercial-general-contractors/",
+      "title": "LinkedIn ABM for Toronto Commercial Contractors | Creative Marketing Inc.",
+      "description": "How Toronto commercial general contractors use LinkedIn ABM to target property managers, developers, and facility directors with precise ads, content, and CRM follow-up.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/local-seo-city-page-architecture-without-doorway-page-penalties-ontario/",
+      "url": "https://creativemarketinginc.ca/guides/local-seo-city-page-architecture-without-doorway-page-penalties-ontario/",
+      "title": "Local SEO City Page Architecture for Ontario Without Doorway Penalties | Creative Marketing Inc.",
+      "description": "Learn how to architect city pages for local SEO across Ontario without doorway page penalties. Technical structure, unique content, schema, and linking strategies.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/local-service-ads-lsa-dispute-and-ranking-optimization-for-ontario-contractors/",
+      "url": "https://creativemarketinginc.ca/guides/local-service-ads-lsa-dispute-and-ranking-optimization-for-ontario-contractors/",
+      "title": "Local Service Ads Dispute & Ranking for Ontario Contractors | Creative Marketing Inc.",
+      "description": "How Ontario contractors can dispute Local Service Ads charge disputes, defend rankings, and optimise Google Guaranteed profiles for Toronto and GTA home-service leads.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/meta-advantage-plus-audience-testing-for-toronto-home-service-brands/",
+      "url": "https://creativemarketinginc.ca/guides/meta-advantage-plus-audience-testing-for-toronto-home-service-brands/",
+      "title": "Meta Advantage+ Audience Testing for Toronto Home Services | Creative Marketing Inc.",
+      "description": "A practical guide to testing Meta Advantage+ audiences for Toronto and GTA home-service brands, covering setup, creative signals, tracking, and CASL-compliant lead follow-up.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/meta-conversions-api-capi-deduplication-for-multi-domain-lead-funnels/",
+      "url": "https://creativemarketinginc.ca/guides/meta-conversions-api-capi-deduplication-for-multi-domain-lead-funnels/",
+      "title": "Meta Conversions API Deduplication for Multi-Domain Lead Funnels | Creative Marketing Inc.",
+      "description": "Learn how to configure Meta Conversions API deduplication across multiple domains and lead funnels, avoiding double-counted conversions and keeping attribution accurate in Ontario.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/meta-lead-ads-instant-forms-vs-landing-page-quiz-funnels-for-contractors/",
+      "url": "https://creativemarketinginc.ca/guides/meta-lead-ads-instant-forms-vs-landing-page-quiz-funnels-for-contractors/",
+      "title": "Meta Lead Ads Instant Forms vs. Landing Page Quiz Funnels | Contractors | Creative Marketing Inc.",
+      "description": "Compare Meta lead ads instant forms and landing page quiz funnels for Ontario contractors, including lead quality, CPL, CASL compliance, and tracking.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/migrating-legacy-wordpress-contractor-sites-to-static-edge-architecture/",
+      "url": "https://creativemarketinginc.ca/guides/migrating-legacy-wordpress-contractor-sites-to-static-edge-architecture/",
+      "title": "Migrating Legacy WordPress Contractor Sites to Static Edge Architecture | Creative Marketing Inc.",
+      "description": "Learn how to migrate a legacy WordPress contractor site to static edge architecture while protecting local SEO rankings, tracking, and lead flow across Ontario and Canada.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/missed-call-text-back-automation-for-busy-gta-contractors-and-installers/",
+      "url": "https://creativemarketinginc.ca/guides/missed-call-text-back-automation-for-busy-gta-contractors-and-installers/",
+      "title": "Missed Call Text Back for GTA Contractors & Installers | Creative Marketing Inc.",
+      "description": "Discover how missed call text-back automation helps Toronto and GTA contractors capture more leads, respond instantly, and stay CASL/PIPEDA compliant.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/mobile-first-click-to-call-and-sms-conversion-design-for-gta-trades/",
+      "url": "https://creativemarketinginc.ca/guides/mobile-first-click-to-call-and-sms-conversion-design-for-gta-trades/",
+      "title": "Mobile-First Click-to-Call & SMS Design for GTA Trades | Creative Marketing Inc.",
+      "description": "Mobile-first click-to-call and SMS conversion design for GTA trades: speed, tracking, CASL compliance, and lead routing that turns taps into booked jobs.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "creativemarketinginc.ca",
@@ -2795,11 +3147,139 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/multi-brand-portfolio-seo-cannibalization-prevention-for-canadian-groups/",
+      "url": "https://creativemarketinginc.ca/guides/multi-brand-portfolio-seo-cannibalization-prevention-for-canadian-groups/",
+      "title": "Multi-Brand Portfolio SEO: Preventing Cannibalization in Canada | Creative Marketing Inc.",
+      "description": "Stop multi-brand SEO cannibalization across your Ontario portfolio. Learn URL mapping, canonical rules, local landing pages, and governance for franchise and sister brands.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/multi-location-seo-and-gbp-governance-for-regional-canadian-franchises/",
+      "url": "https://creativemarketinginc.ca/guides/multi-location-seo-and-gbp-governance-for-regional-canadian-franchises/",
+      "title": "Multi-Location SEO & GBP Governance for Canadian Franchises | Creative Marketing Inc.",
+      "description": "Learn how Ontario franchises can govern Google Business Profiles at scale, avoid duplicate listings, and build location pages that rank across the GTA and Canada.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/multi-step-qualification-form-ux-to-filter-unqualified-renovation-leads/",
+      "url": "https://creativemarketinginc.ca/guides/multi-step-qualification-form-ux-to-filter-unqualified-renovation-leads/",
+      "title": "Multi-Step Qualification Form UX to Filter Renovation Leads | Creative Marketing Inc.",
+      "description": "Learn how to design multi-step qualification forms for renovation contractors to filter unqualified leads, improve UX, and route high-intent Toronto GTA prospects to sales.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/negative-keyword-taxonomy-for-canadian-home-improvement-ppc-accounts/",
+      "url": "https://creativemarketinginc.ca/guides/negative-keyword-taxonomy-for-canadian-home-improvement-ppc-accounts/",
+      "title": "Negative Keyword Taxonomy for Canadian Home Improvement PPC | Creative Marketing Inc.",
+      "description": "Structure negative keywords by match type, intent tier and service line to cut wasted spend in Ontario contractor Google Ads and Local Services Ads accounts.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/optimizing-service-pages-for-google-ai-overviews-and-llm-citations/",
+      "url": "https://creativemarketinginc.ca/guides/optimizing-service-pages-for-google-ai-overviews-and-llm-citations/",
+      "title": "Optimizing Service Pages for Google AI Overviews and LLM Citations | Creative Marketing Inc.",
+      "description": "Learn how to structure service pages for Google AI Overviews and LLM citations with schema, answer blocks, and local proof for Toronto and Ontario contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/performance-max-asset-group-controls-for-local-service-businesses-canada/",
+      "url": "https://creativemarketinginc.ca/guides/performance-max-asset-group-controls-for-local-service-businesses-canada/",
+      "title": "Performance Max Asset Group Controls for Local Service Businesses | Creative Marketing Inc.",
+      "description": "Learn how to configure Performance Max asset groups for local service businesses in Ontario: service-specific targeting, geo controls, brand exclusions, and accurate lead attribution.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/pinterest-visual-discovery-funnels-for-toronto-kitchen-and-closet-brands/",
+      "url": "https://creativemarketinginc.ca/guides/pinterest-visual-discovery-funnels-for-toronto-kitchen-and-closet-brands/",
+      "title": "Pinterest Funnels for Toronto Kitchen & Closet Brands | Creative Marketing Inc.",
+      "description": "Learn how Toronto kitchen and closet brands build Pinterest visual discovery funnels that drive qualified leads, with tracking, attribution, and Canadian privacy compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/pipeda-privacy-policy-and-cookie-consent-setup-for-ontario-lead-funnels/",
+      "url": "https://creativemarketinginc.ca/guides/pipeda-privacy-policy-and-cookie-consent-setup-for-ontario-lead-funnels/",
+      "title": "PIPEDA Privacy Policy & Cookie Consent for Ontario Lead Funnels | Creative Marketing Inc.",
+      "description": "How Ontario home-service contractors and renovation firms can set up a PIPEDA-compliant privacy policy and cookie consent for lead funnels, tracking, and CRM automation.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/programmatic-local-seo-quality-gates-and-uniqueness-scoring-in-canada/",
+      "url": "https://creativemarketinginc.ca/guides/programmatic-local-seo-quality-gates-and-uniqueness-scoring-in-canada/",
+      "title": "Programmatic Local SEO Quality Gates & Uniqueness Scoring | Creative Marketing Inc.",
+      "description": "Learn how to build quality gates and uniqueness scoring for programmatic local SEO across Ontario and Canada so scaled service-area pages stay accurate, compliant, and useful.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/property-manager-account-based-campaigns-for-ontario-commercial-services/",
+      "url": "https://creativemarketinginc.ca/guides/property-manager-account-based-campaigns-for-ontario-commercial-services/",
+      "title": "Property Manager Account Based Campaigns for Ontario Commercial Services | Creative Marketing Inc.",
+      "description": "Learn how to structure account-based campaigns targeting Ontario property managers and commercial service buyers, including targeting, mess, compliance, and tracking.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/publishing-seasonal-spring-seo-clusters-60-days-before-peak-search/",
       "url": "https://creativemarketinginc.ca/guides/publishing-seasonal-spring-seo-clusters-60-days-before-peak-search/",
       "title": "Why Indexing Spring & Summer Guides 60 Days Early Captures Peak Intent",
       "description": "Smart preparation around why indexing spring & summer guides 60 days early captures peak intent throughout Ontario communities pairs Google Search Console cov",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/quarterly-marketing-kpi-dashboards-cpl-cac-and-booked-job-rate-gta/",
+      "url": "https://creativemarketinginc.ca/guides/quarterly-marketing-kpi-dashboards-cpl-cac-and-booked-job-rate-gta/",
+      "title": "Quarterly Marketing KPI Dashboards: CPL, CAC & Booked Job Rate | Creative Marketing Inc.",
+      "description": "Learn how to build quarterly marketing KPI dashboards tracking CPL, CAC, and booked job rate for Ontario home-service contractors and builders.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/reactivation-sms-and-email-campaigns-for-aged-renovation-crm-databases/",
+      "url": "https://creativemarketinginc.ca/guides/reactivation-sms-and-email-campaigns-for-aged-renovation-crm-databases/",
+      "title": "Reactivation SMS & Email for Aged Renovation CRM Data | Creative Marketing Inc.",
+      "description": "How Ontario renovation and home-service firms can reactivate aged CRM databases with compliant SMS and email campaigns, clean segments, and tracked bookings.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/reputation-management-and-brand-serp-control-for-canadian-contractors/",
+      "url": "https://creativemarketinginc.ca/guides/reputation-management-and-brand-serp-control-for-canadian-contractors/",
+      "title": "Reputation Management & Brand SERP Control for Contractors | Creative Marketing Inc.",
+      "description": "Learn how Canadian contractors can control brand SERPs, manage reviews, and build local trust signals using structured data, review workflows, and compliance-ready tactics.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/responding-to-negative-google-reviews-to-protect-local-conversion-rates/",
+      "url": "https://creativemarketinginc.ca/guides/responding-to-negative-google-reviews-to-protect-local-conversion-rates/",
+      "title": "Responding to Negative Google Reviews to Protect Local Conversion Rates | Creative Marketing Inc.",
+      "description": "Turn negative Google reviews into trust signals. Learn proven response templates, review management workflows, and local SEO tactics to protect conversion rates in Ontario.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/retargeting-funnel-sequencing-for-high-ticket-ontario-renovation-buyers/",
+      "url": "https://creativemarketinginc.ca/guides/retargeting-funnel-sequencing-for-high-ticket-ontario-renovation-buyers/",
+      "title": "Retargeting Funnel Sequencing for High-Ticket Ontario Renovation Buyers | Creative Marketing Inc.",
+      "description": "A practical guide to sequencing retargeting funnels for high-ticket Ontario renovation buyers, from first touch to booked consultation and CRM attribution.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/sales-call-recording-audits-to-improve-ad-messaging-and-objection-handling/",
+      "url": "https://creativemarketinginc.ca/guides/sales-call-recording-audits-to-improve-ad-messaging-and-objection-handling/",
+      "title": "Sales Call Recording Audits for Ad Messaging & Objections | Creative Marketing Inc.",
+      "description": "Learn how Ontario contractors use sales call recording audits to sharpen ad messaging, fix objection handling, and improve lead quality across Google Ads and Meta.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "creativemarketinginc.ca",
@@ -2819,11 +3299,43 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/seasonal-demand-forecasting-for-ontario-home-service-ad-budgets/",
+      "url": "https://creativemarketinginc.ca/guides/seasonal-demand-forecasting-for-ontario-home-service-ad-budgets/",
+      "title": "Seasonal Ad Budgeting for Ontario Home Services | Creative Marketing Inc.",
+      "description": "Learn how Toronto and GTA home-service contractors forecast seasonal demand and allocate Google Ads, LSA, and Meta budgets with weather, permit, and cash-flow data.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/server-side-conversion-api-tracking-for-meta-and-google-ads/",
       "url": "https://creativemarketinginc.ca/guides/server-side-conversion-api-tracking-for-meta-and-google-ads/",
       "title": "Server-Side Meta CAPI & Google Enhanced Conversions for Home Service Brands",
       "description": "Why browser-only ad pixels lose 30%+ of renovation leads on iOS—and how Meta CAPI plus Google Enhanced Conversions train ad algorithms on booked consultations.",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/service-area-business-sab-verification-and-suspension-recovery-in-canada/",
+      "url": "https://creativemarketinginc.ca/guides/service-area-business-sab-verification-and-suspension-recovery-in-canada/",
+      "title": "Service Area Business SAB Verification & Suspension Recovery | Creative Marketing Inc.",
+      "description": "Learn how Service Area Businesses verify Google Business Profiles and recover from suspensions in Canada, with Ontario-specific CASL and PIPEDA compliance tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/speed-to-lead-5-minute-response-workflows-for-ontario-sales-teams/",
+      "url": "https://creativemarketinginc.ca/guides/speed-to-lead-5-minute-response-workflows-for-ontario-sales-teams/",
+      "title": "Speed to Lead: 5-Minute Response Workflows for Ontario Teams | Creative Marketing Inc.",
+      "description": "Learn how Ontario contractors and B2B sales teams build five-minute speed-to-lead workflows with routing, CRM automation, CASL consent and accurate attribution.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/spring-capacity-planning-and-lead-pacing-for-ontario-trade-businesses/",
+      "url": "https://creativemarketinginc.ca/guides/spring-capacity-planning-and-lead-pacing-for-ontario-trade-businesses/",
+      "title": "Spring Capacity Planning and Lead Pacing for Ontario Trades | Creative Marketing Inc.",
+      "description": "A practical framework for Ontario contractors to forecast spring demand, pace paid leads to crew capacity, and protect close rates as search volume and ad costs spike.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "creativemarketinginc.ca",
@@ -2835,6 +3347,30 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/technical-seo-crawl-budget-and-xml-sitemap-hygiene-for-100-plus-page-sites/",
+      "url": "https://creativemarketinginc.ca/guides/technical-seo-crawl-budget-and-xml-sitemap-hygiene-for-100-plus-page-sites/",
+      "title": "Technical SEO Crawl Budget & XML Sitemap Hygiene for 100+ Page Sites | Creative Marketing Inc.",
+      "description": "Learn how to manage crawl budget and XML sitemap hygiene for 100+ page sites, with Ontario-specific technical SEO guidance for contractors and B2B marketers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/tiktok-and-instagram-reels-organic-local-reach-for-gta-home-services/",
+      "url": "https://creativemarketinginc.ca/guides/tiktok-and-instagram-reels-organic-local-reach-for-gta-home-services/",
+      "title": "TikTok & Instagram Reels Local Reach for GTA Home Services | Creative Marketing Inc.",
+      "description": "Learn how GTA home-service contractors use TikTok and Instagram Reels to build local reach, book more jobs, and track leads in Ontario.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/topical-authority-hub-and-spoke-mapping-for-canadian-contractor-websites/",
+      "url": "https://creativemarketinginc.ca/guides/topical-authority-hub-and-spoke-mapping-for-canadian-contractor-websites/",
+      "title": "Topical Authority Hub and Spoke Mapping for Contractors | Creative Marketing Inc.",
+      "description": "Build a topical authority hub-and-spoke map for Canadian contractor sites. Learn pillar architecture, internal linking, schema, and auditing for Ontario SEO.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/tracking-offline-closed-deals-back-to-meta-and-google-campaigns/",
       "url": "https://creativemarketinginc.ca/guides/tracking-offline-closed-deals-back-to-meta-and-google-campaigns/",
       "title": "Feeding Booked Consults & Closed Jobs Back Into Meta & Google Algorithms",
@@ -2843,11 +3379,59 @@
     },
     {
       "site": "creativemarketinginc.ca",
+      "path": "/guides/trade-show-and-home-show-booth-lead-capture-automation-in-ontario/",
+      "url": "https://creativemarketinginc.ca/guides/trade-show-and-home-show-booth-lead-capture-automation-in-ontario/",
+      "title": "Trade Show & Home Show Booth Lead Capture Automation | Creative Marketing Inc.",
+      "description": "How Ontario contractors can automate trade show and home show booth lead capture with QR forms, CRM routing, and CASL-compliant follow-up.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/ugc-and-jobsite-walkthrough-video-scripts-for-gta-remodeling-ads/",
+      "url": "https://creativemarketinginc.ca/guides/ugc-and-jobsite-walkthrough-video-scripts-for-gta-remodeling-ads/",
+      "title": "UGC & Jobsite Walkthrough Scripts for GTA Remodeling Ads | Creative Marketing Inc.",
+      "description": "A practical framework for scripting UGC and jobsite walkthrough videos for GTA remodeling ads, from hook structure to CASL-compliant CTAs and server-side tracking.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/utm-parameter-governance-and-crm-source-attribution-for-gta-agencies/",
+      "url": "https://creativemarketinginc.ca/guides/utm-parameter-governance-and-crm-source-attribution-for-gta-agencies/",
+      "title": "UTM Parameter Governance and CRM Source Attribution Guide | Creative Marketing Inc.",
+      "description": "Learn how GTA agencies can govern UTM parameters and align CRM source attribution for accurate lead tracking across Google Ads, Meta, and organic search.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
       "path": "/guides/video-ad-hooks-and-before-after-creatives-for-gta-contractors/",
       "url": "https://creativemarketinginc.ca/guides/video-ad-hooks-and-before-after-creatives-for-gta-contractors/",
       "title": "High-Converting Video Ad Hooks & Before/After Creatives for GTA Contractors",
       "description": "Practical Meta and Reels creative framework for Ontario renovation, kitchen, and closet brands—first-3-second visual hooks, walk-through proof, and retargeting sequences.",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/video-testimonial-production-and-landing-page-placement-for-contractors/",
+      "url": "https://creativemarketinginc.ca/guides/video-testimonial-production-and-landing-page-placement-for-contractors/",
+      "title": "Video Testimonial Production & Landing Page Placement | Creative Marketing Inc.",
+      "description": "A practical guide for Ontario contractors on producing video testimonials, editing for trust, and placing them on landing pages to boost lead conversion rates.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/winter-lead-generation-playbooks-for-gta-interior-renovation-companies/",
+      "url": "https://creativemarketinginc.ca/guides/winter-lead-generation-playbooks-for-gta-interior-renovation-companies/",
+      "title": "Winter Lead Generation for GTA Interior Renovation Companies | Creative Marketing Inc.",
+      "description": "Practical winter lead generation playbooks for Toronto and GTA interior renovation companies: SEO, Google Ads, Meta, CRO, and tracking aligned to seasonal demand.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "creativemarketinginc.ca",
+      "path": "/guides/youtube-in-stream-local-awareness-campaigns-for-gta-home-builders/",
+      "url": "https://creativemarketinginc.ca/guides/youtube-in-stream-local-awareness-campaigns-for-gta-home-builders/",
+      "title": "YouTube In-Stream Local Awareness for GTA Builders | Creative Marketing Inc.",
+      "description": "Learn how GTA home builders use YouTube in-stream campaigns to build local awareness, track conversions, and stay CASL/PIPEDA compliant across Ontario.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "creditrepairpath.ca",
@@ -5147,11 +5731,43 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/3pl-fulfillment-vs-in-house-warehouse-receiving-in-mississauga-and-brampton/",
+      "url": "https://infobuyerscanada.ca/guides/3pl-fulfillment-vs-in-house-warehouse-receiving-in-mississauga-and-brampton/",
+      "title": "3PL Fulfillment vs In-House Warehouse in Mississauga | InfoBuyers Canada",
+      "description": "Compare 3PL fulfillment and in-house warehouse receiving in Mississauga and Brampton. Learn costs, CBSA CARM needs, AQL inspection, and CSA compliance for Ontario importers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/advance-rulings-from-cbsa-for-complex-tariff-classification-certainty/",
+      "url": "https://infobuyerscanada.ca/guides/advance-rulings-from-cbsa-for-complex-tariff-classification-certainty/",
+      "title": "CBSA Advance Rulings for Tariff Classification | InfoBuyers Canada",
+      "description": "Learn how CBSA advance rulings lock in tariff classification for Canadian importers, reducing duty risk, penalties, and clearance delays at Ontario ports.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/air-freight-consolidated-vs-express-courier-for-urgent-canadian-restocks/",
+      "url": "https://infobuyerscanada.ca/guides/air-freight-consolidated-vs-express-courier-for-urgent-canadian-restocks/",
+      "title": "Air Freight Consolidation vs Express Courier for Canadian Restocks | InfoBuyers Canada",
+      "description": "Compare air freight consolidated vs express courier for urgent Canadian restocks. Learn when each option wins, customs costs, Ontario lead times, and compliance tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/amazon-fba-canada-prep-and-carton-labelling-requirements/",
       "url": "https://infobuyerscanada.ca/guides/amazon-fba-canada-prep-and-carton-labelling-requirements/",
       "title": "Getting Overseas Cartons & FNSKU Labels FBA-Canada Compliant at Source",
       "description": "Planning getting overseas cartons & fnsku labels FBA-Canada compliant at source in the Greater Toronto and Hamilton Area works best when five-ply double-wall",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/amazon-fba-canada-prep-carton-labelling-and-importer-of-record-rules/",
+      "url": "https://infobuyerscanada.ca/guides/amazon-fba-canada-prep-carton-labelling-and-importer-of-record-rules/",
+      "title": "Amazon FBA Canada Prep, Carton Labels & Importer of Record Rules | InfoBuyers Canada",
+      "description": "Understand Amazon FBA Canada prep rules, carton labelling standards, and importer of record obligations for Canadian sellers. Practical guide for Ontario importers.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "infobuyerscanada.ca",
@@ -5171,10 +5787,34 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/bill-of-lading-telex-release-vs-seaway-bill-for-canadian-importers/",
+      "url": "https://infobuyerscanada.ca/guides/bill-of-lading-telex-release-vs-seaway-bill-for-canadian-importers/",
+      "title": "Telex Release vs Seaway Bill for Canadian Importers | InfoBuyers Canada",
+      "description": "Compare telex release and seaway bill for Canadian importers: when each applies, risks, CBSA CARM release, Ontario port practice, and how to instruct your freight forwarder.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/bonded-warehousing-and-duty-deferral-programs-in-ontario-and-quebec/",
+      "url": "https://infobuyerscanada.ca/guides/bonded-warehousing-and-duty-deferral-programs-in-ontario-and-quebec/",
+      "title": "Bonded Warehousing & Duty Deferral in Ontario/Quebec | InfoBuyers Canada",
+      "description": "Understand bonded warehousing and duty deferral programs in Ontario and Quebec: CBSA rules, customs bonds, GST/HST relief, and CARM compliance for importers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/booking-spring-ocean-freight-space-ahead-of-summer-retail-peak/",
       "url": "https://infobuyerscanada.ca/guides/booking-spring-ocean-freight-space-ahead-of-summer-retail-peak/",
       "title": "Spring Ocean Freight Planning for Summer Peak | InfoBuyers Canada",
       "description": "For Canadian ecommerce brands, wholesalers, and commercial importers across Southern Ontario, getting locking container space & customs pre-clearance ahead of",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/building-a-complete-landed-cost-model-for-canadian-wholesale-procurement/",
+      "url": "https://infobuyerscanada.ca/guides/building-a-complete-landed-cost-model-for-canadian-wholesale-procurement/",
+      "title": "Build a Landed Cost Model for Canadian Wholesale Procurement | InfoBuyers Canada",
+      "description": "A practical, Ontario-focused guide to building an accurate landed cost model for Canadian wholesale imports, covering freight, duties, CARM, compliance and FX.",
       "lastmod": "2026-12-24"
     },
     {
@@ -5184,6 +5824,46 @@
       "title": "Mapping Factory Ex-Works, Freight, Duty & Brokerage Before Ordering",
       "description": "Across Durham and Greater Toronto, Mapping Factory Ex-Works, Freight, Duty & Brokerage Before Ordering delivers dependable results when built around ten-digit",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/canada-customs-invoice-cci-field-by-field-compliance-guide/",
+      "url": "https://infobuyerscanada.ca/guides/canada-customs-invoice-cci-field-by-field-compliance-guide/",
+      "title": "Canada Customs Invoice (CCI) Field-by-Field Compliance Guide | InfoBuyers Canada",
+      "description": "Field-by-field walkthrough of the Canada Customs Invoice for Ontario importers: vendor details, currency, Incoterms, HS codes, valuation and common CBSA rejection triggers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/canadian-bilingual-english-french-packaging-and-labelling-law-checklist/",
+      "url": "https://infobuyerscanada.ca/guides/canadian-bilingual-english-french-packaging-and-labelling-law-checklist/",
+      "title": "Bilingual Packaging & Labelling Law: Canada Checklist | InfoBuyers Canada",
+      "description": "A practical checklist for Canadian importers on bilingual English and French packaging and labelling rules: federal triggers, Quebec Charter, CSA marks, artwork and inspections.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/canadian-customs-tariff-hs-code-classification-for-commercial-importers/",
+      "url": "https://infobuyerscanada.ca/guides/canadian-customs-tariff-hs-code-classification-for-commercial-importers/",
+      "title": "Canadian Customs Tariff HS Code Classification Guide | InfoBuyers Canada",
+      "description": "Learn how Canadian importers classify goods with HS codes, use CBSA tariff rules, and avoid penalties. Practical guide for Ontario wholesalers and e-commerce brands.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/canadian-duty-drawback-claims-for-re-exported-commercial-goods/",
+      "url": "https://infobuyerscanada.ca/guides/canadian-duty-drawback-claims-for-re-exported-commercial-goods/",
+      "title": "Canadian Duty Drawback for Re-Exported Goods | InfoBuyers Canada",
+      "description": "Learn how Canadian duty drawback claims recover import duties, GST, and tariffs on commercial goods later re-exported, including CBSA filing steps and Ontario compliance tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/canadian-import-risk-management-audit-from-factory-floor-to-gta-dock/",
+      "url": "https://infobuyerscanada.ca/guides/canadian-import-risk-management-audit-from-factory-floor-to-gta-dock/",
+      "title": "Canadian Import Risk Management Audit: Factory to GTA Dock | InfoBuyers Canada",
+      "description": "A practical risk management audit for Canadian importers covering factory vetting, customs compliance, freight logistics, and product certification from origin to GTA delivery.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "infobuyerscanada.ca",
@@ -5219,10 +5899,50 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/cbsa-carm-release-3-importer-portal-registration-and-rpp-bond-checklist/",
+      "url": "https://infobuyerscanada.ca/guides/cbsa-carm-release-3-importer-portal-registration-and-rpp-bond-checklist/",
+      "title": "CBSA CARM Release 3 Portal Registration & RPP Bond Checklist | InfoBuyers Canada",
+      "description": "A practical checklist for Canadian importers setting up CARM Release 3 portal access, RPP bond security, and release procedures before commercial shipments cross the border.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/cbsa-trade-compliance-verifications-and-record-keeping-6-year-rule/",
+      "url": "https://infobuyerscanada.ca/guides/cbsa-trade-compliance-verifications-and-record-keeping-6-year-rule/",
+      "title": "CBSA Trade Compliance Verifications: 6-Year Rule | InfoBuyers Canada",
+      "description": "How CBSA trade compliance verifications work, what importers must keep for six years, and how Ontario businesses can prepare records and respond to a review.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/cfia-ispm-15-heat-treated-wood-pallet-compliance-for-canadian-imports/",
+      "url": "https://infobuyerscanada.ca/guides/cfia-ispm-15-heat-treated-wood-pallet-compliance-for-canadian-imports/",
+      "title": "CFIA ISPM 15 Heat-Treated Pallet Rules for Canadian Imports | InfoBuyers Canada",
+      "description": "Learn how CFIA enforces ISPM 15 for wood pallets and dunnage on Canadian imports: heat-treatment marks, documentation, CBSA holds, and Ontario importer steps.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/chinese-new-year-and-peak-season-production-cutoffs-for-canadian-orders/",
+      "url": "https://infobuyerscanada.ca/guides/chinese-new-year-and-peak-season-production-cutoffs-for-canadian-orders/",
+      "title": "Chinese New Year & Peak Season Production Cutoffs for Canadian Orders | InfoBuyers Canada",
+      "description": "Chinese New Year and peak season production cutoffs for Canadian importers: factory shutdown dates, booking deadlines, CBSA CARM clearance, and Ontario delivery planning.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/choosing-between-3pl-warehousing-and-direct-gta-container-destuffing/",
       "url": "https://infobuyerscanada.ca/guides/choosing-between-3pl-warehousing-and-direct-gta-container-destuffing/",
       "title": "GTA Container Destuffing vs. 3PL Warehousing | InfoBuyers Canada",
       "description": "In Southern Ontario, dependable outcomes with optimizing final-mile receiving & pallet storage across greater Toronto come from combining milestone-gated fact",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/cn-and-cpkc-intermodal-rail-drayage-planning-for-ontario-importers/",
+      "url": "https://infobuyerscanada.ca/guides/cn-and-cpkc-intermodal-rail-drayage-planning-for-ontario-importers/",
+      "title": "CN & CPKC Intermodal Drayage Planning for Ontario Importers | InfoBuyers Canada",
+      "description": "Plan CN and CPKC intermodal drayage for Ontario imports: terminal cut-offs, chassis pools, appointment systems, demurrage control and GTA delivery sequencing.",
       "lastmod": "2026-12-24"
     },
     {
@@ -5235,10 +5955,130 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/commercial-invoice-and-packing-list-requirements-for-cbsa-clearance/",
+      "url": "https://infobuyerscanada.ca/guides/commercial-invoice-and-packing-list-requirements-for-cbsa-clearance/",
+      "title": "Commercial Invoice & Packing List for CBSA Clearance | InfoBuyers Canada",
+      "description": "Learn exact data fields, CBSA CARM rules, and common errors on commercial invoices and packing lists for Canadian customs clearance and faster release.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/commercial-signage-and-display-fixture-import-crating-and-damage-prevention/",
+      "url": "https://infobuyerscanada.ca/guides/commercial-signage-and-display-fixture-import-crating-and-damage-prevention/",
+      "title": "Crating & Damage Prevention for Signage Imports | InfoBuyers Canada",
+      "description": "Learn how to crate commercial signage and display fixtures for safe import into Ontario and Canada. Prevent damage with proper packaging, ISPM 15, and carrier handling.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/comparing-air-express-vs-ocean-lcl-for-canadian-ecommerce-restocks/",
       "url": "https://infobuyerscanada.ca/guides/comparing-air-express-vs-ocean-lcl-for-canadian-ecommerce-restocks/",
       "title": "Air Express vs. Ocean LCL for Canadian Restocks | InfoBuyers Canada",
       "description": "For Canadian ecommerce brands, wholesalers, and commercial buyers evaluating Choosing Between Air Freight & LCL Ocean Shipping Without Stockouts in Toronto an",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/container-drayage-chassis-splits-and-gta-warehouse-appointment-scheduling/",
+      "url": "https://infobuyerscanada.ca/guides/container-drayage-chassis-splits-and-gta-warehouse-appointment-scheduling/",
+      "title": "Container Drayage Chassis Splits & GTA Warehouse Scheduling | InfoBuyers Canada",
+      "description": "Avoid demurrage and missed warehouse slots: how chassis splits, per-diem fees, and GTA appointment scheduling work for Ontario importers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/csa-and-cetl-electrical-certification-verification-for-canadian-imports/",
+      "url": "https://infobuyerscanada.ca/guides/csa-and-cetl-electrical-certification-verification-for-canadian-imports/",
+      "title": "CSA vs cETL Electrical Certification for Canadian Imports | InfoBuyers Canada",
+      "description": "Learn how to verify CSA, cETL, and ULC electrical certification for Canadian imports, avoid counterfeit marks, and meet Ontario ESA and CBSA requirements.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/cusma-usmca-certificate-of-origin-documentation-for-canadian-buyers/",
+      "url": "https://infobuyerscanada.ca/guides/cusma-usmca-certificate-of-origin-documentation-for-canadian-buyers/",
+      "title": "CUSMA/USMCA Certificate of Origin for Canadian Buyers | InfoBuyers Canada",
+      "description": "Learn how Canadian buyers complete and rely on the CUSMA/USMCA Certificate of Origin, avoid CBSA penalties, and secure duty savings on imports from the US and Mexico.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/customs-broker-vs-self-clearance-commercial-accounting-declarations-canada/",
+      "url": "https://infobuyerscanada.ca/guides/customs-broker-vs-self-clearance-commercial-accounting-declarations-canada/",
+      "title": "Customs Broker vs Self-Clearance: Commercial Accounting Explained | InfoBuyers Canada",
+      "description": "Compare using a licensed customs broker versus self-clearing commercial goods in Canada. Learn CBSA CARM requirements, accounting declaration rules, and Ontario logistics.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/customs-valuation-methods-and-assists-tooling-declarations-to-cbsa/",
+      "url": "https://infobuyerscanada.ca/guides/customs-valuation-methods-and-assists-tooling-declarations-to-cbsa/",
+      "title": "CBSA Customs Valuation Methods & Assists Tooling Declarations | InfoBuyers Canada",
+      "description": "Learn CBSA's six valuation methods, how to declare assists like tooling and moulds, and avoid valuation adjustments on your next Canadian import entry.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/dangerous-goods-dg-and-lithium-battery-imdg-iata-rules-for-canada/",
+      "url": "https://infobuyerscanada.ca/guides/dangerous-goods-dg-and-lithium-battery-imdg-iata-rules-for-canada/",
+      "title": "Dangerous Goods & Lithium Battery Shipping Rules for Canada | InfoBuyers Canada",
+      "description": "Navigate IMDG, IATA, and Canadian regulations for importing lithium batteries and dangerous goods. Understand UN 38.3, packaging, labelling, and CBSA compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/demurrage-detention-and-container-return-avoidance-at-canadian-ports/",
+      "url": "https://infobuyerscanada.ca/guides/demurrage-detention-and-container-return-avoidance-at-canadian-ports/",
+      "title": "Demurrage & Detention Avoidance at Canadian Ports | InfoBuyers Canada",
+      "description": "Practical guide for Canadian importers to avoid demurrage, detention, and container return penalties at Vancouver, Montreal, and Toronto ports with CBSA CARM and carrier workflows.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/diversifying-canadian-supply-chains-across-vietnam-india-mexico-and-turkey/",
+      "url": "https://infobuyerscanada.ca/guides/diversifying-canadian-supply-chains-across-vietnam-india-mexico-and-turkey/",
+      "title": "Diversifying Canadian Supply Chains: Vietnam, India, Mexico, Turkey | InfoBuyers Canada",
+      "description": "Practical guide for Ontario importers on diversifying supply chains across Vietnam, India, Mexico and Turkey with customs, logistics and compliance steps.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/dual-sourcing-and-safety-stock-formulas-for-seasonal-canadian-importers/",
+      "url": "https://infobuyerscanada.ca/guides/dual-sourcing-and-safety-stock-formulas-for-seasonal-canadian-importers/",
+      "title": "Dual Sourcing & Safety Stock Formulas for Seasonal Canadian Importers | InfoBuyers Canada",
+      "description": "Learn how to calculation safety stock, lead-time variability, and dual sourcing strategies for seasonal Canadian importers. Reduce stockouts, manage CBSA CARM, and keep Ontario shelves full.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/during-production-inspection-dupro-and-container-loading-supervision/",
+      "url": "https://infobuyerscanada.ca/guides/during-production-inspection-dupro-and-container-loading-supervision/",
+      "title": "DUPRO & Container Loading Inspections for Canadian Importers | InfoBuyers Canada",
+      "description": "Learn how DUPRO and container loading supervision protect Canadian importers from defective goods, short shipments, and CBSA delays. Practical Ontario-focused guide.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/esg-and-canadian-forced-labour-supply-chain-reporting-bill-s211-checklist/",
+      "url": "https://infobuyerscanada.ca/guides/esg-and-canadian-forced-labour-supply-chain-reporting-bill-s211-checklist/",
+      "title": "ESG & Forced Labour Supply Chain Reporting: Bill S-211 Checklist | InfoBuyers Canada",
+      "description": "A step-by-step Bill S-211 checklist for Canadian importers: supplier mapping, ESG due diligence, CBSA CARM links, and Ontario-specific supply chain reporting.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/european-union-ceta-tariff-elimination-sourcing-guide-for-canadian-buyers/",
+      "url": "https://infobuyerscanada.ca/guides/european-union-ceta-tariff-elimination-sourcing-guide-for-canadian-buyers/",
+      "title": "CETA Tariff Elimination Sourcing Guide for Canadian Buyers | InfoBuyers Canada",
+      "description": "Practical guide for Ontario buyers on CETA tariff elimination: rules of origin, proofs of origin, CBSA CARM, and supplier vetting from the EU.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/factory-audit-iso-9001-and-social-compliance-verification-before-po/",
+      "url": "https://infobuyerscanada.ca/guides/factory-audit-iso-9001-and-social-compliance-verification-before-po/",
+      "title": "Factory Audit ISO 9001 & Social Compliance Before PO | InfoBuyers Canada",
+      "description": "A practical guide for Ontario importers on verifying ISO 9001 certificates and social compliance through factory audits before issuing a purchase order to overseas suppliers.",
       "lastmod": "2026-12-24"
     },
     {
@@ -5251,11 +6091,107 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/freight-forwarder-rfp-and-service-level-agreement-checklist-in-canada/",
+      "url": "https://infobuyerscanada.ca/guides/freight-forwarder-rfp-and-service-level-agreement-checklist-in-canada/",
+      "title": "Freight Forwarder RFP & SLA Checklist for Canadian Importers | InfoBuyers Canada",
+      "description": "A practical checklist for Canadian importers running a freight forwarder RFP and drafting an SLA with clear KPIs, CARM roles, liability caps, and audit rights.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/fx-hedging-and-usd-cad-forward-contracts-for-canadian-import-margins/",
+      "url": "https://infobuyerscanada.ca/guides/fx-hedging-and-usd-cad-forward-contracts-for-canadian-import-margins/",
+      "title": "FX Hedging & USD Forward Contracts for Import Margins | InfoBuyers Canada",
+      "description": "How Canadian importers use USD forward contracts and staged FX hedging to lock landed costs, protect margins and time payments to supplier deposits and CBSA duties.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/golden-sample-approval-and-tolerance-spec-sheets-for-oem-manufacturing/",
+      "url": "https://infobuyerscanada.ca/guides/golden-sample-approval-and-tolerance-spec-sheets-for-oem-manufacturing/",
+      "title": "Golden Sample Approval & Tolerance Spec Sheets for OEM Manufacturing | InfoBuyers Canada",
+      "description": "How Canadian importers use golden samples and tolerance spec sheets to approve OEM factories, avoid mass-production disputes, and clear CBSA compliance checks.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/gst-import-input-tax-credits-itc-reconciliation-for-canadian-importers/",
+      "url": "https://infobuyerscanada.ca/guides/gst-import-input-tax-credits-itc-reconciliation-for-canadian-importers/",
+      "title": "GST Import Input Tax Credits & ITC Reconciliation Guide | InfoBuyers Canada",
+      "description": "Learn how Canadian importers claim GST/HST input tax credits on commercial imports, match CBSA B3 data to tax filings, and reconcile ITC claims without errors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/handling-supplier-defects-chargebacks-and-rework-claims-internationally/",
+      "url": "https://infobuyerscanada.ca/guides/handling-supplier-defects-chargebacks-and-rework-claims-internationally/",
+      "title": "Supplier Defects, Chargebacks & Rework Claims Internationally | InfoBuyers Canada",
+      "description": "A practical guide for Ontario and Canadian importers on documenting supplier defects, issuing chargebacks, claiming rework costs, and enforcing recovery under Incoterms.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/health-canada-ccpsa-consumer-product-safety-compliance-for-importers/",
+      "url": "https://infobuyerscanada.ca/guides/health-canada-ccpsa-consumer-product-safety-compliance-for-importers/",
+      "title": "Health Canada CCPSA Compliance for Canadian Importers | InfoBuyers Canada",
+      "description": "Health Canada CCPSA compliance guide for Canadian importers: documentation, labelling, testing, CBSA holds, and recalls for Ontario wholesalers and e-commerce brands.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/importing-architectural-hardware-and-fasteners-into-ontario-supply-chains/",
+      "url": "https://infobuyerscanada.ca/guides/importing-architectural-hardware-and-fasteners-into-ontario-supply-chains/",
+      "title": "Importing Architectural Hardware & Fasteners into Ontario | InfoBuyers Canada",
+      "description": "Practical guide to importing architectural hardware and fasteners into Ontario: CBSA classification, CARM, CSA/cETL compliance, AQL inspection and freight.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/importing-packaging-corrugated-boxes-and-custom-mailers-for-canadian-retail/",
+      "url": "https://infobuyerscanada.ca/guides/importing-packaging-corrugated-boxes-and-custom-mailers-for-canadian-retail/",
+      "title": "Importing Corrugated Boxes & Custom Mailers to Canada | InfoBuyers Canada",
+      "description": "Learn how to import corrugated boxes and custom mailers to Canada—CBSA classification, duty, product compliance, supplier vetting, and freight from Ontario.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/importing-plumbing-faucets-and-fixtures-with-csa-b125-and-cupc-approval/",
+      "url": "https://infobuyerscanada.ca/guides/importing-plumbing-faucets-and-fixtures-with-csa-b125-and-cupc-approval/",
+      "title": "CSA B125 & cUPC Faucet Import Guide for Canada | InfoBuyers Canada",
+      "description": "Learn how to import plumbing faucets and fixtures into Canada with CSA B125 and cUPC approval. CBSA CARM, supplier vetting, inspection, and Ontario compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/importing-textiles-and-apparel-ca-identification-number-and-care-labels/",
+      "url": "https://infobuyerscanada.ca/guides/importing-textiles-and-apparel-ca-identification-number-and-care-labels/",
+      "title": "CA Identification Number & Care Labels for Apparel Imports | InfoBuyers Canada",
+      "description": "Understand CA identification numbers, bilingual care labels, and Textile Labelling Act rules for importing apparel into Ontario and Canada. Avoid CBSA delays and penalties.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/incoterms-2020-exw-vs-fob-risk-transfer-for-canadian-factory-orders/",
+      "url": "https://infobuyerscanada.ca/guides/incoterms-2020-exw-vs-fob-risk-transfer-for-canadian-factory-orders/",
+      "title": "Incoterms 2020 EXW vs FOB: Risk Transfer for Canadian Orders | InfoBuyers Canada",
+      "description": "Compare EXW and FOB risk transfer under Incoterms 2020 for Canadian factory orders. Learn who bears loss, loading risk, export clearance, and CBSA implications.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/incoterms-fob-vs-ddp-vs-cif-for-canadian-importers/",
       "url": "https://infobuyerscanada.ca/guides/incoterms-fob-vs-ddp-vs-cif-for-canadian-importers/",
       "title": "Incoterms for Canadian Importers: FOB vs. DDP vs. CIF Shipping Terms",
       "description": "Avoid surprise port fees and customs liability—clear comparison of EXW, FOB, CIF, and DDP shipping terms when importing wholesale goods into Canada.",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/ised-ic-radio-and-wireless-equipment-certification-for-canadian-electronics/",
+      "url": "https://infobuyerscanada.ca/guides/ised-ic-radio-and-wireless-equipment-certification-for-canadian-electronics/",
+      "title": "ISED Certification for Canadian Radio & Wireless Electronics | InfoBuyers Canada",
+      "description": "How Canadian importers certify radio and wireless electronics to ISED standards: RSS compliance, certification marks, labelling, testing, and CBSA clearance.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "infobuyerscanada.ca",
@@ -5275,11 +6211,83 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/lcl-vs-air-break-even-weight-and-cbm-calculation-for-canadian-importers/",
+      "url": "https://infobuyerscanada.ca/guides/lcl-vs-air-break-even-weight-and-cbm-calculation-for-canadian-importers/",
+      "title": "LCL vs Air Break-Even Weight and CBM for Canadian Importers | InfoBuyers Canada",
+      "description": "Learn how to calculate the LCL vs air freight break-even weight and CBM for Canadian imports, including chargeable weight, Toronto gateway costs, and CBSA clearance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/letter-of-credit-vs-wire-transfer-milestone-terms-for-overseas-suppliers/",
+      "url": "https://infobuyerscanada.ca/guides/letter-of-credit-vs-wire-transfer-milestone-terms-for-overseas-suppliers/",
+      "title": "Letter of Credit vs Wire Transfer Milestone Terms | InfoBuyers Canada",
+      "description": "Compare letters of credit and wire transfer milestone terms for overseas suppliers, including CBSA CARM release, inspection holds, and Ontario import payment sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/managing-customs-exams-vacis-x-ray-and-cfia-holds-at-canadian-ports/",
+      "url": "https://infobuyerscanada.ca/guides/managing-customs-exams-vacis-x-ray-and-cfia-holds-at-canadian-ports/",
+      "title": "Managing Customs Exams: VACIS, X-Ray & CFIA Holds at Canadian Ports | InfoBuyers Canada",
+      "description": "A practical guide for Ontario importers on managing CBSA VACIS and x-ray exams, CFIA holds, demurrage, storage and release sequencing at Canadian ports.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/managing-factory-lead-times-around-overseas-holiday-shutdowns/",
       "url": "https://infobuyerscanada.ca/guides/managing-factory-lead-times-around-overseas-holiday-shutdowns/",
       "title": "Building Production Buffers Ahead of Peak Overseas Factory Holidays",
       "description": "Across Toronto and the GTA, successful building production buffers ahead of peak overseas factory holidays depends on prioritizing factory production buffer c",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/marine-cargo-insurance-all-risk-clauses-for-canadian-ocean-shipments/",
+      "url": "https://infobuyerscanada.ca/guides/marine-cargo-insurance-all-risk-clauses-for-canadian-ocean-shipments/",
+      "title": "Marine Cargo Insurance All Risk Clauses for Canadian Ocean Shipments | InfoBuyers Canada",
+      "description": "Marine cargo insurance all risk clauses explained for Canadian importers: coverage triggers, exclusions, Incoterms, CBSA CARM, and claims from Toronto to GTA.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/moq-negotiation-and-trial-order-structuring-with-overseas-factories/",
+      "url": "https://infobuyerscanada.ca/guides/moq-negotiation-and-trial-order-structuring-with-overseas-factories/",
+      "title": "MOQ Negotiation & Trial Order Structuring for Importers | InfoBuyers Canada",
+      "description": "How Canadian importers can negotiate lower factory MOQs, structure trial orders with staged volumes, and use deposit, inspection, and Incoterms terms that limit risk.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/most-favoured-nation-mfn-vs-gpt-tariff-treatment-at-canadian-customs/",
+      "url": "https://infobuyerscanada.ca/guides/most-favoured-nation-mfn-vs-gpt-tariff-treatment-at-canadian-customs/",
+      "title": "MFN vs GPT Tariff Treatment at Canadian Customs | InfoBuyers Canada",
+      "description": "Learn how MFN and GPT tariff treatment work at Canadian customs, which goods qualify, documentation rules, and how Ontario importers confirm the right treatment.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/ndas-nnn-agreements-and-mold-ownership-clauses-for-custom-tooling-imports/",
+      "url": "https://infobuyerscanada.ca/guides/ndas-nnn-agreements-and-mold-ownership-clauses-for-custom-tooling-imports/",
+      "title": "NDAs, NNN Agreements & Mold Ownership for Custom Tooling Imports | InfoBuyers Canada",
+      "description": "Learn how Canadian importers can structure NDAs, NNN agreements and mold ownership clauses to protect custom tooling, prevent IP leakage and secure possession of moulds.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/nearshoring-commercial-manufacturing-from-mexico-to-ontario-via-truckload/",
+      "url": "https://infobuyerscanada.ca/guides/nearshoring-commercial-manufacturing-from-mexico-to-ontario-via-truckload/",
+      "title": "Nearshoring Manufacturing Mexico to Ontario by Truckload | InfoBuyers Canada",
+      "description": "How Canadian importers shift production to Mexico and move goods to Ontario by truckload—customs, CUSMA, border transit, compliance, and procurement steps.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/negotiating-annual-framework-agreements-and-price-locks-with-b2b-vendors/",
+      "url": "https://infobuyerscanada.ca/guides/negotiating-annual-framework-agreements-and-price-locks-with-b2b-vendors/",
+      "title": "Negotiating Annual B2B Vendor Framework Agreements | InfoBuyers Canada",
+      "description": "Practical guide to negotiating annual framework agreements and price locks with B2B vendors for Canadian importers, covering FX, freight, compliance and CARM.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "infobuyerscanada.ca",
@@ -5299,6 +6307,14 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/ocean-fcl-20ft-vs-40ft-hc-container-loading-optimization-for-canada/",
+      "url": "https://infobuyerscanada.ca/guides/ocean-fcl-20ft-vs-40ft-hc-container-loading-optimization-for-canada/",
+      "title": "Ocean FCL 20ft vs 40ft HC Container Loading Guide | InfoBuyers Canada",
+      "description": "Compare 20ft and 40ft high cube FCL containers for Canadian importers: capacity, weight limits, loading efficiency, and CBSA compliance tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/ocean-freight-demurrage-and-port-detention-prevention-canada/",
       "url": "https://infobuyerscanada.ca/guides/ocean-freight-demurrage-and-port-detention-prevention-canada/",
       "title": "Preventing Ocean Freight Demurrage & Port Detention | InfoBuyers Canada",
@@ -5307,10 +6323,58 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/ocean-lcl-consolidation-deconsolidation-and-cfs-fees-in-toronto-and-vancouver/",
+      "url": "https://infobuyerscanada.ca/guides/ocean-lcl-consolidation-deconsolidation-and-cfs-fees-in-toronto-and-vancouver/",
+      "title": "LCL Consolidation, Deconsolidation & CFS Fees in Toronto/Vancouver | InfoBuyers Canada",
+      "description": "How LCL consolidation and deconsolidation work at Vancouver and Toronto CFS terminals, what charges apply, and how importers can audit and reduce landed costs.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/palletization-gs1-barcode-and-retail-routing-guide-compliance-in-canada/",
+      "url": "https://infobuyerscanada.ca/guides/palletization-gs1-barcode-and-retail-routing-guide-compliance-in-canada/",
+      "title": "Palletization, GS1 Barcode & Retail Routing Guide Compliance | InfoBuyers Canada",
+      "description": "How Ontario importers meet retailer palletization specs, GS1 barcode labels and routing guide rules to avoid chargebacks and dock rejections across Canada.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/plastic-injection-molding-dfm-review-and-t1-sample-signoff-for-canada/",
+      "url": "https://infobuyerscanada.ca/guides/plastic-injection-molding-dfm-review-and-t1-sample-signoff-for-canada/",
+      "title": "Plastic Injection Molding DFM Review & T1 Signoff Canada | InfoBuyers Canada",
+      "description": "A practical guide to injection molding DFM review and T1 sample signoff for Canadian importers, covering tooling, compliance, and CBSA clearance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/port-of-vancouver-vs-port-of-montreal-transit-times-to-gta-warehouses/",
+      "url": "https://infobuyerscanada.ca/guides/port-of-vancouver-vs-port-of-montreal-transit-times-to-gta-warehouses/",
+      "title": "Port of Vancouver vs Montreal to GTA Warehouse Transit | InfoBuyers Canada",
+      "description": "Transit times from the Port of Vancouver and Port of Montreal to Toronto-area warehouses, including rail, drayage, customs clearance, and scheduling trade-offs.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/pre-shipment-inspection-psi-and-aql-sampling-plans-for-canadian-buyers/",
+      "url": "https://infobuyerscanada.ca/guides/pre-shipment-inspection-psi-and-aql-sampling-plans-for-canadian-buyers/",
+      "title": "Pre-Shipment Inspection (PSI) and AQL Sampling Plans for Canadian Buyers | InfoBuyers Canada",
+      "description": "A practical guide to pre-shipment inspection and AQL sampling plans for Canadian importers: standards, lot sizes, defect classes, timing, and CBSA-ready records.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/private-label-packaging-and-bilingual-compliance-for-canada/",
       "url": "https://infobuyerscanada.ca/guides/private-label-packaging-and-bilingual-compliance-for-canada/",
       "title": "Private-Label Bilingual Packaging Compliance in Canada | InfoBuyers Canada",
       "description": "When scoping Meeting Canadian Bilingual Labelling & Electrical Safety Mark Rules across the Greater Toronto and Hamilton Area, focusing upfront on LCL cubic-m",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/private-label-vs-white-label-sourcing-for-canadian-ecommerce-brands/",
+      "url": "https://infobuyerscanada.ca/guides/private-label-vs-white-label-sourcing-for-canadian-ecommerce-brands/",
+      "title": "Private Label vs White Label Sourcing for Canadian E-Commerce Brands | InfoBuyers Canada",
+      "description": "Compare private label and white label sourcing for Canadian e-commerce brands: control, MOQs, compliance, CBSA clearance, and freight strategy.",
       "lastmod": "2026-12-24"
     },
     {
@@ -5331,10 +6395,146 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/quebec-charter-of-the-french-language-bill-96-packaging-requirements/",
+      "url": "https://infobuyerscanada.ca/guides/quebec-charter-of-the-french-language-bill-96-packaging-requirements/",
+      "title": "Bill 96 French Packaging Rules for Canadian Importers | InfoBuyers Canada",
+      "description": "A practical guide for Ontario and Canadian importers on Quebec Bill 96 packaging rules: French labelling, commercial documents, contracts, CSA and ULC marks, and CARM compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/reverse-logistics-and-warranty-spare-parts-stocking-for-imported-goods/",
+      "url": "https://infobuyerscanada.ca/guides/reverse-logistics-and-warranty-spare-parts-stocking-for-imported-goods/",
+      "title": "Reverse Logistics & Warranty Spare Parts Stocking for Canadian Importers | InfoBuyers Canada",
+      "description": "Learn how Canadian importers plan reverse logistics, warranty spare parts stocking, RMA handling, CBSA returns, and vendor recovery for factory-direct goods.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/rfq-specification-package-templates-for-multi-vendor-canadian-procurement/",
+      "url": "https://infobuyerscanada.ca/guides/rfq-specification-package-templates-for-multi-vendor-canadian-procurement/",
+      "title": "RFQ Specification Package Templates for Canadian Procurement | InfoBuyers Canada",
+      "description": "Learn how to structure RFQ specification packages for multi-vendor Canadian procurement, covering CBSA CARM, Incoterms, CSA/ULC compliance, and AQL inspection.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/simas-anti-dumping-and-countervailing-duty-checks-before-importing-to-canada/",
+      "url": "https://infobuyerscanada.ca/guides/simas-anti-dumping-and-countervailing-duty-checks-before-importing-to-canada/",
+      "title": "SIMAs, Anti-Dumping & Countervailing Duty Checks (Canada) | InfoBuyers Canada",
+      "description": "Learn how to check CBSA SIMAs, anti-dumping and countervailing duties before importing to Canada. Verify product scope, supplier, and HS codes to avoid penalties.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/sourcing-commercial-kitchen-stainless-equipment-with-nsf-and-csa-for-canada/",
+      "url": "https://infobuyerscanada.ca/guides/sourcing-commercial-kitchen-stainless-equipment-with-nsf-and-csa-for-canada/",
+      "title": "Sourcing Commercial Kitchen Stainless Equipment with NSF and CSA | InfoBuyers Canada",
+      "description": "A practical guide to sourcing commercial kitchen stainless steel equipment with NSF and CSA certification for Canadian buyers, covering customs, inspection, and logistics.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/sourcing-commercial-led-lighting-and-fixtures-with-dlc-and-cetl-for-canada/",
+      "url": "https://infobuyerscanada.ca/guides/sourcing-commercial-led-lighting-and-fixtures-with-dlc-and-cetl-for-canada/",
+      "title": "Sourcing Commercial LED Lighting with DLC and cETL for Canada | InfoBuyers Canada",
+      "description": "A practical guide to sourcing commercial LED lighting and fixtures with DLC listing and cETL certification for Canadian importers, covering CBSA clearance and supplier vetting.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/sourcing-furniture-and-upholstery-meeting-canadian-flammability-rules/",
+      "url": "https://infobuyerscanada.ca/guides/sourcing-furniture-and-upholstery-meeting-canadian-flammability-rules/",
+      "title": "Sourcing Furniture Meeting Canadian Flammability Rules | InfoBuyers Canada",
+      "description": "Learn how to source furniture and upholstery that meets Canadian flammability rules, from fabric testing to labeling, customs compliance, and supplier vetting.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/sourcing-industrial-ppe-and-safety-gear-meeting-csa-z94-and-z195-standards/",
+      "url": "https://infobuyerscanada.ca/guides/sourcing-industrial-ppe-and-safety-gear-meeting-csa-z94-and-z195-standards/",
+      "title": "Sourcing Industrial PPE Meeting CSA Z94 and Z195 | InfoBuyers Canada",
+      "description": "Import compliant industrial PPE from overseas factories. Navigate CSA Z94, Z195, cETL, bilingual labelling, and CBSA CARM for Ontario buyers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/sourcing-porcelain-tile-and-natural-stone-slabs-from-italy-spain-and-india/",
+      "url": "https://infobuyerscanada.ca/guides/sourcing-porcelain-tile-and-natural-stone-slabs-from-italy-spain-and-india/",
+      "title": "Sourcing Porcelain Tile & Stone Slabs from Italy, Spain, India | InfoBuyers Canada",
+      "description": "Practical guide for Ontario importers sourcing porcelain tile and natural stone slabs from Italy, Spain and India: supplier vetting, AQL, CBSA CARM, Incoterms and freight.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/sourcing-seasonal-outdoor-and-home-goods-direct-from-factories/",
       "url": "https://infobuyerscanada.ca/guides/sourcing-seasonal-outdoor-and-home-goods-direct-from-factories/",
       "title": "Direct Factory Sourcing for Seasonal Goods | InfoBuyers Canada",
       "description": "In Toronto and the GTA, dependable outcomes with planning factory production windows for Canadian spring & summer skus come from combining documented pre-prod",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/stainless-steel-and-aluminum-extrusion-mill-test-certificate-verification/",
+      "url": "https://infobuyerscanada.ca/guides/stainless-steel-and-aluminum-extrusion-mill-test-certificate-verification/",
+      "title": "Mill Test Certificate Verification for Metal Extrusions | InfoBuyers Canada",
+      "description": "Verify stainless steel and aluminum extrusion mill test certificates against ASTM/EN standards, CSA/cETL compliance, and CBSA requirements to avoid rejected imports at the Ontario border.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/temperature-controlled-reefer-container-logistics-for-canadian-buyers/",
+      "url": "https://infobuyerscanada.ca/guides/temperature-controlled-reefer-container-logistics-for-canadian-buyers/",
+      "title": "Reefer Container Logistics for Canadian Importers | InfoBuyers Canada",
+      "description": "Practical guide to reefer container shipping for Ontario importers: temperature setpoints, cold chain, CBSA clearance, port delays and supplier vetting.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/total-cost-of-ownership-tco-evaluation-for-commercial-b2b-equipment/",
+      "url": "https://infobuyerscanada.ca/guides/total-cost-of-ownership-tco-evaluation-for-commercial-b2b-equipment/",
+      "title": "TCO Evaluation for Commercial B2B Equipment Imports | InfoBuyers Canada",
+      "description": "Learn how to build a total cost of ownership model for commercial B2B equipment imported into Canada, covering duties, freight, compliance, energy, and downtime costs.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/trade-show-sourcing-prep-canton-fair-and-international-b2b-expos-canada/",
+      "url": "https://infobuyerscanada.ca/guides/trade-show-sourcing-prep-canton-fair-and-international-b2b-expos-canada/",
+      "title": "Trade Show Sourcing Prep: Canton Fair & B2B Expos for Canadian Importers | InfoBuyers Canada",
+      "description": "Practical trade show sourcing prep for Canadian importers: pre-show vetting, booth AQL checks, sample logistics, Incoterms, and CBSA compliance before Canton Fair.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/uk-canada-trade-continuity-origin-rules-for-commercial-imports/",
+      "url": "https://infobuyerscanada.ca/guides/uk-canada-trade-continuity-origin-rules-for-commercial-imports/",
+      "title": "UK-Canada Trade Continuity Origin Rules for Commercial Imports | InfoBuyers Canada",
+      "description": "Understand UK-Canada trade continuity origin rules for commercial imports: proofs of origin, tariff treatment, CBSA compliance, and record-keeping for Ontario buyers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/ulc-fire-and-building-material-listing-checks-for-ontario-commercial-buyers/",
+      "url": "https://infobuyerscanada.ca/guides/ulc-fire-and-building-material-listing-checks-for-ontario-commercial-buyers/",
+      "title": "ULC Fire & Building Material Listing Checks for Ontario Buyers | InfoBuyers Canada",
+      "description": "A practical guide for Ontario importers on verifying ULC fire and building material listings, CSA/cETL marks, CBSA clearance, and factory documentation before sourcing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/vendor-consolidation-hubs-in-shenzhen-ningbo-and-shanghai-for-multi-sku-orders/",
+      "url": "https://infobuyerscanada.ca/guides/vendor-consolidation-hubs-in-shenzhen-ningbo-and-shanghai-for-multi-sku-orders/",
+      "title": "Vendor Consolidation Hubs in Shenzhen, Ningbo, Shanghai | InfoBuyers Canada",
+      "description": "Plan multi-SKU sourcing through Shenzhen, Ningbo and Shanghai consolidation hubs: cargo receipts, QC, repacking, CBSA documentation and Ontario delivery timing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/verifying-direct-manufacturers-vs-trading-companies-in-asia-and-europe/",
+      "url": "https://infobuyerscanada.ca/guides/verifying-direct-manufacturers-vs-trading-companies-in-asia-and-europe/",
+      "title": "Verifying Direct Manufacturers vs Trading Companies Abroad | InfoBuyers Canada",
+      "description": "Learn how Canadian importers can verify Asian and European suppliers, distinguish factories from trading companies, and avoid compliance and quality risks before sourcing.",
       "lastmod": "2026-12-24"
     },
     {
@@ -5347,10 +6547,26 @@
     },
     {
       "site": "infobuyerscanada.ca",
+      "path": "/guides/weighted-vendor-scorecards-for-ontario-facility-and-construction-buyers/",
+      "url": "https://infobuyerscanada.ca/guides/weighted-vendor-scorecards-for-ontario-facility-and-construction-buyers/",
+      "title": "Weighted Vendor Scorecards for Ontario Facility Buyers | InfoBuyers Canada",
+      "description": "Build weighted vendor scorecards for Ontario facility and construction procurement: criteria, weights, scoring math, samples, and supplier approval.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
       "path": "/guides/wholesale-building-material-direct-importing-vaughan/",
       "url": "https://infobuyerscanada.ca/guides/wholesale-building-material-direct-importing-vaughan/",
       "title": "Direct Building Material & Hardware Importing in Vaughan | InfoBuyers Canada",
       "description": "When scoping Direct Building Material & Hardware Importing in Vaughan (Woodbridge & Surrounding Areas) across the Greater Toronto and Hamilton Area, focusing",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "infobuyerscanada.ca",
+      "path": "/guides/why-ddp-shipping-from-overseas-suppliers-creates-cbsa-audit-risk-in-canada/",
+      "url": "https://infobuyerscanada.ca/guides/why-ddp-shipping-from-overseas-suppliers-creates-cbsa-audit-risk-in-canada/",
+      "title": "DDP Shipping: Hidden CBSA Audit Risks for Canadian Importers | InfoBuyers Canada",
+      "description": "DDP terms can mask who is the importer of record. Learn how CBSA audits, CARM penalties, and vendor DDP declarations create risk for Ontario buyers.",
       "lastmod": "2026-12-24"
     },
     {
@@ -6531,6 +7747,14 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/abs-vs-pvc-system-15-dwv-piping-for-toronto-commercial-tenant-buildouts/",
+      "url": "https://torontobuildingsupply.ca/guides/abs-vs-pvc-system-15-dwv-piping-for-toronto-commercial-tenant-buildouts/",
+      "title": "ABS vs PVC System 15 DWV Piping for Toronto Tenant Buildouts | Toronto Building Supply",
+      "description": "Compare ABS and PVC System 15 DWV piping for Toronto commercial tenant buildouts: code compliance, fire ratings, noise, installation specs, and sourcing tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/acclimating-engineered-hardwood-and-plywood-ontario-winters/",
       "url": "https://torontobuildingsupply.ca/guides/acclimating-engineered-hardwood-and-plywood-ontario-winters/",
       "title": "Acclimating Engineered Hardwood & Cabinet Plywood in Ontario Winter Jobsites",
@@ -6544,6 +7768,14 @@
       "title": "Passing Ontario Legal-Suite Framing & Firestop Inspections First Time",
       "description": "Across Southern Ontario, Passing Ontario Legal-Suite Framing & Firestop Inspections First Time delivers dependable results when built around five-eighth-inch",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/acoustic-ceiling-tile-nrc-and-cac-ratings-for-toronto-commercial-suites/",
+      "url": "https://torontobuildingsupply.ca/guides/acoustic-ceiling-tile-nrc-and-cac-ratings-for-toronto-commercial-suites/",
+      "title": "NRC and CAC Ratings for Toronto Acoustic Ceiling Tiles | Toronto Building Supply",
+      "description": "Learn how NRC and CAC ratings affect acoustic ceiling tile selection for Toronto commercial suites, plus OBC compliance, installation specs, and substrate tips.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6563,6 +7795,54 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/acrylic-stucco-eifs-basecoat-and-fiberglass-mesh-specs-for-gta-walls/",
+      "url": "https://torontobuildingsupply.ca/guides/acrylic-stucco-eifs-basecoat-and-fiberglass-mesh-specs-for-gta-walls/",
+      "title": "Acrylic Stucco EIFS Basecoat & Mesh Specs | GTA Walls | Toronto Building Supply",
+      "description": "Specify acrylic stucco EIFS basecoat and fiberglass mesh for Toronto/GTA walls: OBC assemblies, mesh weight, embedment, moisture and fire ratings, and jobsite staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/air-barrier-tapes-and-window-flashing-sequences-for-ontario-envelopes/",
+      "url": "https://torontobuildingsupply.ca/guides/air-barrier-tapes-and-window-flashing-sequences-for-ontario-envelopes/",
+      "title": "Air Barrier Tapes & Window Flashing for Ontario Envelopes | Toronto Building Supply",
+      "description": "Spec-compliant tape selection, substrate prep, and window flashing sequencing for Ontario air barrier systems under the OBC — practical guidance for GTA crews.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/aluminum-extrusion-stair-nosings-and-transition-profiles-for-commercial-floors/",
+      "url": "https://torontobuildingsupply.ca/guides/aluminum-extrusion-stair-nosings-and-transition-profiles-for-commercial-floors/",
+      "title": "Aluminum Stair Nosings & Transition Profiles for Commercial Floors | Toronto Building Supply",
+      "description": "Specify aluminum stair nosings and transition profiles for commercial floors in Toronto and the GTA. Learn OBC slip-resistance, fire ratings, substrate fit, and staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/architectural-veneer-plywood-white-oak-vs-walnut-cores-for-gta-shops/",
+      "url": "https://torontobuildingsupply.ca/guides/architectural-veneer-plywood-white-oak-vs-walnut-cores-for-gta-shops/",
+      "title": "White Oak vs Walnut Cores for Veneer Plywood Panels | Toronto Building Supply",
+      "description": "Compare white oak and walnut veneer plywood cores for GTA millwork shops: substrate options, adhesive specs, moisture and fire ratings, and panel sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/attic-baffles-ridge-vents-and-soffit-intake-materials-for-gta-roofs/",
+      "url": "https://torontobuildingsupply.ca/guides/attic-baffles-ridge-vents-and-soffit-intake-materials-for-gta-roofs/",
+      "title": "Attic Baffles, Ridge Vents & Soffit Intake for GTA Roofs | Toronto Building Supply",
+      "description": "Specify attic baffles, ridge vents and soffit intake for Toronto-area roofs: OBC ventilation ratios, ice-dam control, and staged jobsite delivery.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/backwater-valves-sump-basins-and-drainage-aggregate-for-gta-basements/",
+      "url": "https://torontobuildingsupply.ca/guides/backwater-valves-sump-basins-and-drainage-aggregate-for-gta-basements/",
+      "title": "Backwater Valves, Sump Basins & Drainage Aggregate for GTA Basements | Toronto Building Supply",
+      "description": "How backwater valves, sump basins and drainage aggregate work together in GTA basements, with OBC notes, install sequence, substrate specs and common errors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/baltic-birch-vs-pre-finished-maple-plywood-for-gta-millwork/",
       "url": "https://torontobuildingsupply.ca/guides/baltic-birch-vs-pre-finished-maple-plywood-for-gta-millwork/",
       "title": "Comparing Void-Free Baltic Birch & UV Pre-Finished Maple Sheet Goods",
@@ -6571,11 +7851,35 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/basement-egress-window-wells-and-drainage-gravel-specs-in-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/basement-egress-window-wells-and-drainage-gravel-specs-in-ontario/",
+      "title": "Basement Egress Window Wells & Drainage Gravel Specs | Toronto Building Supply",
+      "description": "Learn Ontario Building Code specs for basement egress window wells, including drainage gravel sizing, clearances, and waterproofing details for Toronto contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/boom-truck-vs-moffett-forklift-jobsite-delivery-planning-in-downtown-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/boom-truck-vs-moffett-forklift-jobsite-delivery-planning-in-downtown-toronto/",
+      "title": "Boom Truck vs Moffett Forklift: Toronto Delivery Planning | Toronto Building Supply",
+      "description": "Compare boom truck and Moffett forklift deliveries for downtown Toronto jobsites. Learn access, staging, OBC compliance, and scheduling tips for contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/cabinet-plywood-and-mr-mdf-sheet-supply-etobicoke/",
       "url": "https://torontobuildingsupply.ca/guides/cabinet-plywood-and-mr-mdf-sheet-supply-etobicoke/",
       "title": "Cabinet Plywood & MR-MDF Sheet Supply in Etobicoke (The Kingsway & Surrounding Areas)",
       "description": "Planning Cabinet Plywood & MR-MDF Sheet Supply in Etobicoke (The Kingsway & Surrounding Areas) in Vaughan, Markham, and Mississauga starts with verifying ULC-",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/cedar-vs-composite-deck-fascia-and-hidden-clip-framing-materials-gta/",
+      "url": "https://torontobuildingsupply.ca/guides/cedar-vs-composite-deck-fascia-and-hidden-clip-framing-materials-gta/",
+      "title": "Cedar vs Composite Deck Fascia & Hidden Clip Framing | Toronto Building Supply",
+      "description": "Compare cedar and composite deck fascia, hidden clip fastener systems, framing compatibility, OBC details, and GTA moisture and freeze-thaw performance.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6595,10 +7899,74 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/cmu-concrete-block-grouting-and-rebar-doweling-for-toronto-foundations/",
+      "url": "https://torontobuildingsupply.ca/guides/cmu-concrete-block-grouting-and-rebar-doweling-for-toronto-foundations/",
+      "title": "CMU Grouting & Rebar Doweling for Toronto Foundations | Toronto Building Supply",
+      "description": "Specify CMU grout, rebar dowels, lap splices, and bond-beam details for Toronto and GTA foundations per Ontario Building Code and CSA A371.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/commercial-entry-storefront-aluminum-thresholds-and-weatherstripping-gta/",
+      "url": "https://torontobuildingsupply.ca/guides/commercial-entry-storefront-aluminum-thresholds-and-weatherstripping-gta/",
+      "title": "Commercial Entry Storefront Aluminum Thresholds & Weatherstripping GTA | Toronto Building Supply",
+      "description": "Specify commercial storefront aluminum thresholds and weatherstripping for GTA projects: OBC compliance, thermal breaks, acoustic seals, and jobsite staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/commercial-grade-lvt-and-sheet-vinyl-adhesive-selection-for-gta-retail/",
+      "url": "https://torontobuildingsupply.ca/guides/commercial-grade-lvt-and-sheet-vinyl-adhesive-selection-for-gta-retail/",
+      "title": "LVT & Sheet Vinyl Adhesive Selection for GTA Retail | Toronto Building Supply",
+      "description": "Choose commercial-grade LVT and sheet vinyl adhesives for GTA retail floors: substrate moisture limits, trowel sizes, flash times, and Ontario code assemblies.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/commercial-steel-studs-track-and-hat-channels-in-toronto/",
       "url": "https://torontobuildingsupply.ca/guides/commercial-steel-studs-track-and-hat-channels-in-toronto/",
       "title": "Commercial Steel Studs, Track & Hat Channels | Toronto Building Supply",
       "description": "For GTA general contractors, millwork shops, and framing crews evaluating Stocking 25-Gauge & 20-Gauge Steel Framing for GTA Commercial Buildouts in Durham an",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/commercial-washroom-frp-wall-panels-and-pvc-moldings-for-gta-restaurants/",
+      "url": "https://torontobuildingsupply.ca/guides/commercial-washroom-frp-wall-panels-and-pvc-moldings-for-gta-restaurants/",
+      "title": "Commercial Washroom FRP Panels & PVC Mouldings | GTA | Toronto Building Supply",
+      "description": "FRP wall panels and PVC mouldings for GTA restaurant washrooms: specs, installation, substrate prep, moisture and fire ratings, and Ontario Code compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/copper-type-l-vs-pex-a-expansion-plumbing-supply-materials-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/copper-type-l-vs-pex-a-expansion-plumbing-supply-materials-ontario/",
+      "title": "Copper Type L vs PEX A Expansion Plumbing Supply Ontario | Toronto Building Supply",
+      "description": "Compare copper Type L and PEX A expansion for Ontario plumbing supply, including OBC compliance, pressure ratings, installation specs, and GTA jobsite staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/crystalline-vs-elastomeric-foundation-waterproofing-for-gta-basements/",
+      "url": "https://torontobuildingsupply.ca/guides/crystalline-vs-elastomeric-foundation-waterproofing-for-gta-basements/",
+      "title": "Crystalline vs Elastomeric Foundation Waterproofing for GTA Basements | Toronto Building Supply",
+      "description": "Compare crystalline and elastomeric foundation waterproofing for Toronto and GTA basements—substrate compatibility, crack bridging, OBC compliance, and installation specs.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/deflection-head-track-and-slip-track-installation-for-gta-office-walls/",
+      "url": "https://torontobuildingsupply.ca/guides/deflection-head-track-and-slip-track-installation-for-gta-office-walls/",
+      "title": "Deflection Head Track & Slip Track Installation for GTA Office Walls | Toronto Building Supply",
+      "description": "Spec deflection head track and slip track for GTA office demising walls: OBC deflections, fastener spacing, sealant gaps, and sequencing for steel stud partitions.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/dimpled-foundation-drainage-membranes-and-weeping-tile-specs-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/dimpled-foundation-drainage-membranes-and-weeping-tile-specs-ontario/",
+      "title": "Dimpled Foundation Drainage Membranes & Weeping Tile Specs | Toronto Building Supply",
+      "description": "A practical guide to dimpled foundation drainage membranes and weeping tile specs in Ontario, covering OBC compliance, installation, and substrate compatibility.",
       "lastmod": "2026-12-24"
     },
     {
@@ -6616,6 +7984,54 @@
       "title": "Type X Drywall & Acoustic Insulation Supply in North York (Willowdale & Surrounding Areas)",
       "description": "Planning Type X Drywall & Acoustic Insulation Supply in North York (Willowdale & Surrounding Areas) in Southern Ontario starts with verifying five-eighth-inch",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/dust-containment-zip-poles-and-negative-air-poly-sheeting-for-toronto-renos/",
+      "url": "https://torontobuildingsupply.ca/guides/dust-containment-zip-poles-and-negative-air-poly-sheeting-for-toronto-renos/",
+      "title": "Dust Containment Zip Poles & Negative Air Poly Sheeting for Toronto Renos | Toronto Building Supply",
+      "description": "How to stage dust containment with zip poles and negative air poly sheeting on Toronto reno sites: Ontario code assemblies, fire ratings, and moisture control tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/epdm-vs-tpo-flat-roof-membranes-for-toronto-commercial-parapets/",
+      "url": "https://torontobuildingsupply.ca/guides/epdm-vs-tpo-flat-roof-membranes-for-toronto-commercial-parapets/",
+      "title": "EPDM vs TPO Flat Roof Membranes Toronto Commercial Parapets | Toronto Building Supply",
+      "description": "Compare EPDM and TPO flat roof membranes for Toronto commercial parapets: OBC compliance, seam strength, weather resistance, and installation details.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/epoxy-coated-vs-black-rebar-and-welded-wire-mesh-for-gta-driveway-slabs/",
+      "url": "https://torontobuildingsupply.ca/guides/epoxy-coated-vs-black-rebar-and-welded-wire-mesh-for-gta-driveway-slabs/",
+      "title": "Epoxy-Coated vs Black Rebar for GTA Driveway Slabs | Toronto Building Supply",
+      "description": "Compare epoxy-coated rebar, black rebar, and welded wire mesh for GTA driveway slabs: corrosion, cover, OBC assemblies, and installation details.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/epoxy-vs-urethane-grout-for-commercial-kitchens-and-wet-areas-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/epoxy-vs-urethane-grout-for-commercial-kitchens-and-wet-areas-toronto/",
+      "title": "Epoxy vs Urethane Grout for Commercial Kitchens | Toronto | Toronto Building Supply",
+      "description": "Compare epoxy and urethane grout for commercial kitchens and wet areas in Toronto: chemical resistance, OBC assemblies, tile movement, and installation sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/estimating-drywall-sheet-counts-mud-and-corner-bead-for-gta-crews/",
+      "url": "https://torontobuildingsupply.ca/guides/estimating-drywall-sheet-counts-mud-and-corner-bead-for-gta-crews/",
+      "title": "Drywall Sheet, Mud & Corner Bead Estimating for GTA Crews | Toronto Building Supply",
+      "description": "Accurate drywall takeoff for Toronto and GTA crews: sheet counts, mud yield, corner bead, and waste factors based on Ontario Building Code assemblies and standard board sizes.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/expanding-low-pressure-window-and-door-foam-for-ontario-installations/",
+      "url": "https://torontobuildingsupply.ca/guides/expanding-low-pressure-window-and-door-foam-for-ontario-installations/",
+      "title": "Expanding Low-Pressure Foam for Ontario Window & Door Jobs | Toronto Building Supply",
+      "description": "How low-pressure expanding foam works for Ontario window and door installs: gaps, substrate compatibility, cold-weather limits, and OBC air-barrier requirements.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6643,11 +8059,35 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/exterior-rigid-xps-vs-polyiso-continuous-insulation-ontario-sb12/",
+      "url": "https://torontobuildingsupply.ca/guides/exterior-rigid-xps-vs-polyiso-continuous-insulation-ontario-sb12/",
+      "title": "Exterior XPS vs Polyiso Continuous Insulation for SB-12 | Toronto Building Supply",
+      "description": "Compare exterior rigid XPS and polyiso for SB-12 continuous insulation in Ontario. Learn R-values, moisture behaviour, fire ratings, and installation details for GTA builds.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/exterior-sheathing-osb-vs-plywood-for-ontario-additions/",
       "url": "https://torontobuildingsupply.ca/guides/exterior-sheathing-osb-vs-plywood-for-ontario-additions/",
       "title": "Exterior Sheathing: OSB vs. Canadian Spruce Plywood for Ontario Additions",
       "description": "Compare tongue-and-groove OSB and CDX/spruce exterior plywood sheathing for GTA home additions, garden suites, and roof decks—moisture swell, nail holding, and drying.",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/fiber-cement-siding-vs-engineered-wood-cladding-for-gta-exteriors/",
+      "url": "https://torontobuildingsupply.ca/guides/fiber-cement-siding-vs-engineered-wood-cladding-for-gta-exteriors/",
+      "title": "Fiber Cement vs Engineered Wood Cladding: GTA Exteriors | Toronto Building Supply",
+      "description": "Compare fiber cement and engineered wood cladding for GTA exteriors: OBC compliance, moisture and fire ratings, installation specs, and material selection for Ontario builds.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/fire-rated-20-minute-and-45-minute-suite-entry-doors-ontario-obc/",
+      "url": "https://torontobuildingsupply.ca/guides/fire-rated-20-minute-and-45-minute-suite-entry-doors-ontario-obc/",
+      "title": "Fire-Rated 20 & 45 Minute Suite Entry Doors: Ontario OBC Guide | Toronto Building Supply",
+      "description": "A technical guide to 20-minute and 45-minute fire-rated suite entry doors in Ontario: OBC assemblies, hardware, ratings, and installation tips for GTA contractors.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6683,11 +8123,83 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/fire-rated-type-x-vs-type-c-gypsum-board-for-ontario-secondary-suites/",
+      "url": "https://torontobuildingsupply.ca/guides/fire-rated-type-x-vs-type-c-gypsum-board-for-ontario-secondary-suites/",
+      "title": "Fire-Rated Type X vs Type C Gypsum Board for Ontario Secondary Suites | Toronto Building Supply",
+      "description": "Compare Type X and Type C gypsum board for fire-rated separation in Ontario secondary suites: fire ratings, OBC compliance, installation tips, and sourcing in the GTA.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/firestop-intumescent-caulk-and-mineral-wool-safing-for-ontario-penetrations/",
+      "url": "https://torontobuildingsupply.ca/guides/firestop-intumescent-caulk-and-mineral-wool-safing-for-ontario-penetrations/",
+      "title": "Firestop Intumescent Caulk & Mineral Wool Safing Guide | Toronto Building Supply",
+      "description": "How intumescent caulk and mineral wool safing work together in Ontario fire-rated penetration seals, plus OBC compliance, testing and jobsite tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/galvanized-joist-hangers-hurricane-ties-and-post-bases-for-gta-framing/",
+      "url": "https://torontobuildingsupply.ca/guides/galvanized-joist-hangers-hurricane-ties-and-post-bases-for-gta-framing/",
+      "title": "Galvanized Joist Hangers, Hurricane Ties & Post Bases | GTA | Toronto Building Supply",
+      "description": "Learn how to select and install galvanized joist hangers, hurricane ties, and post bases for GTA framing. Covers OBC compliance, coatings, fasteners, and inspection tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/galvanized-sheet-metal-ductwork-and-foil-faced-duct-wrap-for-gta-hvac/",
+      "url": "https://torontobuildingsupply.ca/guides/galvanized-sheet-metal-ductwork-and-foil-faced-duct-wrap-for-gta-hvac/",
+      "title": "Galvanized Ductwork & Foil Duct Wrap for GTA HVAC | Toronto Building Supply",
+      "description": "Specify galvanized ductwork and foil-faced duct wrap for GTA HVAC projects: OBC assembly ratings, R-values, vapour barriers, sealing, and jobsite staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/galvanized-vs-aluminum-drip-edge-and-step-flashing-in-gta-winters/",
+      "url": "https://torontobuildingsupply.ca/guides/galvanized-vs-aluminum-drip-edge-and-step-flashing-in-gta-winters/",
+      "title": "Galvanized vs Aluminum Drip Edge & Step Flashing in GTA Winters | Toronto Building Supply",
+      "description": "Compare galvanized steel and aluminum drip edge and step flashing for GTA winters. Learn OBC compliance, ice-dam resilience, substrate compatibility, and jobsite staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/garage-fire-separation-drywall-and-self-closing-door-hardware-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/garage-fire-separation-drywall-and-self-closing-door-hardware-ontario/",
+      "title": "Garage Fire Separation Drywall & Self-Closing Door Hardware | Ontario | Toronto Building Supply",
+      "description": "Specify the correct Ontario garage fire separation drywall assembly and self-closing door hardware, including OBC ratings, framing, fasteners, and jobsite staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/hardwood-subfloor-prep-self-levelling-underlayment-vs-plywood/",
       "url": "https://torontobuildingsupply.ca/guides/hardwood-subfloor-prep-self-levelling-underlayment-vs-plywood/",
       "title": "Subfloor Prep for Engineered Hardwood & LVP: Self-Leveller vs. Plywood",
       "description": "Throughout Southern Ontario, GTA general contractors, millwork shops, and framing crews achieve lasting value on Subfloor Prep for Engineered Hardwood & LVP b",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/heated-floor-hydronic-vs-electric-mat-underlayment-materials-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/heated-floor-hydronic-vs-electric-mat-underlayment-materials-toronto/",
+      "title": "Heated Floor Hydronic vs Electric Mat Underlayment Guide | Toronto Building Supply",
+      "description": "Compare hydronic and electric mat heated floor underlayment materials, assembly specs, and Ontario Building Code considerations for Toronto contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/high-early-strength-concrete-mixes-and-cold-weather-admixtures-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/high-early-strength-concrete-mixes-and-cold-weather-admixtures-ontario/",
+      "title": "High Early Strength Concrete Mixes & Cold Weather Admixtures in Ontario | Toronto Building Supply",
+      "description": "A technical guide to high early strength concrete mixes, cold weather admixtures, curing, and OBC compliance for Toronto and GTA contractors pouring in Ontario.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/kiln-dried-spf-no-2-vs-select-structural-framing-lumber-in-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/kiln-dried-spf-no-2-vs-select-structural-framing-lumber-in-toronto/",
+      "title": "Kiln Dried SPF No. 2 vs Select Structural Lumber | Toronto Building Supply",
+      "description": "Compare kiln dried SPF No. 2 and Select Structural framing lumber for Toronto jobsites: strength, moisture, OBC compliance, and where each grade belongs.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6699,10 +8211,42 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/level-4-vs-level-5-drywall-skim-coat-materials-for-critical-lighting/",
+      "url": "https://torontobuildingsupply.ca/guides/level-4-vs-level-5-drywall-skim-coat-materials-for-critical-lighting/",
+      "title": "Level 4 vs Level 5 Drywall Skim Coat Materials for Critical Lighting | Toronto Building Supply",
+      "description": "Compare Level 4 and Level 5 drywall skim coat materials for critical lighting. Learn when to specify Level 5, which compounds to use, and Ontario jobsite best practices.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/liquid-applied-vs-sheet-waterproofing-membranes-for-toronto-showers/",
+      "url": "https://torontobuildingsupply.ca/guides/liquid-applied-vs-sheet-waterproofing-membranes-for-toronto-showers/",
+      "title": "Liquid vs Sheet Waterproofing for Toronto Showers | Toronto Building Supply",
+      "description": "Compare liquid-applied and sheet waterproofing membranes for Toronto showers: OBC compliance, substrate prep, cure times, seams, and tile adhesion in GTA builds.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/lvl-beams-and-framing-lumber-delivery-ajax/",
       "url": "https://torontobuildingsupply.ca/guides/lvl-beams-and-framing-lumber-delivery-ajax/",
       "title": "LVL Beams & Framing Lumber Delivery in Ajax | Toronto Building Supply",
       "description": "For GTA general contractors, millwork shops, and framing crews evaluating LVL Beams & Framing Lumber Delivery in Ajax (Riverside & Surrounding Areas) in Ontar",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/lvl-vs-lsl-engineered-beams-for-ontario-load-bearing-openings/",
+      "url": "https://torontobuildingsupply.ca/guides/lvl-vs-lsl-engineered-beams-for-ontario-load-bearing-openings/",
+      "title": "LVL vs LSL Engineered Beams for Ontario Load-Bearing Openings | Toronto Building Supply",
+      "description": "Compare LVL and LSL engineered beams for Ontario load-bearing openings: spans, OBC compliance, moisture and fire performance, and installation tips for GTA builds.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/marine-grade-vs-exterior-douglas-fir-plywood-for-ontario-millwork/",
+      "url": "https://torontobuildingsupply.ca/guides/marine-grade-vs-exterior-douglas-fir-plywood-for-ontario-millwork/",
+      "title": "Marine vs Exterior Douglas Fir Plywood for Ontario Millwork | Toronto Building Supply",
+      "description": "Compare marine grade and exterior Douglas fir plywood for Ontario millwork. Learn specs, OBC assemblies, moisture and fire ratings, and substrate compatibility.",
       "lastmod": "2026-12-24"
     },
     {
@@ -6715,10 +8259,42 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/melamine-thermally-fused-laminate-tfl-sheet-grades-for-ontario-closets/",
+      "url": "https://torontobuildingsupply.ca/guides/melamine-thermally-fused-laminate-tfl-sheet-grades-for-ontario-closets/",
+      "title": "Melamine TFL Sheet Grades for Ontario Closet Builds | Toronto Building Supply",
+      "description": "Guide to melamine TFL sheet grades for Ontario closet and storage builds: core types, particleboard vs MDF, moisture, fire and substrate tips for GTA contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/mineral-wool-cavity-insulation-and-acoustic-batts-for-gta-renovations/",
+      "url": "https://torontobuildingsupply.ca/guides/mineral-wool-cavity-insulation-and-acoustic-batts-for-gta-renovations/",
+      "title": "Mineral Wool Cavity Insulation & Acoustic Batts for GTA Renovations | Toronto Building Supply",
+      "description": "How GTA renovators should specify mineral wool cavity insulation and acoustic batts: OBC compliance, fire and sound ratings, vapour barriers, and jobsite staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/moisture-resistant-greenboard-and-cement-board-for-wet-areas/",
       "url": "https://torontobuildingsupply.ca/guides/moisture-resistant-greenboard-and-cement-board-for-wet-areas/",
       "title": "Moisture-Resistant Drywall vs. Cement Board | Toronto Building Supply",
       "description": "Throughout the Greater Toronto and Hamilton Area, GTA general contractors, millwork shops, and framing crews achieve lasting value on Choosing the Right Wet-A",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/moisture-resistant-mdf-vs-hdf-for-toronto-custom-cabinet-doors/",
+      "url": "https://torontobuildingsupply.ca/guides/moisture-resistant-mdf-vs-hdf-for-toronto-custom-cabinet-doors/",
+      "title": "Moisture Resistant MDF vs HDF for Toronto Cabinet Doors | Toronto Building Supply",
+      "description": "Compare moisture-resistant MDF and HDF for Toronto custom cabinet doors: OBC assemblies, substrate compatibility, moisture ratings, and jobsite staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/multi-trade-bulk-material-takeoff-and-phased-delivery-scheduling-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/multi-trade-bulk-material-takeoff-and-phased-delivery-scheduling-toronto/",
+      "title": "Multi-Trade Bulk Takeoff & Phased Delivery in Toronto | Toronto Building Supply",
+      "description": "Learn how to consolidate multi-trade bulk material takeoffs and build a phased delivery schedule for Toronto and GTA construction sites, with OBC notes and staging tips.",
       "lastmod": "2026-12-24"
     },
     {
@@ -6731,11 +8307,59 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/paint-grade-poplar-vs-finger-jointed-pine-interior-trim-in-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/paint-grade-poplar-vs-finger-jointed-pine-interior-trim-in-ontario/",
+      "title": "Paint Grade Poplar vs Finger Jointed Pine Trim | Toronto Building Supply",
+      "description": "Compare paint grade poplar and finger jointed pine interior trim for Ontario builds: stability, grain, paintability, OBC compliance, and jobsite delivery tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/paper-faced-metal-vs-vinyl-archway-drywall-corner-beads-in-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/paper-faced-metal-vs-vinyl-archway-drywall-corner-beads-in-toronto/",
+      "title": "Paper-Faced vs Vinyl Archway Drywall Corner Beads | Toronto Building Supply",
+      "description": "Compare paper-faced and vinyl archway drywall corner beads for Toronto projects: installation specs, cracks, fire ratings, and moisture performance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/phenolic-plywood-and-formply-for-toronto-concrete-forming-contractors/",
+      "url": "https://torontobuildingsupply.ca/guides/phenolic-plywood-and-formply-for-toronto-concrete-forming-contractors/",
+      "title": "Phenolic Plywood & Formply for Toronto Concrete Forming | Toronto Building Supply",
+      "description": "Compare phenolic plywood and formply for Toronto concrete forming: specs, release agents, reuse cycles, substrate compatibility, and Ontario jobsite staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/polymer-modified-thinset-mortar-grades-ansi-a118-4-vs-a118-15-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/polymer-modified-thinset-mortar-grades-ansi-a118-4-vs-a118-15-ontario/",
+      "title": "ANSI A118.4 vs A118.15 Polymer Modified Thinset Guide | Toronto Building Supply",
+      "description": "Compare ANSI A118.4 and A118.15 polymer modified thinset mortar grades, substrate compatibility, and Ontario Building Code compliance for Toronto contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/polyurethane-subfloor-adhesives-and-low-voc-construction-glues-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/polyurethane-subfloor-adhesives-and-low-voc-construction-glues-toronto/",
+      "title": "Polyurethane Subfloor Adhesives & Low-VOC Glues in Toronto | Toronto Building Supply",
+      "description": "Specify polyurethane subfloor adhesives and low-VOC glues for Toronto jobsites. Get OBC-compliant assemblies, moisture ratings, and GTA delivery.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/pre-hung-fire-rated-entry-doors-for-legal-basement-apartments-gta/",
       "url": "https://torontobuildingsupply.ca/guides/pre-hung-fire-rated-entry-doors-for-legal-basement-apartments-gta/",
       "title": "Specifying 20-Minute & 45-Minute Self-Closing Doors for Ontario Suites",
       "description": "Smart preparation around specifying 20-minute & 45-minute self-closing doors for Ontario suites throughout the Greater Toronto and Hamilton Area pairs twenty-",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/pressure-treated-uc4a-vs-uc3b-lumber-for-ontario-decks-and-sill-plates/",
+      "url": "https://torontobuildingsupply.ca/guides/pressure-treated-uc4a-vs-uc3b-lumber-for-ontario-decks-and-sill-plates/",
+      "title": "Pressure Treated UC4A vs UC3B Lumber for Ontario Decks | Toronto Building Supply",
+      "description": "UC4A vs UC3B pressure treated lumber for Ontario decks and sill plates: OBC use conditions, moisture exposure, fastener specs, and GTA jobsite staging.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6747,11 +8371,51 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/quartz-and-stone-countertop-substrate-plywood-and-bracket-support-specs/",
+      "url": "https://torontobuildingsupply.ca/guides/quartz-and-stone-countertop-substrate-plywood-and-bracket-support-specs/",
+      "title": "Quartz Countertop Substrate Plywood & Bracket Specs | Toronto Building Supply",
+      "description": "Specify plywood thickness, bracket spacing, and support for quartz and stone countertops in Ontario. OBC-compliant substrates, moisture and deflection control for GTA installs.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/rainscreen-furring-strips-and-vented-bug-screen-details-in-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/rainscreen-furring-strips-and-vented-bug-screen-details-in-ontario/",
+      "title": "Rainscreen Furring Strips & Vented Bug Screen Details | Ontario | Toronto Building Supply",
+      "description": "Technical guide to rainscreen furring strips and vented bug screen details in Ontario: spacing, cavity depth, OBC compliance, insect protection, and jobsite staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/resilient-channel-vs-isolation-clips-for-stc-soundproofing-in-toronto/",
+      "url": "https://torontobuildingsupply.ca/guides/resilient-channel-vs-isolation-clips-for-stc-soundproofing-in-toronto/",
+      "title": "Resilient Channel vs Isolation Clips for STC Soundproofing | Toronto Building Supply",
+      "description": "Compare resilient channel and isolation clips for STC soundproofing in Toronto. Learn OBC assemblies, substrate compatibility, and installation specs for walls and ceilings.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/rigid-xps-vs-polyiso-basement-wall-insulation-for-ontario-builds/",
       "url": "https://torontobuildingsupply.ca/guides/rigid-xps-vs-polyiso-basement-wall-insulation-for-ontario-builds/",
       "title": "Selecting Continuous Rigid Foam Insulation for Ontario Foundation Walls",
       "description": "Approaching selecting continuous rigid foam insulation for Ontario foundation walls across Durham and Greater Toronto without surprises means locking in close",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/roof-curb-flashing-and-equipment-rail-materials-for-toronto-flat-roofs/",
+      "url": "https://torontobuildingsupply.ca/guides/roof-curb-flashing-and-equipment-rail-materials-for-toronto-flat-roofs/",
+      "title": "Roof Curb & Equipment Rail Materials for Toronto Flat Roofs | Toronto Building Supply",
+      "description": "Specify roof curb flashing and equipment rail materials for Toronto flat roofs: OBC Part 5 loads, CSA A123.21 wind uplift, and membrane compatibility.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/scaffolding-planks-osha-csa-grade-and-guardrail-supply-in-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/scaffolding-planks-osha-csa-grade-and-guardrail-supply-in-ontario/",
+      "title": "Scaffolding Planks OSHA CSA Grade & Guardrail Supply Ontario | Toronto Building Supply",
+      "description": "Scaffolding planks and guardrail supply in Ontario: OSHA/CSA plank grades, load ratings, guardrail specs, and job-site staging tips for Toronto contractors.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6768,6 +8432,62 @@
       "title": "Bonded Sheet Waterproofing Membrane vs. Cement Board for GTA Showers",
       "description": "Compare bonded sheet waterproofing membranes and liquid-applied cement board assemblies for leak-proof GTA tiled showers and steam rooms.",
       "lastmod": "2026-12-23"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/self-adhered-ice-and-water-shield-underlayment-for-toronto-roof-eaves/",
+      "url": "https://torontobuildingsupply.ca/guides/self-adhered-ice-and-water-shield-underlayment-for-toronto-roof-eaves/",
+      "title": "Self-Adhered Ice & Water Shield for Toronto Roof Eaves | Toronto Building Supply",
+      "description": "Specify and install self-adhered ice and water shield at Toronto roof eaves. Covers OBC requirements, substrate prep, overlaps, temperature limits, and common mistakes.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/self-leveling-underlayment-primers-and-pour-depths-over-concrete-slabs/",
+      "url": "https://torontobuildingsupply.ca/guides/self-leveling-underlayment-primers-and-pour-depths-over-concrete-slabs/",
+      "title": "Self-Levelling Underlayment Primers and Pour Depths on Concrete Slabs | Toronto Building Supply",
+      "description": "Learn self-levelling underlayment primers, pour depths, and slab prep for Ontario concrete floors. Specs, sequencing, and common mistakes for contractors.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/setting-type-hot-mud-vs-all-purpose-joint-compound-for-gta-taping/",
+      "url": "https://torontobuildingsupply.ca/guides/setting-type-hot-mud-vs-all-purpose-joint-compound-for-gta-taping/",
+      "title": "Hot Mud vs All-Purpose Joint Compound for GTA Taping | Toronto Building Supply",
+      "description": "Compare setting-type hot mud and all-purpose joint compound for GTA taping. Learn when to use each, Ontario code assemblies, and best practices for Toronto jobsites.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/silicone-vs-hybrid-ms-polymer-exterior-sealants-for-gta-freeze-thaw/",
+      "url": "https://torontobuildingsupply.ca/guides/silicone-vs-hybrid-ms-polymer-exterior-sealants-for-gta-freeze-thaw/",
+      "title": "Silicone vs Hybrid MS Polymer Sealants for GTA Freeze-Thaw | Toronto Building Supply",
+      "description": "Compare silicone and hybrid MS polymer sealants for Ontario freeze-thaw cycles. Learn movement capacity, adhesion, paintability, and OBC compliance for GTA exterior joints.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/smart-vapour-retarder-membranes-vs-6-mil-poly-in-ontario-basements/",
+      "url": "https://torontobuildingsupply.ca/guides/smart-vapour-retarder-membranes-vs-6-mil-poly-in-ontario-basements/",
+      "title": "Smart Vapour Retarder Membranes vs 6 Mil Poly in Ontario Basements | Toronto Building Supply",
+      "description": "Compare smart vapour retarder membranes with 6 mil poly for Ontario basements. Learn OBC requirements, humidity control, and installation specs for below-grade walls.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/solid-core-vs-hollow-core-interior-passage-doors-for-gta-condos/",
+      "url": "https://torontobuildingsupply.ca/guides/solid-core-vs-hollow-core-interior-passage-doors-for-gta-condos/",
+      "title": "Solid Core vs Hollow Core Doors for GTA Condos | Toronto Building Supply",
+      "description": "Compare solid core and hollow core interior passage doors for GTA condos. Learn about OBC compliance, acoustic ratings, moisture resistance, fire separations, and installation details.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/sonotube-concrete-footing-forms-and-frost-depth-requirements-in-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/sonotube-concrete-footing-forms-and-frost-depth-requirements-in-ontario/",
+      "title": "Sonotube Footing Forms & Ontario Frost Depth Guide | Toronto Building Supply",
+      "description": "Learn how to size, install, and backfill Sonotube concrete footing forms to meet Ontario frost depth and Building Code requirements for decks, porches, and additions.",
+      "lastmod": "2026-12-24"
     },
     {
       "site": "torontobuildingsupply.ca",
@@ -6795,10 +8515,98 @@
     },
     {
       "site": "torontobuildingsupply.ca",
+      "path": "/guides/stainless-steel-corner-guards-and-kickplates-for-toronto-corridors/",
+      "url": "https://torontobuildingsupply.ca/guides/stainless-steel-corner-guards-and-kickplates-for-toronto-corridors/",
+      "title": "Stainless Steel Corner Guards & Kickplates | Toronto Corridors | Toronto Building Supply",
+      "description": "Stainless steel corner guards and kickplates for Toronto corridors: spec 304/316, gauge, adhesive vs. mechanical fixing, OBC compliance, and jobsite staging advice.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/steel-stud-gauge-25-vs-20-vs-18-for-toronto-commercial-partitions/",
+      "url": "https://torontobuildingsupply.ca/guides/steel-stud-gauge-25-vs-20-vs-18-for-toronto-commercial-partitions/",
+      "title": "Steel Stud Gauge 25 vs 20 vs 18 for Toronto Partitions | Toronto Building Supply",
+      "description": "Compare 25, 20, and 18 gauge steel studs for Toronto commercial partitions. Learn OBC limits, fire and acoustic assemblies, and installation specifics.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/structural-insulated-panels-sips-vs-double-stud-walls-for-gta-builds/",
+      "url": "https://torontobuildingsupply.ca/guides/structural-insulated-panels-sips-vs-double-stud-walls-for-gta-builds/",
+      "title": "SIPs vs Double Stud Walls for GTA Builds | Toronto Building Supply",
+      "description": "Compare SIPs and double stud walls for GTA construction: thermal performance, OBC compliance, moisture control, fire ratings, and jobsite staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/structural-steel-lintels-and-bearing-plates-for-toronto-brick-openings/",
+      "url": "https://torontobuildingsupply.ca/guides/structural-steel-lintels-and-bearing-plates-for-toronto-brick-openings/",
+      "title": "Structural Steel Lintels & Bearing Plates for Toronto Brick Openings | Toronto Building Supply",
+      "description": "Specify structural steel lintels and bearing plates for brick openings in Toronto. Learn OBC loads, sizing, bearing length, corrosion protection, and installation sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
       "path": "/guides/summer-tile-and-outdoor-porcelain-setting-materials-toronto/",
       "url": "https://torontobuildingsupply.ca/guides/summer-tile-and-outdoor-porcelain-setting-materials-toronto/",
       "title": "Exterior Porcelain & Freeze-Thaw Mortars | Toronto Building Supply",
       "description": "In the Greater Toronto and Hamilton Area, dependable outcomes with specifying flexible freeze-thaw thin-set & grout for covered patios come from combining pri",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/synthetic-roofing-underlayment-vs-felt-for-ontario-steep-slope-roofs/",
+      "url": "https://torontobuildingsupply.ca/guides/synthetic-roofing-underlayment-vs-felt-for-ontario-steep-slope-roofs/",
+      "title": "Synthetic Roofing Underlayment vs Felt for Ontario Roofs | Toronto Building Supply",
+      "description": "Compare synthetic roofing underlayment and felt for Ontario steep-slope roofs: weight, tear strength, moisture ratings, OBC assembly details, and cold-weather staging.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/temporary-jobsite-floor-protection-ram-board-vs-coroplast-for-gta-condos/",
+      "url": "https://torontobuildingsupply.ca/guides/temporary-jobsite-floor-protection-ram-board-vs-coroplast-for-gta-condos/",
+      "title": "Ram Board vs Coroplast: Floor Protection for GTA Condos | Toronto Building Supply",
+      "description": "Compare Ram Board and Coroplast for protecting condo floors during construction in Toronto and the GTA. Learn substrate compatibility, load limits, and staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/tji-i-joist-web-stiffeners-and-rim-board-specs-for-gta-floors/",
+      "url": "https://torontobuildingsupply.ca/guides/tji-i-joist-web-stiffeners-and-rim-board-specs-for-gta-floors/",
+      "title": "TJI I-Joist Web Stiffeners & Rim Board Specs for GTA Floors | Toronto Building Supply",
+      "description": "A technical guide to TJI I-joist web stiffeners, rim board specifications, and Ontario Building Code compliance for GTA floor systems, plus jobsite staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/tongue-and-groove-subfloor-osb-vs-fir-plywood-for-gta-additions/",
+      "url": "https://torontobuildingsupply.ca/guides/tongue-and-groove-subfloor-osb-vs-fir-plywood-for-gta-additions/",
+      "title": "T&G Subfloor: OSB vs Fir Plywood for GTA Additions | Toronto Building Supply",
+      "description": "Compare T&G OSB and fir plywood subfloor panels for GTA additions: span ratings, moisture performance, OBC compliance, fastener schedules, and jobsite staging tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/type-s-vs-type-n-mortar-mix-for-ontario-brick-veneer-and-block-walls/",
+      "url": "https://torontobuildingsupply.ca/guides/type-s-vs-type-n-mortar-mix-for-ontario-brick-veneer-and-block-walls/",
+      "title": "Type S vs Type N Mortar: Ontario Brick Veneer & Block Guide | Toronto Building Supply",
+      "description": "Compare Type S and Type N mortar for Ontario brick veneer and block walls. Learn strength, bond, code compliance, and weather resistance for GTA projects.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/uncoupling-membrane-vs-cement-backer-board-for-large-format-porcelain/",
+      "url": "https://torontobuildingsupply.ca/guides/uncoupling-membrane-vs-cement-backer-board-for-large-format-porcelain/",
+      "title": "Uncoupling Membrane vs Cement Backer Board: Large Porcelain Guide | Toronto Building Supply",
+      "description": "Compare uncoupling membrane and cement backer board for large format porcelain tile in Toronto. Learn substrate prep, deflection limits, and waterproofing options.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/vapor-permeable-housewrap-vs-liquid-wrb-for-toronto-infill-homes/",
+      "url": "https://torontobuildingsupply.ca/guides/vapor-permeable-housewrap-vs-liquid-wrb-for-toronto-infill-homes/",
+      "title": "Vapour-Permeable Housewrap vs Liquid WRB for Toronto Infill | Toronto Building Supply",
+      "description": "Comparing vapour-permeable housewrap and liquid water-resistive barriers for Toronto infill homes: code compliance, installation specs, and substrate compatibility.",
       "lastmod": "2026-12-24"
     },
     {
@@ -6815,6 +8623,14 @@
       "url": "https://torontobuildingsupply.ca/guides/winter-concrete-blankets-and-cold-weather-mortar-additives-gta/",
       "title": "Cold-Weather Masonry & Jobsite Supplies | Toronto Building Supply",
       "description": "For Ontario builders, concrete crews, and basement renovation contractors across Durham and Greater Toronto, getting keeping GTA masonry, concrete & framing m",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/guides/winter-lumber-and-drywall-jobsite-staging-protection-in-ontario/",
+      "url": "https://torontobuildingsupply.ca/guides/winter-lumber-and-drywall-jobsite-staging-protection-in-ontario/",
+      "title": "Winter Lumber and Drywall Jobsite Staging Protection Ontario | Toronto Building Supply",
+      "description": "Practical winter staging for lumber and drywall on Toronto and GTA jobsites: tarping, off-ground storage, humidity, and sequencing to prevent moisture damage.",
       "lastmod": "2026-12-24"
     }
   ]

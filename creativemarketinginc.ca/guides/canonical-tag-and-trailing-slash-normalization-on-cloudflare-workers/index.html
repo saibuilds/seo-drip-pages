@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Canonical Tags &amp; Trailing Slash Normalization on Cloudflare Workers | Creative Marketing Inc.</title>
+<meta name="description" content="Learn how to implement canonical tag rewriting and trailing slash normalization on Cloudflare Workers to eliminate duplicate content and boost SEO for Ontario contractors and B2B firms.">
+<link rel="canonical" href="https://creativemarketinginc.ca/guides/canonical-tag-and-trailing-slash-normalization-on-cloudflare-workers/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "Creative Marketing Inc.", "url": "https://creativemarketinginc.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a Cloudflare Worker if my CMS already handles trailing slashes?", "acceptedAnswer": {"@type": "Answer", "text": "Not always, but Workers add a safety layer when your CMS or plugins are inconsistent or when you run multiple sites. They enforce one policy before origin, catch variants the CMS misses, and simplify audits for Toronto agencies managing several contractor websites."}}, {"@type": "Question", "name": "Will edge canonical rewriting hurt my SEO?", "acceptedAnswer": {"@type": "Answer", "text": "When implemented correctly, it improves SEO by ensuring every URL variant points to one canonical version. Risks arise from redirect loops, breaking forms, or rewriting canonical tags on pages that should self-canonicalize. Test thoroughly and monitor Search Console after deployment."}}, {"@type": "Question", "name": "How should I handle UTM parameters in a Cloudflare Worker?", "acceptedAnswer": {"@type": "Answer", "text": "Preserve them for analytics if your CRM tracks lead source, but ensure the canonical tag points to the clean URL. Alternatively, strip known tracking parameters on redirect and record campaign data server-side before the redirect so attribution remains intact for Ontario lead-generation campaigns."}}, {"@type": "Question", "name": "Can a Worker normalize both www and non-www plus trailing slashes at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Write a single rule set that checks protocol, hostname, and pathname, then issues one 301 to the fully normalized URL. Avoid chaining redirects, which slows crawl efficiency and can confuse paid search final URL validation."}}, {"@type": "Question", "name": "What paths should I exclude from trailing slash normalization?", "acceptedAnswer": {"@type": "Answer", "text": "Exclude admin paths like /wp-admin, REST endpoints like /wp-json, webhook URLs, and any path serving files with extensions such as .pdf or .xml. Also exclude paginated archives and API routes so form submissions and integrations continue working without redirects."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Creative Marketing Inc.", "item": "https://creativemarketinginc.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://creativemarketinginc.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to Handle Canonical Tags and Trailing Slash Normalization at the Edge with Cloudflare Workers", "item": "https://creativemarketinginc.ca/guides/canonical-tag-and-trailing-slash-normalization-on-cloudflare-workers/"}]}]}</script>
+<style>
+:root{--bg:#f7f8fc;--ink:#0f172a;--acc:#4f46e5;--soft:rgba(79,70,229,.12);--line:#e2e6f3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;width:27%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.blk h2{margin:0 0 10px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 10px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://creativemarketinginc.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#0f172a">Creative Marketing Inc.</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#4f46e5;font-weight:700">Performance Lead Generation</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#4f46e5">Request Growth Audit</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://creativemarketinginc.ca/">Creative Marketing Inc.</a> &rsaquo; <a href="https://creativemarketinginc.ca/guides/">In-Depth Guides</a></div>
+    <h1>How to Handle Canonical Tags and Trailing Slash Normalization at the Edge with Cloudflare Workers</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Canonical tag and trailing slash normalization on Cloudflare Workers means using edge logic to redirect or rewrite URLs so every page resolves to one consistent version, while canonical tags in the HTML confirm that preferred URL to search engines. For Toronto and GTA contractors, this prevents duplicate-content dilution from www versus non-www, http versus https, and slash versus no-slash variants, ensuring Google and AI search tools index the correct page.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Edge-level URL normalization for multi-location Ontario service pages before requests reach origin, preserving crawl budget and canonical consistency.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Key Technical Spec</th><td>Cloudflare Workers run on V8 isolates; use request.url parsing, 301 redirects with URLSearchParams, and HTMLRewriter to adjust canonical links dynamically.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Common Mistake</th><td>Redirecting only trailing slashes without updating internal links or canonical tags, leaving mixed signals that confuse Google and AI crawlers.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Ontario Context</th><td>GTA contractors often run WordPress or custom sites behind Cloudflare; edge normalization keeps regional pages consistent for local SEO and Google Business Profile links.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Next Step</th><td>Audit all URL variants in Search Console, map a canonical rule set, then deploy a Worker that enforces HTTPS, host, and trailing slash policy at the edge.</td><td>Creative Marketing Inc.</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Trailing Slash and Canonical Consistency Matters for Ontario Contractors</h2><p>In the Toronto and GTA home-services market, contractors often publish service pages, neighbourhood landing pages, and blog posts through WordPress or custom CMS platforms that generate inconsistent URLs. A page may be reachable at /services/roofing, /services/roofing/, and /services/roofing?utm_source=google, each returning a 200 status. Search engines and AI-driven answer engines then see multiple URLs with identical content, diluting ranking signals and wasting crawl budget that could be spent on high-value pages.</p><p>Canonical tags tell search engines which URL is the master version, but if the canonical tag itself is generated dynamically or points to a URL that redirects, the signal weakens. Cloudflare Workers let you enforce one canonical URL pattern at the edge before the request hits your origin server, which is especially valuable for Ontario renovation firms running seasonal campaigns where UTM parameters and ad landing pages multiply URL variants quickly.</p><p>For local SEO, consistency matters even more because Google Business Profile links, directory citations, and paid search final URLs must all resolve to the same canonical address. Edge normalization eliminates the patchwork of redirects that often accumulates on older contractor websites, giving search engines a clean, predictable URL structure.</p></section>
+    <section class="blk"><h2>How Cloudflare Workers Intercept Requests and Rewrite Canonical Tags</h2><p>A Cloudflare Worker sits between the visitor and your origin server, running JavaScript at the edge in a V8 isolate. On every request, you can inspect the incoming URL, decide whether it needs normalization, and either issue a 301 redirect or fetch the origin response and modify it. For trailing slash policy, the Worker typically checks whether the pathname ends with a slash and either adds or removes it based on your chosen convention, preserving query strings so campaign tracking parameters survive the redirect.</p><ul><li>Parse the request URL with new URL(request.url), then compare pathname, hostname, and protocol against your canonical rules.</li><li>Use Response.redirect(newUrl, 301) to send permanent redirects for www/non-www, http/https, and slash variants.</li><li>For HTML responses, use HTMLRewriter to update the canonical link element so it always matches the normalized URL.</li><li>Preserve the query string during redirects unless you deliberately strip tracking parameters for canonical consistency.</li></ul><p>Because Workers execute before origin, they reduce server load and ensure redirects happen even if the origin CMS has conflicting rewrite rules. For Toronto marketing agencies managing dozens of contractor sites, this centralizes URL policy in one deployable script rather than relying on per-site plugin settings.</p></section>
+    <section class="blk"><h2>Choosing a Trailing Slash Convention and Enforcing It at the Edge</h2><p>There is no universal rule for trailing slashes, but consistency is mandatory. File-based URLs like /services/roofing.html naturally have no trailing slash, while directory-style URLs like /services/roofing/ often do. Google treats both as distinct URLs unless redirected. Decide one convention for your entire site and enforce it with a Worker that redirects every mismatched request to the canonical form.</p><p>For a GTA contractor site with service pages like /toronto/kitchen-renovation, choose no trailing slash and redirect /toronto/kitchen-renovation/ to the slash-less version with a 301. Update internal navigation, sitemap entries, and canonical tags to match. If your CMS insists on trailing slashes, adopt that convention instead and redirect the opposite. The Worker code should also normalize uppercase paths to lowercase and collapse duplicate slashes, because these variants also create duplicate content.</p><p>Test the Worker in staging first using Cloudflare’s preview URLs. Watch for redirect loops caused by conflicting origin rules, and confirm that POST requests and API endpoints are excluded from slash normalization so forms and CRM webhooks continue to function.</p></section>
+    <section class="blk"><h2>Canonical Tag Rewriting with HTMLRewriter on the Edge</h2><p>Even when redirects handle most URL variants, HTML canonical tags must point to the final normalized URL. A Worker can use HTMLRewriter to inspect the response body and rewrite the rel="canonical" link href attribute on the fly. This is useful for contractor sites where the CMS outputs a canonical tag based on the request URL, which may include tracking parameters or a non-canonical host.</p><p>The rewriter should look for link elements with rel containing canonical, then set the href to the normalized version of the current URL—typically HTTPS, preferred host, lowercase path, and the chosen trailing slash convention. Strip UTM parameters and other marketing tags from the canonical href unless they are structurally required. Avoid rewriting canonical tags on paginated pages or category archives where a different canonical may be intentional.</p><p>Because HTMLRewriter streams the response, it adds minimal latency and works with compressed origin responses. For Ontario B2B trade companies running large product or service catalogues, this edge-level canonical correction keeps thousands of pages aligned without editing every template. Always validate output in Search Console’s URL Inspection tool after deployment to confirm the canonical Google selects matches your edge rule.</p></section>
+    <section class="blk"><h2>Handling Query Parameters, UTM Campaigns, and Pagination</h2><p>Paid search and social campaigns add UTM parameters to landing pages, creating URL variants that can fragment canonical signals. A Cloudflare Worker can strip known tracking parameters before redirecting to a clean URL, or preserve them for analytics while ensuring the canonical tag points to the parameter-free version. Work with your attribution setup so stripping parameters does not break server-side analytics or CRM lead-source capture.</p><p>Pagination is a common edge case. Pages like /blog/page/2/ should not be redirected to /blog/page/2 without the slash if your convention differs, but they also should not canonicalize to page one. Write Worker logic that excludes paginated paths from generic slash rules or applies a separate rule set. Similarly, filter and sort parameters on service listing pages should either be canonicalized to the base page or allowed to index depending on SEO strategy.</p><p>For Toronto renovation firms running Google Ads and Local Services Ads, ensure the Worker does not redirect final URLs in a way that triggers Google Ads policy flags. Keep redirect chains to a single hop and confirm that the destination returns a 200 status with a self-referencing canonical.</p></section>
+    <section class="blk"><h2>Testing, Monitoring, and Avoiding Redirect Loops</h2><p>Edge normalization can introduce redirect loops if the Worker’s rule conflicts with origin redirects. For example, if the origin forces trailing slashes and the Worker removes them, requests will bounce endlessly. Before deploying, map every redirect rule at the origin and disable conflicting CMS or server rules. Use curl or a browser with redirect tracing to follow the full chain and confirm a single 301 hop to the final URL.</p><p>Monitor Cloudflare analytics for spikes in 301 responses and watch Search Console’s Page Indexing report for “Page with redirect” errors. A sudden increase in redirected URLs can indicate an overly broad rule catching assets, API paths, or admin routes. Exclude /wp-admin, /wp-json, and any webhook endpoints from normalization logic. For contractor sites with contact forms posting to CRM endpoints, verify that form submissions still succeed after deployment.</p><p>Set up a small test suite of URLs covering www, non-www, http, https, trailing slash, uppercase, and query string variants. Run it after each Worker change. Document the canonical policy in your agency’s onboarding checklist so future site migrations preserve the same URL structure.</p></section>
+    <section class="blk"><h2>Ontario and Canadian Compliance Considerations for Edge URL Handling</h2><p>Canadian privacy law under PIPEDA and anti-spam rules under CASL affect how you handle tracking parameters and redirects. Stripping UTM parameters at the edge can inadvertently remove consent-related identifiers used by your CRM to record how a lead arrived, so coordinate with your compliance and analytics teams before normalizing query strings. Ensure that any logging in the Worker does not store personal information beyond what is necessary.</p><p>For Ontario contractors collecting lead data through forms, the edge layer should not interfere with consent checkboxes or privacy policy links. If your Worker rewrites HTML, test that form action URLs, hidden fields, and consent text remain intact. Avoid injecting scripts or modifying form elements at the edge unless strictly necessary, and document all transformations for your privacy officer.</p><p>Accessibility and bilingual requirements also matter. If your site serves French and English pages under /fr/ and /en/, ensure slash normalization rules apply equally to both language trees and do not redirect French URLs to English equivalents. Consistent canonical tags across language versions help search engines understand the relationship without triggering duplicate-content penalties.</p></section>
+    <section class="blk"><h2>Deployment Workflow and Agency Handoff for Cloudflare Workers</h2><p>Deploying URL normalization on Cloudflare Workers should follow a controlled workflow: audit existing URL variants, define the canonical policy, write and test the Worker in a staging environment, then roll out to production with monitoring. Use Wrangler CLI or the Cloudflare dashboard to manage versions, and keep a rollback plan ready in case a rule misfires. For agencies managing multiple Ontario contractor sites, store Worker code in a shared repository with environment-specific configuration.</p><p>Handoff documentation should include the chosen trailing slash convention, excluded paths, redirect examples, and instructions for updating rules when new services or locations are added. Train client marketing staff to avoid manually creating URLs that violate the convention, and add URL validation to your content publishing checklist. When a new location page launches, confirm its canonical tag and redirect behaviour before promoting it in Google Business Profile or paid campaigns.</p><p>Finally, schedule quarterly audits of Search Console and Cloudflare analytics to catch drift. CMS updates, plugin changes, or new marketing tools can reintroduce URL variants. A brief review keeps the edge rules aligned with the site’s evolving structure and protects the SEO gains from consistent canonicalization.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>Do I need a Cloudflare Worker if my CMS already handles trailing slashes?</summary><p>Not always, but Workers add a safety layer when your CMS or plugins are inconsistent or when you run multiple sites. They enforce one policy before origin, catch variants the CMS misses, and simplify audits for Toronto agencies managing several contractor websites.</p></details>
+    <details class="fq"><summary>Will edge canonical rewriting hurt my SEO?</summary><p>When implemented correctly, it improves SEO by ensuring every URL variant points to one canonical version. Risks arise from redirect loops, breaking forms, or rewriting canonical tags on pages that should self-canonicalize. Test thoroughly and monitor Search Console after deployment.</p></details>
+    <details class="fq"><summary>How should I handle UTM parameters in a Cloudflare Worker?</summary><p>Preserve them for analytics if your CRM tracks lead source, but ensure the canonical tag points to the clean URL. Alternatively, strip known tracking parameters on redirect and record campaign data server-side before the redirect so attribution remains intact for Ontario lead-generation campaigns.</p></details>
+    <details class="fq"><summary>Can a Worker normalize both www and non-www plus trailing slashes at once?</summary><p>Yes. Write a single rule set that checks protocol, hostname, and pathname, then issues one 301 to the fully normalized URL. Avoid chaining redirects, which slows crawl efficiency and can confuse paid search final URL validation.</p></details>
+    <details class="fq"><summary>What paths should I exclude from trailing slash normalization?</summary><p>Exclude admin paths like /wp-admin, REST endpoints like /wp-json, webhook URLs, and any path serving files with extensions such as .pdf or .xml. Also exclude paginated archives and API routes so form submissions and integrations continue working without redirects.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Virtual Consult Quiz</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Growth Priority</h3>
+      <button type="button" class="qopt" data-v="Meta & Google Paid Funnel Scaling"><span>A</span><strong>Meta & Google Paid Funnel Scaling</strong></button>
+      <button type="button" class="qopt" data-v="Local SEO & AI Overview Authority"><span>B</span><strong>Local SEO & AI Overview Authority</strong></button>
+      <button type="button" class="qopt" data-v="Tracking, CAPI & CRM Automation"><span>C</span><strong>Tracking, CAPI & CRM Automation</strong></button>
+      <button type="button" class="qopt" data-v="Full Multi-Channel Growth Audit"><span>D</span><strong>Full Multi-Channel Growth Audit</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Contact Details</h3>
+      <div class="fld"><label for="vName">Full Name</label><input id="vName" placeholder="Your name" required></div>
+      <div class="fld"><label for="vPhone">Mobile Number</label><input id="vPhone" type="tel" placeholder="(647) 555-0199" required></div>
+      <button type="button" class="btn" id="vNext">Continue To Step 3 &rarr;</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Consultation Format &amp; City</h3>
+      <div class="fld"><label for="vMode">Preferred Format</label><select id="vMode"><option>Virtual Review (Fastest)</option><option>On-Site / Phone Follow-Up</option></select></div>
+      <div class="fld"><label for="vAddr">City / Postal Area</label><input id="vAddr" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="vSend">Request My Review &rarr;</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Confirmed</h3>
+      <p style="font-size:14px;color:#475569;margin:0">Thank you. Our Ontario specialist desk has received your details and will follow up promptly.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 Creative Marketing Inc. &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var st={source:'guides/canonical-tag-and-trailing-slash-normalization-on-cloudflare-workers',domain:'creativemarketinginc.ca',pick:''};
+  function go(n){document.querySelectorAll('.st').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===String(n));});}
+  document.querySelectorAll('.qopt').forEach(function(b){b.addEventListener('click',function(){st.pick=b.getAttribute('data-v');go(2);});});
+  document.getElementById('vNext').addEventListener('click',function(){
+    var n=document.getElementById('vName').value.trim(),ph=document.getElementById('vPhone').value.trim();
+    if(!n||ph.replace(/\D/g,'').length<7){alert('Please enter your name and mobile number.');return;}
+    st.name=n;st.phone=ph;
+    try{navigator.sendBeacon('/api/lead',new Blob([JSON.stringify({...st,stage:'q2'})],{type:'application/json'}));}catch(e){}
+    go(3);
+  });
+  document.getElementById('vSend').addEventListener('click',async function(){
+    st.mode=document.getElementById('vMode').value;st.address=document.getElementById('vAddr').value.trim();
+    try{await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...st,stage:'complete'})});}catch(e){}
+    go(4);
+  });
+})();
+</script>
+</body></html>

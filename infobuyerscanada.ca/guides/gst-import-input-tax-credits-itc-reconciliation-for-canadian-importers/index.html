@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>GST Import Input Tax Credits &amp; ITC Reconciliation Guide | InfoBuyers Canada</title>
+<meta name="description" content="Learn how Canadian importers claim GST/HST input tax credits on commercial imports, match CBSA B3 data to tax filings, and reconcile ITC claims without errors.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/gst-import-input-tax-credits-itc-reconciliation-for-canadian-importers/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I claim an input tax credit on GST paid at the Canadian border?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you are registered for the GST/HST and the goods are acquired for commercial use. The tax must be supported by a CBSA B3-1 accounting document or CARM release showing your business as importer of record and your GST/HST registration number. Without that documentation, the CRA can deny the claim during review."}}, {"@type": "Question", "name": "What is the difference between duty and GST on an import accounting document?", "acceptedAnswer": {"@type": "Answer", "text": "Duty is an assessment calculated on the value for duty and does not produce an ITC. GST is a recoverable tax for registered commercial importers and appears on the ITC line of your return. On the B3-1 or CARM statement, duty and GST are shown separately, so reconcile each line rather than treating the total as one recoverable figure."}}, {"@type": "Question", "name": "How often should I reconcile import GST to my GST/HST return?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly for active importers, or at minimum each reporting period. Download the CBSA or CARM statement, match each transaction to your purchase records, and investigate variances before filing. Monthly reconciliation keeps the import GST clearing account close to zero and makes quarterly or annual returns far easier to support if reviewed."}}, {"@type": "Question", "name": "What if my customs broker is the importer of record instead of my company?", "acceptedAnswer": {"@type": "Answer", "text": "The ITC belongs to the registered importer who paid the tax and holds the accounting document, not necessarily the company that received the goods. If a broker, supplier, or fulfilment provider is named as importer of record, the tax was assessed to them. Structure your sourcing so your Canadian business is properly named before shipment."}}, {"@type": "Question", "name": "Do I need to adjust ITCs if CBSA re-determines my shipment?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A CBSA re-determination, refund, or duty adjustment changes the tax base, so the related GST adjustment should be reflected in the appropriate reporting period and supported by the updated accounting document. Keep the re-determination and your correcting entry together so the claim remains traceable during a review."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Claiming and Reconciling GST Input Tax Credits on Canadian Imports", "item": "https://infobuyerscanada.ca/guides/gst-import-input-tax-credits-itc-reconciliation-for-canadian-importers/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Claiming and Reconciling GST Input Tax Credits on Canadian Imports</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Canadian importers pay GST at the border and claim it back as an input tax credit on Line 108 of the GST/HST return, but only if the tax is documented on a valid CBSA accounting document such as the B3-1 or a CARM release. In Ontario, the 13% HST applies to most imported commercial goods, and ITCs are only claimable on goods acquired for commercial use, not personal or exempt supplies. Reconciling import GST monthly against your CBSA records prevents underclaims and audit risk.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Registered GST/HST importers reconciling border tax paid to CBSA against input tax credits claimed on each GST/HST return.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>ITC eligibility requires a B3-1 accounting document or CARM release showing GST collected, plus the importer&#x27;s business name and GST/HST registration number.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Claiming ITCs on an estimate of duties and GST rather than the actual CBSA-assessed amount, or missing self-assessed GST on casual releases and courier shipments.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>Ontario importers pay 13% HST at the border on commercial goods and must report and reconcile the 8% provincial component consistently on quarterly returns.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Download the monthly CBSA accounting report from CARM, match each B3 to a supplier invoice and import classification, and post the reconciled total to Line 108.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>How GST Input Tax Credits Work on Commercial Imports</h2><p>When goods clear customs in Canada, CBSA assesses GST on the value for duty, which is the converted currency value plus duties and certain taxes. Under the Excise Tax Act, a GST/HST-registered business that pays this import tax on commercial goods can generally recover it as an input tax credit on its return, provided it holds proper documentation and the goods are used in commercial activities. This is the same mechanism that lets a Toronto-area importer recover the tax it pays at the border and pass it through its own taxable sales.</p><p>Ontario sits in the harmonized tax jurisdiction, so commercial importers pay 13% HST at the border. The federal 5% and provincial 8% components are reported together on your GST/HST return. If you are registered for the GST/HST, the import tax is not a permanent cost; it flows through the ITC line and comes back in the next filing, subject to the documentation and timing rules described below.</p><p>Unregistered businesses and consumers pay the same import tax but cannot claim it back. That distinction matters for sole proprietors, side-gig sellers, and e-commerce operators whose import volumes have crossed the small-supplier threshold; once you register, you must start capturing and reconciling the tax properly.</p></section>
+    <section class="blk"><h2>Which Import Documents Support an ITC Claim</h2><p>An ITC is only valid if you hold adequate documentary evidence. For commercial imports, the anchor document is the CBSA B3-1 accounting document or, under the modernized CARM system, the equivalent CARM release and accounting data. This document shows the importer of record, the GST assessed, and the transaction details CBSA used to calculate tax.</p><p>Your records should pair the CBSA accounting document with the supplier commercial invoice, the bill of lading or air waybill, and any applicable permits or certificates of compliance. Where a customs broker filed on your behalf, the broker's invoice and accounting summary belong in the package, but the broker's invoice does not replace the CBSA document as proof of the tax paid.</p><ul><li>CBSA B3-1 accounting document or CARM release showing GST assessed</li><li>Commercial invoice with value, currency, and Incoterms</li><li>Bill of lading, air waybill, or courier manifests</li><li>Broker invoice and accounting summary, if applicable</li><li>Supporting classification, origin, and compliance records</li></ul><p>Keep these in an organized digital folder keyed to the accounting date. The Canada Revenue Agency generally allows four years to review ITC claims, so a clean record structure saved across the same period is a practical baseline for Ontario importers.</p></section>
+    <section class="blk"><h2>Understanding the Line 108 Import ITC Calculation</h2><p>Import GST is reported and claimed through the ITC line of your GST/HST return. The amount you claim should equal the GST actually assessed on the CBSA accounting document, not an estimate based on the supplier invoice alone. In practice, this means the invoice value, the value for duty, and the tax assessed often differ because duty and freight affect the customs value.</p><p>Under CARM, importers and their representatives use the CBSA Commercial Accounting System to view releases, statements, and financial transactions. A common reconciliation mismatch arises when the importer posts an approximate figure during the period and tries to true up later. That can create variance between your accounting system, your GST/HST return, and the CBSA statement.</p><p>For most Ontario importers, the simplest and most defensible approach is to claim the exact GST shown on the B3-1 or CARM accounting data for the reporting period. Where a broker has filed on your behalf and remitted tax, confirm that the broker's statement matches CBSA records and that the tax was charged to your GST/HST registration number so the claim is properly attributed to you.</p></section>
+    <section class="blk"><h2>Reconciling CBSA Statements to Your Tax Return</h2><p>A practical monthly reconciliation starts by downloading the CBSA accounting statement or CARM statement for the period. Next, compile a spreadsheet or ERP report of all import shipments and match each entry by transaction number, date, and GST assessed. Differences should be investigated before the return is filed, not after.</p><p>Typical break points include multi-currency invoices where the exchange rate applied by CBSA differs from your bookkeeping rate, casual or courier shipments where tax was collected at the door, and consolidated shipments where one B3 covers several purchase orders. Marketplaces and fulfillment providers may also report import tax under their own importer-of-record arrangements, so confirm who the actual importer of record is.</p><p>Once the totals match, you can post the reconciled sum to the ITC line. Maintain a short variance note for anything you cannot tie out, including adjustments, refunds, or duty relief such as duty drawback or remission orders. This note becomes valuable if the CRA or CBSA asks how the claim was built.</p></section>
+    <section class="blk"><h2>Timing Rules and Reporting Period Issues</h2><p>ITCs are generally claimed in the reporting period in which the tax became payable, or in a later period within the allowed timeframe. Import GST becomes payable when the goods are released by CBSA. If a shipment clears late in December but your return covers October through December, the tax belongs in that December period, even if the accounting document is issued in January.</p><p>Importers who file quarterly or annually face a common trap: a large shipment lands just after a quarter-end, and the ITC is carried into the wrong period. This distorts working capital and makes the reconciliation more difficult the following year. The clean solution is to record import GST in a dedicated clearing account that tracks what CBSA assessed versus what has been claimed.</p><p>Adjustments, duty refunds, and re-determinations under CBSA's trade compliance program also change the tax base. When CBSA issues a re-determination or refund, the related GST adjustment should be reflected in the appropriate reporting period and supported by the updated accounting document.</p></section>
+    <section class="blk"><h2>Common ITC Reconciliation Pitfalls for Ontario Importers</h2><p>Several errors recur across Ontario importers, particularly wholesalers and e-commerce brands moving mixed pallet quantities from overseas. Claiming tax on a shipment that CBSA reassessed downward, misreading an Incoterm where the seller pays duty, or double-claiming tax already credited by a broker are frequent failure points.</p><p>Another issue is the importer-of-record mismatch. When a supplier or fulfilment centre acts as importer of record, the B3-1 will show their name and GST/HST number, not yours. You may still bear the cost, but the ITC claim belongs on the registered importer's return unless the arrangement is correctly structured and documented. Verify the importer of record on every commercial shipment before claiming.</p><ul><li>Claiming estimated import GST without a matching CBSA document</li><li>Ignoring self-assessed tax on casual or courier releases</li><li>Missing duty drawback or refund adjustments to the tax base</li><li>Failing to tie the GST/HST number on the B3 to your registration</li><li>Not separating import GST clearing entries from your general ledger</li></ul><p>Disciplined monthly checks catch most of these problems before they compound across a fiscal year.</p></section>
+    <section class="blk"><h2>Audit Readiness and Supporting Records</h2><p>Both the CRA and CBSA can review import tax and ITC positions. The CRA focuses on whether the ITC was properly claimed, while CBSA looks at classification, valuation, and origin, any of which can change the GST assessed. Audit readiness therefore means keeping customs and tax records aligned.</p><p>For each import, retain the commercial invoice, B3-1 or CARM accounting document, proof of payment, freight documents, and any supporting classification and compliance information. Ontario wholesalers and e-commerce importers shipping through Toronto Pearson or the Port of Montreal should also retain carrier and broker statements that show who paid the duty and tax at the border.</p><p>When a reconciliation variance remains unresolved, document the inquiry and the outcome. A short annotation describing the difference, the correcting entry, and the date resolved is enough to demonstrate reasonable care. That record is particularly useful for multi-entity importers where one entity clears goods for another.</p></section>
+    <section class="blk"><h2>Structuring Your Import Procurement for Clean ITC Claims</h2><p>The cleanest ITC reconciliation begins before the goods ship. Confirm at the sourcing stage that your Canadian business is the importer of record on the commercial invoice and customs documentation, that your GST/HST number is applied, and that the Incoterm identifies who shoulders duty and clearance costs. This is where a procurement desk adds value, aligning supplier terms with how CBSA will assess tax.</p><p>Vendor qualification should include a check that suppliers and freight forwarders can provide complete invoice detail, accurate HS codes, and origin documentation. Missing or vague invoices delay CBSA accounting and create tax variances later. Standardizing your purchase order fields for value, currency, freight, duty, and origin supports both customs accuracy and tax reconciliation.</p><p>Finally, coordinate your broker, freight forwarder, and bookkeeper around one monthly close cycle. When the customs data, accounting entries, and GST/HST return are reviewed together, the ITC claim reflects actual border tax, the clearing account returns to zero, and the year-end filing holds up to scrutiny.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>Can I claim an input tax credit on GST paid at the Canadian border?</summary><p>Yes, if you are registered for the GST/HST and the goods are acquired for commercial use. The tax must be supported by a CBSA B3-1 accounting document or CARM release showing your business as importer of record and your GST/HST registration number. Without that documentation, the CRA can deny the claim during review.</p></details>
+    <details class="fq"><summary>What is the difference between duty and GST on an import accounting document?</summary><p>Duty is an assessment calculated on the value for duty and does not produce an ITC. GST is a recoverable tax for registered commercial importers and appears on the ITC line of your return. On the B3-1 or CARM statement, duty and GST are shown separately, so reconcile each line rather than treating the total as one recoverable figure.</p></details>
+    <details class="fq"><summary>How often should I reconcile import GST to my GST/HST return?</summary><p>Monthly for active importers, or at minimum each reporting period. Download the CBSA or CARM statement, match each transaction to your purchase records, and investigate variances before filing. Monthly reconciliation keeps the import GST clearing account close to zero and makes quarterly or annual returns far easier to support if reviewed.</p></details>
+    <details class="fq"><summary>What if my customs broker is the importer of record instead of my company?</summary><p>The ITC belongs to the registered importer who paid the tax and holds the accounting document, not necessarily the company that received the goods. If a broker, supplier, or fulfilment provider is named as importer of record, the tax was assessed to them. Structure your sourcing so your Canadian business is properly named before shipment.</p></details>
+    <details class="fq"><summary>Do I need to adjust ITCs if CBSA re-determines my shipment?</summary><p>Yes. A CBSA re-determination, refund, or duty adjustment changes the tax base, so the related GST adjustment should be reflected in the appropriate reporting period and supported by the updated accounting document. Keep the re-determination and your correcting entry together so the claim remains traceable during a review.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

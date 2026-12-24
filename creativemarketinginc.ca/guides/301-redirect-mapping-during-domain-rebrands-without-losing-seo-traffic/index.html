@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>301 Redirect Mapping for Domain Rebrands: Keep SEO Traffic | Creative Marketing Inc.</title>
+<meta name="description" content="Learn how to build a 301 redirect map during a domain rebrand so you keep rankings and traffic. Step-by-step process for Ontario and Canadian businesses.">
+<link rel="canonical" href="https://creativemarketinginc.ca/guides/301-redirect-mapping-during-domain-rebrands-without-losing-seo-traffic/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "Creative Marketing Inc.", "url": "https://creativemarketinginc.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does a 301 redirect take to pass rankings to a new domain?", "acceptedAnswer": {"@type": "Answer", "text": "Google typically processes a 301 within days to a few weeks. Most sites see an initial dip followed by stabilization in two to six weeks. Complex migrations with thousands of URLs, heavy JavaScript rendering, or a history of thin content can take up to three or four months. Monitor Google Search Console clicks weekly and compare the same date range for old and new domains."}}, {"@type": "Question", "name": "Should I redirect old URLs to the new homepage or the closest matching page?", "acceptedAnswer": {"@type": "Answer", "text": "Always the closest matching page. Homepage redirects dilute link equity and send users to irrelevant content, which increases bounce rate and can be treated as a soft 404 by Google. Map by topic and intent. Reserve homepage redirects for URLs that genuinely have no topical equivalent, such as retired campaign landing pages."}}, {"@type": "Question", "name": "What is the difference between a 301 and a 302 during a domain rebrand?", "acceptedAnswer": {"@type": "Answer", "text": "A 301 signals a permanent move and passes most link equity to the new URL. A 302 signals a temporary move and is intended for short-term changes; Google may keep ranking the old URL and treat the new one as a duplicate. For a permanent domain rebrand, use 301 across the board, with 302 only for genuinely temporary landing pages."}}, {"@type": "Question", "name": "How many redirects are too many before it hurts SEO?", "acceptedAnswer": {"@type": "Answer", "text": "There is no fixed ceiling for the number of redirect rules, but every redirect chain should be one hop. Chains of two or more add latency and weaken signal transfer. Large sites with tens of thousands of rules can also slow server response times, so consider Cloudflare Bulk Redirects or edge rules for very large maps. Validate with a crawler that reports chains and loops."}}, {"@type": "Question", "name": "Do I need to keep the old domain registered after the rebrand?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Renew the old domain for at least two to three years. If it lapses, the redirects stop working, backlinks break, and someone else could register it. Keep the DNS active, keep redirects in place, and keep the old Search Console property verified so you can track referral traffic and any remaining index coverage for at least a year."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Creative Marketing Inc.", "item": "https://creativemarketinginc.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://creativemarketinginc.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to Build a 301 Redirect Map for a Domain Rebrand Without Losing SEO Traffic", "item": "https://creativemarketinginc.ca/guides/301-redirect-mapping-during-domain-rebrands-without-losing-seo-traffic/"}]}]}</script>
+<style>
+:root{--bg:#f7f8fc;--ink:#0f172a;--acc:#4f46e5;--soft:rgba(79,70,229,.12);--line:#e2e6f3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;width:27%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.blk h2{margin:0 0 10px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 10px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://creativemarketinginc.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#0f172a">Creative Marketing Inc.</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#4f46e5;font-weight:700">Performance Lead Generation</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#4f46e5">Request Growth Audit</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://creativemarketinginc.ca/">Creative Marketing Inc.</a> &rsaquo; <a href="https://creativemarketinginc.ca/guides/">In-Depth Guides</a></div>
+    <h1>How to Build a 301 Redirect Map for a Domain Rebrand Without Losing SEO Traffic</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>A 301 redirect map is a one-to-one spreadsheet pairing every old URL with its closest new URL, applied at launch so link equity and rankings transfer cleanly. For Toronto and GTA contractors rebranding a domain, map pages by intent and topical relevance, redirect at the server level, update internal links and canonical tags, and monitor Google Search Console daily for four to six weeks. Done properly, a rebrand preserves 90% or more of organic traffic within a few weeks.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Migrating an established contractor or trade website to a new brand domain while preserving rankings, backlinks, and lead flow.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Key Technical Spec</th><td>Server-level 301s in .htaccess or nginx, one hop maximum, mapped by slug similarity, keyword intent, and nearest topical parent page.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Common Mistake</th><td>Redirecting every old URL to the homepage, which dilutes link equity and triggers soft-404 classification in Google Search Console.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Ontario Context</th><td>GTA renovation firms often run Google Business Profile, Local Services Ads, and Meta campaigns concurrently, so tracking and ad destinations must be updated at the same moment.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Next Step</th><td>Crawl the old domain, export Search Console URLs by clicks, build the map in a spreadsheet, then validate every redirect before DNS cutover.</td><td>Creative Marketing Inc.</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why a 301 Redirect Map Decides Whether a Domain Rebrand Succeeds</h2><p>A domain rebrand is one of the few SEO events where a single afternoon of preparation determines six months of organic performance. Google treats a 301 as a strong signal that the old URL has permanently moved, but it still needs a clear target. When every legacy URL points to a relevant, live page on the new domain, link equity flows through, rankings carry over, and your Toronto or GTA service pages keep generating quote requests without a gap.</p><p>The alternative is expensive. Homepage-only redirects dump hundreds of ranking signals onto a single URL, and pages that previously ranked for "kitchen renovation Markham" rarely recover their position. Worse, internal links on the new site still pointing to old URLs create redirect chains, which slow crawling and waste crawl budget on a site that may already be under-resourced.</p><p>Treat the redirect map as a launch-critical deliverable, not a post-launch cleanup task. It should exist before the new site goes live, be reviewed by whoever owns SEO, and be validated against a full crawl of the legacy domain.</p></section>
+    <section class="blk"><h2>Step 1: Inventory Every Legacy URL Before You Touch Anything</h2><p>Start by reconciling three data sources: a full site crawl of the old domain, the Google Search Console Pages report filtered by clicks and impressions over the last twelve months, and your XML sitemaps. Each source catches URLs the others miss — the crawl finds orphaned pages, Search Console surfaces URLs that still earn traffic despite being unlinked, and sitemaps reveal pages that were submitted but never indexed.</p><p>Pull in backlink data as well. For Ontario contractors, high-value links often come from supplier directories, trade associations, local news coverage, and municipal business listings. Those URLs deserve a redirect to the most topically relevant page on the new domain, even if they received zero organic clicks.</p><ul><li>Export a list of every status-200 URL from the crawler, including paginated and parameterised variants.</li><li>Add all Search Console URLs with at least one click or impression in twelve months.</li><li>Flag URLs with external backlinks and note their topical focus.</li><li>Exclude URLs already returning 404 or 410, and confirm whether any were intentionally removed.</li></ul><p>The finished inventory typically runs from 150 to several thousand rows depending on how long the contractor has been in business.</p></section>
+    <section class="blk"><h2>Step 2: Match Old URLs to New URLs by Intent, Not Just Slug</h2><p>The instinct is to match URLs by slug similarity — /services/roofing to /services/roofing — and that works until the new site changes content architecture. Renovation firms often reorganise from a service-first structure to a location-first structure, or merge ten thin service pages into three strong ones. In those cases, matching by slug fails and you need to match by search intent.</p><p>For each legacy URL, identify the primary keyword or topic, then find the new page that best serves the same user need. If no direct equivalent exists, map to the nearest topical parent: a retired blog post about bathroom tile selection should point to the new bathroom renovation service page rather than the homepage. Only URLs with no topical relationship — a handful of outdated campaign landing pages, for example — should redirect to the domain root.</p><p>Watch for the reverse problem: two old pages competing for the same new target. That is acceptable and often desirable when consolidating thin content, but record the decision so the map remains auditable.</p></section>
+    <section class="blk"><h2>Step 3: Handling Consolidation, Parameter URLs, and Edge Cases</h2><p>Real-world maps contain awkward rows. Paginated archives, product filter parameters, tracking parameters appended by Meta Ads or Google Ads, and UTMs added by email marketing can produce dozens of near-duplicate URLs that all resolve to the same content. Redirect the clean base URL, then handle parameters with a rule that strips them or preserves them selectively rather than writing hundreds of individual entries.</p><p>If the rebrand also consolidates two sites — say a contractor's brand site and an acquired competitor's domain — you need one map per domain, with the smaller site redirecting into the merged structure. For legacy URLs with backlinks, check the link's anchor text: a link reading "Edmonton roof repair" should land on your Edmonton-equivalent page, not a Toronto one, even if the brand's core market is the GTA.</p><p>URLs that were intentionally removed and should not carry forward get a 410 rather than a 301. Document which ones, and make sure the new site does not inadvertently recreate them through WordPress permalink rules.</p></section>
+    <section class="blk"><h2>Step 4: Implement Redirects at the Server Level With One Hop</h2><p>Redirects belong in .htaccess (Apache), nginx.conf, or a Cloudflare Bulk Redirects list — not in a WordPress plugin that adds a PHP lookup to every request. Server-level rules execute before WordPress boots, which keeps response times low on shared hosting and avoids the plugin conflicts that break redirects during plugin updates. For most Canadian contractors this is a single rule set of 50 to 500 lines, easy to version in Git.</p><p>Enforce a strict one-hop rule. If /old-a redirects to /old-b which redirects to /new-c, Google follows the chain but treats it as a weaker signal. Validate with a crawler configured to report redirect chains and loops. Loops — where the new site's internal links point to an old URL that redirects back — are the most common launch-day failure and can take a site offline to Google within hours.</p><p>Use 301, not 302, for permanent moves. A 302 tells Google the old URL is temporarily unavailable, which suppresses the ranking transfer.</p></section>
+    <section class="blk"><h2>Step 5: Update Internal Links, Canonicals, Sitemaps, and Structured Data</h2><p>Redirects are a safety net, not the destination. Every internal link on the new site should point directly to the new URL, because internal links that pass through a 301 waste crawl budget and dilute signal. Run a crawl post-launch and check for internal links redirecting — on a properly built new site, the count should be zero.</p><p>Canonical tags must point to the new domain. Structured data (LocalBusiness, Service, FAQPage) must reference the new URLs for @id, url, and image properties. The XML sitemap must list only new URLs, and the old sitemap should either return 404 or redirect to the new one. If you use a sitemap index, verify that every child sitemap returns 200 with fresh lastmod values.</p><p>Search Console needs the new property verified before launch. Keep the old property verified as well — you will need its data to compare post-migration performance, and Google recommends keeping it for at least a year.</p></section>
+    <section class="blk"><h2>Step 6: Coordinate SEO Cutover With Paid Media and Tracking</h2><p>For a GTA contractor running Google Ads, Local Services Ads, and Meta campaigns, the domain change and redirects must happen on the same deployment. Update every ad destination URL, every sitelink, every lead form's thank-you page, and every conversion action in Google Tag Manager. Server-side GTM containers need the new domain added to the allowlist, and any cross-domain measurement between the website and a CRM or booking tool must be re-validated.</p><p>Google Business Profile needs the website field updated, LSA profiles need the new URL, and any directory listings — trade associations, Houzz, contractor directories — should be updated within the first two weeks. Those citations matter for local SEO, and stale ones create inconsistency signals across the Ontario market.</p><p>Change the DNS TTL to a low value (300 seconds) 24 hours before cutover, then raise it again once the new site is confirmed stable. Keep a staging domain on the new host noindexed until the moment of launch.</p></section>
+    <section class="blk"><h2>Step 7: Monitor Search Console, Analytics, and Lead Flow for Six Weeks</h2><p>The first 48 hours are for catching breaks: 404s on the new domain, redirect loops, and conversion failures in Google Analytics 4 or your CRM. The first two weeks are for measuring ranking movement. A normal pattern is a 10–20% dip in organic sessions for 3–7 days, followed by recovery and, in successful migrations, growth as the new domain consolidates authority.</p><p>Set a recurring check in Search Console for the Indexing > Pages report, watching for "404 not found" and "redirect error" spikes. If either climbs, trace the URL back to the redirect map and patch the rule. Compare old-domain clicks in Search Console to new-domain clicks weekly, using a single date range and the same filter to avoid misleading comparisons.</p><p>Track lead volume, not just sessions. For contractors, a 15% traffic dip that leaves quote requests flat is acceptable; a 5% dip that halves form submissions is not. Escalate through the redirect map in that order: map errors, internal links, conversion tracking, content gaps.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>How long does a 301 redirect take to pass rankings to a new domain?</summary><p>Google typically processes a 301 within days to a few weeks. Most sites see an initial dip followed by stabilization in two to six weeks. Complex migrations with thousands of URLs, heavy JavaScript rendering, or a history of thin content can take up to three or four months. Monitor Google Search Console clicks weekly and compare the same date range for old and new domains.</p></details>
+    <details class="fq"><summary>Should I redirect old URLs to the new homepage or the closest matching page?</summary><p>Always the closest matching page. Homepage redirects dilute link equity and send users to irrelevant content, which increases bounce rate and can be treated as a soft 404 by Google. Map by topic and intent. Reserve homepage redirects for URLs that genuinely have no topical equivalent, such as retired campaign landing pages.</p></details>
+    <details class="fq"><summary>What is the difference between a 301 and a 302 during a domain rebrand?</summary><p>A 301 signals a permanent move and passes most link equity to the new URL. A 302 signals a temporary move and is intended for short-term changes; Google may keep ranking the old URL and treat the new one as a duplicate. For a permanent domain rebrand, use 301 across the board, with 302 only for genuinely temporary landing pages.</p></details>
+    <details class="fq"><summary>How many redirects are too many before it hurts SEO?</summary><p>There is no fixed ceiling for the number of redirect rules, but every redirect chain should be one hop. Chains of two or more add latency and weaken signal transfer. Large sites with tens of thousands of rules can also slow server response times, so consider Cloudflare Bulk Redirects or edge rules for very large maps. Validate with a crawler that reports chains and loops.</p></details>
+    <details class="fq"><summary>Do I need to keep the old domain registered after the rebrand?</summary><p>Yes. Renew the old domain for at least two to three years. If it lapses, the redirects stop working, backlinks break, and someone else could register it. Keep the DNS active, keep redirects in place, and keep the old Search Console property verified so you can track referral traffic and any remaining index coverage for at least a year.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Virtual Consult Quiz</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Growth Priority</h3>
+      <button type="button" class="qopt" data-v="Meta & Google Paid Funnel Scaling"><span>A</span><strong>Meta & Google Paid Funnel Scaling</strong></button>
+      <button type="button" class="qopt" data-v="Local SEO & AI Overview Authority"><span>B</span><strong>Local SEO & AI Overview Authority</strong></button>
+      <button type="button" class="qopt" data-v="Tracking, CAPI & CRM Automation"><span>C</span><strong>Tracking, CAPI & CRM Automation</strong></button>
+      <button type="button" class="qopt" data-v="Full Multi-Channel Growth Audit"><span>D</span><strong>Full Multi-Channel Growth Audit</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Contact Details</h3>
+      <div class="fld"><label for="vName">Full Name</label><input id="vName" placeholder="Your name" required></div>
+      <div class="fld"><label for="vPhone">Mobile Number</label><input id="vPhone" type="tel" placeholder="(647) 555-0199" required></div>
+      <button type="button" class="btn" id="vNext">Continue To Step 3 &rarr;</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Consultation Format &amp; City</h3>
+      <div class="fld"><label for="vMode">Preferred Format</label><select id="vMode"><option>Virtual Review (Fastest)</option><option>On-Site / Phone Follow-Up</option></select></div>
+      <div class="fld"><label for="vAddr">City / Postal Area</label><input id="vAddr" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="vSend">Request My Review &rarr;</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Confirmed</h3>
+      <p style="font-size:14px;color:#475569;margin:0">Thank you. Our Ontario specialist desk has received your details and will follow up promptly.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 Creative Marketing Inc. &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var st={source:'guides/301-redirect-mapping-during-domain-rebrands-without-losing-seo-traffic',domain:'creativemarketinginc.ca',pick:''};
+  function go(n){document.querySelectorAll('.st').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===String(n));});}
+  document.querySelectorAll('.qopt').forEach(function(b){b.addEventListener('click',function(){st.pick=b.getAttribute('data-v');go(2);});});
+  document.getElementById('vNext').addEventListener('click',function(){
+    var n=document.getElementById('vName').value.trim(),ph=document.getElementById('vPhone').value.trim();
+    if(!n||ph.replace(/\D/g,'').length<7){alert('Please enter your name and mobile number.');return;}
+    st.name=n;st.phone=ph;
+    try{navigator.sendBeacon('/api/lead',new Blob([JSON.stringify({...st,stage:'q2'})],{type:'application/json'}));}catch(e){}
+    go(3);
+  });
+  document.getElementById('vSend').addEventListener('click',async function(){
+    st.mode=document.getElementById('vMode').value;st.address=document.getElementById('vAddr').value.trim();
+    try{await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...st,stage:'complete'})});}catch(e){}
+    go(4);
+  });
+})();
+</script>
+</body></html>

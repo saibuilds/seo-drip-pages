@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Palletization, GS1 Barcode &amp; Retail Routing Guide Compliance | InfoBuyers Canada</title>
+<meta name="description" content="How Ontario importers meet retailer palletization specs, GS1 barcode labels and routing guide rules to avoid chargebacks and dock rejections across Canada.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/palletization-gs1-barcode-and-retail-routing-guide-compliance-in-canada/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a retail routing guide and why does it matter for Canadian importers?", "acceptedAnswer": {"@type": "Answer", "text": "A routing guide is the retailer's rulebook for how shipments must be packed, labelled, documented and delivered. It covers pallet specs, barcode standards, carrier selection, appointment booking and ASN transmission. Canadian importers who ignore it face chargebacks, dock rejections and delayed payment, so it should be treated as a contract requirement passed directly to the factory."}}, {"@type": "Question", "name": "Which GS1 barcodes do Canadian retailers require on cartons and pallets?", "acceptedAnswer": {"@type": "Answer", "text": "Consumer units usually need a GTIN-12 or GTIN-13 symbol, cartons need a GTIN-14 in ITF-14 or GS1-128, and pallets need an SSCC-18 label. Retailers typically require verification to ANSI grade C or better. GTINs must be licensed through GS1 Canada and matched to the correct packaging level so scanning works at receiving."}}, {"@type": "Question", "name": "What pallet size and load height do Ontario distribution centres expect?", "acceptedAnswer": {"@type": "Answer", "text": "Most Canadian grocery, hardware and general merchandise DCs specify a 48 by 40 inch GMA pallet with four-way entry, a maximum load height near 1.37 metres including the pallet, and a weight limit around 1,000 kilograms. Cartons should not overhang, and any solid wood pallet must carry ISPM 15 heat-treatment stamping."}}, {"@type": "Question", "name": "How can I avoid chargebacks from unreadable barcode labels?", "acceptedAnswer": {"@type": "Answer", "text": "Verify every barcode before shipment with a handheld verifier and record the symbol grade. Use thermal transfer labels on matte stock, keep quiet zones clear, avoid placing labels over stretch wrap seams, and position pallet labels on two adjacent sides per the routing guide. Photograph labels during pre-shipment inspection so you have evidence if a dispute arises."}}, {"@type": "Question", "name": "What should a pre-shipment inspection cover for pallet and label compliance?", "acceptedAnswer": {"@type": "Answer", "text": "An AQL-based pre-shipment inspection should cover carton print quality, GTIN scanning, pallet dimensions, load height, weight, stacking pattern and stretch wrap. Add close-up label photos, measurement photos and an SSCC scan list. Confirm the ASN data matches the physical pallet count so receiving in the GTA can process the load without holds."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Building Retail-Ready Shipments: Palletization, GS1 Barcode and Routing Guide Compliance for Canadian Importers", "item": "https://infobuyerscanada.ca/guides/palletization-gs1-barcode-and-retail-routing-guide-compliance-in-canada/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Building Retail-Ready Shipments: Palletization, GS1 Barcode and Routing Guide Compliance for Canadian Importers</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Retail routing guide compliance means building every shipment to the exact pallet, label and paperwork rules your Canadian buyer publishes, then proving it before the carrier arrives. In Ontario, that usually means 48x40 GMA pallets capped at 1.37 metres, GS1 GTIN-12 or GTIN-14 barcodes printed to ANSI grade C or better, SSCC-18 pallet labels, and ASN data sent ahead of the truck. Get the pallet height, label placement or carrier appointment wrong and distribution centres in the GTA will refuse the load or bill a chargeback.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Factory-direct shipments into Canadian retail DCs and e-commerce fulfilment centres that enforce pallet, label and carrier routing rules.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>48x40 inch GMA pallet, maximum 1.37 metre load height, 1,000 kg limit, four-way entry, GS1 GTIN plus SSCC-18 labels at grade C or better.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Printing barcodes at low resolution or with quiet zones trimmed, then discovering at dock scan that the pallet label cannot be read.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>GTA distribution centres and third-party logistics hubs often require 24 to 48 hours advance appointment booking and bilingual carton markings.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Request your buyer&#x27;s routing guide pack, build a compliance checklist, order GS1 barcodes and arrange a pre-shipment inspection.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Canadian Retailers Enforce Routing Guides So Strictly</h2><p>Large Canadian retailers publish routing guides because their distribution centres run on conveyor sortation, automated scanning and tightly scheduled dock doors. A pallet that arrives at the wrong height, with an unreadable label or without an advance ship notice, stops the line and creates manual handling. That cost gets passed back to the vendor as a chargeback, sometimes long after the truck has left.</p><p>For importers in Ontario, compliance starts offshore, not at the border. If your factory in Asia or Europe builds pallets to its own habits, the problem is already baked in before the container is loaded. The routing guide needs to reach the factory floor as a physical specification: pallet type, stacking pattern, stretch wrap turns, label positions and carton markings.</p><p>Treat the routing guide as a contract annex. When it conflicts with your supplier's standard export packing, the routing guide wins. Document any approved deviation in writing so a later chargeback can be disputed with evidence rather than argument.</p></section>
+    <section class="blk"><h2>Pallet Construction and Load Geometry for Canadian DCs</h2><p>Most Canadian grocery, hardware and general merchandise DCs specify a 48 by 40 inch GMA-style pallet with four-way entry, stringer or block construction, and no protruding nails or broken deck boards. Overall load height is commonly capped at 1.37 metres including the pallet, with a maximum weight near 1,000 kilograms. ISO pallets at 1,200 by 1,000 millimetres are accepted in some channels but rejected in others.</p><p>Overhang is the quiet killer. Cartons should sit flush with the pallet edge or be inset slightly, never hanging over. Underhang beyond roughly 25 millimetres lets the load shift and the stretch wrap loosen in transit. Stack cartons in a column pattern rather than interlocked whenever the retailer requires vertical strength, and confirm the compression strength of the corrugated board against the number of tiers.</p><ul><li>Use heat-treated or kiln-dried wood and check ISPM 15 stamping on any solid wood pallet entering Canada.</li><li>Apply stretch wrap at the specified turns, anchoring the bottom two tiers to the pallet and covering the top corners.</li><li>Add corner boards and top caps where the routing guide requires them for double-stacked loads.</li><li>Keep pallet labels on two adjacent sides, at the specified height, clear of wrap seams and tape.</li></ul></section>
+    <section class="blk"><h2>GS1 Barcodes: GTIN, SSCC and Label Structure</h2><p>Canadian retail scanning runs on GS1 standards. Consumer units carry a GTIN-12 UPC-A or GTIN-13 EAN-13 symbol, while cartons and pallets use GTIN-14 in an ITF-14 or GS1-128 symbol. Pallet labels add an SSCC-18 serial shipping container code so the retailer can tie the physical pallet to an advance ship notice.</p><p>Symbol quality matters more than most importers expect. Retailers typically require verification to ANSI grade C or better, with adequate quiet zones, correct bar width reduction for the print method, and contrast that survives a dock scanner. Thermal transfer labels on a matte white stock outperform direct thermal in humid containers and cold-chain handling.</p><p>Do not let a factory invent barcode numbers. GTINs must be licensed through GS1 Canada and assigned to the correct product and packaging level. Reusing a case GTIN on a different pack configuration causes scanning errors at receiving and can trigger a vendor compliance penalty.</p></section>
+    <section class="blk"><h2>Retail Routing Guides, ASNs and Appointment Booking</h2><p>A routing guide covers more than pallets. It sets carrier selection, freight terms, ship-window rules and how the advance ship notice must be transmitted. Most large Canadian retailers require an EDI 856 ASN before the truck arrives, with SSCC-18 values matching the pallet labels exactly. A mismatch between the ASN and the physical pallet is a common cause of receiving holds.</p><p>Appointment scheduling is where Ontario importers lose time. GTA distribution centres often need 24 to 48 hours notice, and some use vendor portals that reject bookings submitted with missing PO data, incorrect case counts or an unregistered carrier. Build a pre-booking check that confirms PO number, SKU set, pallet count, total weight and carrier SCAC before submission.</p><p>When a shipment is consolidated from multiple factories, keep purchase orders physically separated on the pallet and in the ASN. Mixed-PO pallets are permitted by some retailers and refused by others, so confirm the rule before loading rather than after arrival.</p></section>
+    <section class="blk"><h2>Carton Markings and Bilingual Labelling Requirements</h2><p>Canadian retail adds a language layer that many offshore factories miss. Consumer packaging sold in Canada generally requires English and French labelling for regulated products, and many retailers extend bilingual requirements to carton markings, hangtags and instruction inserts. A routing guide often specifies exact text placement, font size and the order of the two languages.</p><p>Shipping marks should include the PO number, SKU, carton quantity, country of origin and a carton sequence such as 3 of 12. Country of origin marking is a separate obligation from customs documentation and must be legible on the goods or their immediate packaging. For Ontario importers, inconsistent origin marks can create problems both at the border and at retail receiving.</p><p>Build a single artwork approval sheet that combines the GS1 label, carton mark and bilingual text, then have the factory photograph a production sample before the run completes. Catching a missing French description at the factory is far cheaper than reworking pallets in a Mississauga cross-dock.</p></section>
+    <section class="blk"><h2>Pre-Shipment Inspection and Barcode Verification</h2><p>Pallet and label compliance should be verified before shipment, not discovered at the dock. A pre-shipment inspection using AQL sampling can cover carton print quality, barcode scanning, pallet dimensions, load height and stretch wrap. Add a dedicated barcode verification check with a handheld verifier that reports symbol grade, and record the results in the inspection report.</p><p>Photograph each pallet face, the top cap, the label close-up and a tape measure against the load height. These photos become your evidence if a retailer later disputes a chargeback. Where the routing guide specifies a pallet pattern diagram, compare the built pallet against that diagram rather than against the factory's own drawing.</p><ul><li>Scan every GTIN at the carton level and every SSCC on the pallet label.</li><li>Measure pallet length, width, height and weight on a calibrated scale.</li><li>Check label placement on two adjacent sides and confirm no wrap covers the barcode.</li><li>Confirm ASN data matches the physical pallet count and SSCC list.</li></ul></section>
+    <section class="blk"><h2>Freight, Incoterms and Carrier Handover</h2><p>Routing guide compliance interacts directly with your Incoterms choice. Under FOB or FCA, the buyer often controls the carrier, which means the retailer's routing instructions apply from the named place onward. If you ship DDP, you carry the risk of a rejected pallet at the DC door and the cost of rework or return freight.</p><p>Ocean freight consolidations need extra attention because pallets are often double-stacked in a container. Check that the top cap and corner boards can support the stacked load, and confirm whether the retailer permits double-stacking at all. Air freight shipments still need compliant pallets, though lower height limits may apply for ULD builds.</p><p>At handover, give the carrier a clean bill of lading with correct pallet count, weight and any hazardous or temperature notations. Discrepancies between the bill of lading, the ASN and the physical count are a frequent reason a GTA receiver refuses a delivery and sends it back to the vendor.</p></section>
+    <section class="blk"><h2>Building a Compliance Checklist with Your Factory</h2><p>The practical fix is a one-page compliance pack the factory must sign before production. It should list pallet type and dimensions, maximum load height and weight, carton mark content, GS1 label artwork with placement diagram, stretch wrap specification and the ASN data fields the retailer expects. Attach the buyer's routing guide extract rather than paraphrasing it.</p><p>Schedule a review point at carton sealing and again at pallet build. For repeat programs, audit one production run per quarter, because factories change corrugated suppliers, label printers and packing crews without telling anyone. A supplier that passed last year can drift on label stock or wrap tension.</p><p>For Ontario importers sourcing through a procurement desk, keep the routing guide, inspection reports, barcode grades, ASN confirmations and delivery receipts in one shipment file. When a chargeback arrives months later, that file is what turns a dispute into a recovered credit.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What is a retail routing guide and why does it matter for Canadian importers?</summary><p>A routing guide is the retailer&#x27;s rulebook for how shipments must be packed, labelled, documented and delivered. It covers pallet specs, barcode standards, carrier selection, appointment booking and ASN transmission. Canadian importers who ignore it face chargebacks, dock rejections and delayed payment, so it should be treated as a contract requirement passed directly to the factory.</p></details>
+    <details class="fq"><summary>Which GS1 barcodes do Canadian retailers require on cartons and pallets?</summary><p>Consumer units usually need a GTIN-12 or GTIN-13 symbol, cartons need a GTIN-14 in ITF-14 or GS1-128, and pallets need an SSCC-18 label. Retailers typically require verification to ANSI grade C or better. GTINs must be licensed through GS1 Canada and matched to the correct packaging level so scanning works at receiving.</p></details>
+    <details class="fq"><summary>What pallet size and load height do Ontario distribution centres expect?</summary><p>Most Canadian grocery, hardware and general merchandise DCs specify a 48 by 40 inch GMA pallet with four-way entry, a maximum load height near 1.37 metres including the pallet, and a weight limit around 1,000 kilograms. Cartons should not overhang, and any solid wood pallet must carry ISPM 15 heat-treatment stamping.</p></details>
+    <details class="fq"><summary>How can I avoid chargebacks from unreadable barcode labels?</summary><p>Verify every barcode before shipment with a handheld verifier and record the symbol grade. Use thermal transfer labels on matte stock, keep quiet zones clear, avoid placing labels over stretch wrap seams, and position pallet labels on two adjacent sides per the routing guide. Photograph labels during pre-shipment inspection so you have evidence if a dispute arises.</p></details>
+    <details class="fq"><summary>What should a pre-shipment inspection cover for pallet and label compliance?</summary><p>An AQL-based pre-shipment inspection should cover carton print quality, GTIN scanning, pallet dimensions, load height, weight, stacking pattern and stretch wrap. Add close-up label photos, measurement photos and an SSCC scan list. Confirm the ASN data matches the physical pallet count so receiving in the GTA can process the load without holds.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

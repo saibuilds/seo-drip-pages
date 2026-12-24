@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Negotiating Annual B2B Vendor Framework Agreements | InfoBuyers Canada</title>
+<meta name="description" content="Practical guide to negotiating annual framework agreements and price locks with B2B vendors for Canadian importers, covering FX, freight, compliance and CARM.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/negotiating-annual-framework-agreements-and-price-locks-with-b2b-vendors/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long should an annual framework agreement run?", "acceptedAnswer": {"@type": "Answer", "text": "Twelve months is the common baseline because it aligns with annual budgeting and gives the vendor enough visibility to hold pricing. Some programs use a twelve-month term with a renewal option and a set review point. Longer terms can work for stable, high-volume SKUs, but they need stronger index clauses and exit rights to protect against freight, currency or compliance changes."}}, {"@type": "Question", "name": "Should I lock prices in USD or another currency?", "acceptedAnswer": {"@type": "Answer", "text": "Most overseas vendors quote in USD, so locking USD pricing is standard. If your landed cost model is in Canadian dollars, add a currency clause with an agreed exchange-rate source, averaging period and adjustment threshold. Avoid vague language that lets the vendor reprice whenever exchange rates move; specify the review window and any cap on adjustments."}}, {"@type": "Question", "name": "What happens if the vendor's costs rise mid-term?", "acceptedAnswer": {"@type": "Answer", "text": "The framework should define how cost increases are handled before they occur. Use a documented index formula, a threshold below which no adjustment applies, a notice period and a cap per review cycle. State that confirmed orders already in production are not repriced. Without these terms, a mid-term increase becomes an unstructured negotiation where you have little leverage."}}, {"@type": "Question", "name": "How do inspection clauses fit into a price agreement?", "acceptedAnswer": {"@type": "Answer", "text": "Inspection is a quality gate tied to payment and shipment release. Specify the sampling standard, AQL levels for critical, major and minor defects, who pays for inspection and what happens on failure. Link payment or holdback to a passed inspection and complete documentation, and define the claim window for concealed defects discovered after arrival in Ontario."}}, {"@type": "Question", "name": "Does a DDP clause remove my CBSA CARM obligations?", "acceptedAnswer": {"@type": "Answer", "text": "No. CBSA CARM obligations attach to the importer of record and to accurate declaration data. A DDP clause shifts commercial delivery risk but does not eliminate your need to maintain records, verify transaction value and support HS classification and origin. Require a cost breakdown from the vendor so the value declared to CBSA can be reconciled with the actual goods and freight."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How Canadian Importers Lock Annual Pricing and Supply Terms with Overseas Vendors", "item": "https://infobuyerscanada.ca/guides/negotiating-annual-framework-agreements-and-price-locks-with-b2b-vendors/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>How Canadian Importers Lock Annual Pricing and Supply Terms with Overseas Vendors</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>An annual framework agreement fixes unit pricing, volume bands, Incoterms, lead times and compliance responsibilities with a vendor for a defined term, usually twelve months. For Ontario importers, the price lock must state the currency, the Incoterm, the validity period for raw-material or freight adjustments, and who carries CBSA CARM duty and tax liability. Build in volume tiers, inspection rights and a clear exit clause so pricing certainty does not become a trap when ocean rates, exchange rates or CSA/cETL certification requirements shift mid-term.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Securing twelve-month unit pricing and capacity commitments from factories for repeat Canadian import programs with predictable volume bands.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Fixed Incoterm (FCA or DDP), currency clause, volume tiers, price-adjustment formula tied to documented index movements and a defined notice period.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Locking a FOB price without allocating ocean freight, bunker surcharges or currency movement, then absorbing every mid-term cost increase.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>GTA importers must align framework terms with CBSA CARM importer-of-record obligations, HS classification stability and Canadian bilingual labelling rules.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Map twelve-month demand by SKU, benchmark three vendor quotes, then negotiate tiered pricing with inspection and exit clauses before signing.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>What an Annual Framework Agreement Actually Locks Down</h2><p>An annual framework agreement is a master commercial document that sets the commercial rules for a stream of purchase orders over a fixed term. Unlike a single PO, it establishes unit price bands, volume commitments, Incoterms, payment terms, lead times, packaging standards, inspection rights and the dispute process. For a Canadian importer, the value lies in predictability: your landed cost model, retail pricing and cash-flow forecast stop moving every time a vendor issues a fresh quotation.</p><p>The critical distinction is between the framework and the call-off orders. The framework defines <em>how</em> price and terms are set; each purchase order triggers shipment, documents and payment. That separation matters for CBSA CARM, because the importer of record and the transaction value declared on each entry must trace back to a real commercial relationship, not a vague estimate. Keep the framework, the PO and the commercial invoice consistent in currency, terms and part descriptions.</p><p>Pricing certainty also depends on scope clarity. A framework that lists part numbers without revision control invites disputes when a vendor substitutes material or a component. Annex a bill of materials, a golden sample reference and a specification sheet to the agreement, and state that any change requires documented approval before production.</p></section>
+    <section class="blk"><h2>Choosing the Right Incoterm Before You Talk Price</h2><p>Most pricing disputes trace back to an Incoterm mismatch. Quoting FOB Shenzhen or FCA Ningbo looks attractive because the factory price is transparent, but it leaves ocean freight, bunker adjustment factors, terminal handling and destination charges exposed to you. A DDP quote shifts those risks to the vendor but often hides a margin inside the freight line that you cannot audit. For annual agreements, FCA at the vendor's named place is usually the cleanest compromise: you control the freight forwarder and see the real cost, while the vendor handles export clearance.</p><p>If you negotiate CIF or CIP, confirm which Incoterms version applies, who buys cargo insurance and at what insured value, and whether the destination port charges fall to you. Under CIP, the seller must arrange insurance at Institute Cargo Clauses (A) minimum, but the insured amount and currency still need specifying. Under DAP, the seller delivers to your Ontario warehouse but duty and import clearance remain your responsibility, which keeps CBSA CARM declarations in your name.</p><p>Whatever term you choose, state it in the framework with a named place, and require every invoice to mirror it. Vendors who quietly revert to FOB on invoices create valuation and freight discrepancies that complicate duty calculation and can trigger CBSA verification questions later.</p></section>
+    <section class="blk"><h2>Structuring Price Locks, Volume Tiers and Adjustment Clauses</h2><p>A price lock should fix the delivered unit price at agreed volume tiers, but it also needs a disciplined mechanism for legitimate cost movement. Raw-material indexes, resin or steel prices, ocean freight rates and currency can all shift within twelve months. Rather than leaving the price static and inviting a late renegotiation, build a formula: an agreed base index, a threshold below which no adjustment occurs, and a documented review window.</p><ul><li>Define volume bands with clear unit prices and state whether tiers apply per order or cumulatively over the term.</li><li>Fix the transaction currency and specify the exchange-rate source and averaging period if a currency clause applies.</li><li>Cap any index-linked increase at a stated percentage per review period to protect your landed cost model.</li><li>Require written notice and supporting index evidence before any adjustment takes effect.</li><li>State that price adjustments do not apply to orders already confirmed and in production.</li></ul><p>Tier design affects behaviour. Cumulative tiers reward you for consolidating volume with one vendor, but they can also encourage the vendor to hold back capacity. Per-shipment tiers are simpler to administer and easier to reconcile against purchase orders and commercial invoices.</p></section>
+    <section class="blk"><h2>Compliance Terms: CSA, cETL, ULC and Bilingual Labelling</h2><p>Annual agreements must assign product-compliance responsibility explicitly. If your goods fall under Canadian electrical safety requirements, the vendor must supply certification marks such as CSA, cETL or ULC, with the correct model numbers and factory listings. A framework should warrant that every shipment matches the certified configuration, and that the vendor will notify you before changing components, suppliers or manufacturing sites that could affect certification.</p><p>Bilingual labelling is another frequent gap. Consumer products sold in Canada generally require English and French labelling, and packaging artwork must be approved before production. Attach the approved artwork and label copy to the agreement, and state that the vendor bears the cost of rework if non-compliant packaging ships. For food-contact or children's products, reference the applicable Canadian regulatory requirements and require test reports from an accredited laboratory.</p><p>Compliance clauses should also cover documentation: commercial invoice, packing list, certificate of origin, test reports and any required permits. Tie payment to receipt of complete, accurate documents, because missing paperwork at the border creates storage and demurrage exposure that no price lock will offset.</p></section>
+    <section class="blk"><h2>Inspection Rights, AQL Standards and Quality Escalation</h2><p>Price certainty is worthless if quality drifts. Build inspection rights into the framework using accepted sampling standards. A pre-shipment inspection at a defined AQL level, with critical, major and minor defect classifications, gives you an objective pass-or-fail gate before goods leave the factory. Specify who pays for inspection, when it occurs relative to production completion, and what happens if the lot fails.</p><p>Escalation language matters as much as the inspection clause. State that a failed inspection triggers rework and re-inspection at the vendor's cost, and that repeated failures allow you to suspend call-off orders without penalty. Include a retention or payment holdback mechanism tied to inspection results and document review, and define the notice period for claiming concealed defects after arrival in Ontario.</p><p>Keep the golden sample, approved artwork and inspection checklist as controlled annexes. When a vendor changes a sub-supplier, the checklist should capture it, because a price lock with an unapproved material substitution is a false economy.</p></section>
+    <section class="blk"><h2>CBSA CARM, Importer of Record and Duty Exposure</h2><p>Under CBSA's CARM system, importers manage their own declaration data, duty and tax payments and compliance records. Your framework agreement should reflect that reality. Confirm that you, not the vendor or a freight broker acting informally, are the importer of record, and that the vendor will provide accurate transaction values, country of origin and HS classification support for every shipment.</p><p>Watch for terms that shift liability in ways CARM cannot accommodate. A DDP clause does not remove your obligation to maintain records, and you still need the underlying commercial documents to support the declared value. If the vendor bundles freight and duty into a single delivered price, require a breakdown so you can reconcile the value declared to CBSA against the actual goods value and freight.</p><p>Also address origin and preferential tariff claims. If the agreement relies on a specific country of origin, state that the vendor must notify you of any change in manufacturing location and provide supporting origin documentation. Undeclared origin shifts can affect duty rates and your compliance posture.</p></section>
+    <section class="blk"><h2>Lead Times, Capacity and Supply Continuity Clauses</h2><p>Annual agreements frequently fail on capacity rather than price. State standard lead time from confirmed order to readiness for shipment, and define how peak-season surcharges or capacity constraints are handled. If your Ontario retail or e-commerce calendar requires delivery by specific dates, put those dates in the framework as a shipping window rather than a vague target.</p><p>Include a supply-continuity clause covering force majeure, component shortages and port disruption. The clause should require prompt notice, an agreed alternative plan and priority allocation for existing customers. Where a vendor manufactures in multiple facilities, name the approved sites and require written approval before production transfers.</p><p>Finally, tie volume commitments to realistic forecasts. A framework that promises volumes you cannot sustain gives the vendor leverage to reprice or deprioritize you. Share a rolling forecast with a firm window and a non-binding horizon, and state that only confirmed purchase orders create binding obligations.</p></section>
+    <section class="blk"><h2>Exit Terms, Renewal and Renegotiation Discipline</h2><p>A framework agreement without a clean exit is a one-sided contract. Define the term, the renewal mechanism and the notice period for non-renewal. Include termination rights for repeated quality failures, compliance breaches or failure to meet agreed lead times, and state how outstanding orders, tooling and approved artwork are handled on termination.</p><p>Renegotiation should follow a calendar, not a crisis. Set a review point before renewal where you benchmark competing quotes, verify index movements and confirm compliance documentation remains current. That benchmark also gives you credible leverage; a vendor that knows you review alternatives annually is more likely to honour the agreed price bands.</p><p>Document every amendment in writing and keep the framework, annexes and purchase orders version-controlled. When a dispute arises, the importer who can produce the signed agreement, approved samples and inspection records is the one who resolves it quickly.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>How long should an annual framework agreement run?</summary><p>Twelve months is the common baseline because it aligns with annual budgeting and gives the vendor enough visibility to hold pricing. Some programs use a twelve-month term with a renewal option and a set review point. Longer terms can work for stable, high-volume SKUs, but they need stronger index clauses and exit rights to protect against freight, currency or compliance changes.</p></details>
+    <details class="fq"><summary>Should I lock prices in USD or another currency?</summary><p>Most overseas vendors quote in USD, so locking USD pricing is standard. If your landed cost model is in Canadian dollars, add a currency clause with an agreed exchange-rate source, averaging period and adjustment threshold. Avoid vague language that lets the vendor reprice whenever exchange rates move; specify the review window and any cap on adjustments.</p></details>
+    <details class="fq"><summary>What happens if the vendor&#x27;s costs rise mid-term?</summary><p>The framework should define how cost increases are handled before they occur. Use a documented index formula, a threshold below which no adjustment applies, a notice period and a cap per review cycle. State that confirmed orders already in production are not repriced. Without these terms, a mid-term increase becomes an unstructured negotiation where you have little leverage.</p></details>
+    <details class="fq"><summary>How do inspection clauses fit into a price agreement?</summary><p>Inspection is a quality gate tied to payment and shipment release. Specify the sampling standard, AQL levels for critical, major and minor defects, who pays for inspection and what happens on failure. Link payment or holdback to a passed inspection and complete documentation, and define the claim window for concealed defects discovered after arrival in Ontario.</p></details>
+    <details class="fq"><summary>Does a DDP clause remove my CBSA CARM obligations?</summary><p>No. CBSA CARM obligations attach to the importer of record and to accurate declaration data. A DDP clause shifts commercial delivery risk but does not eliminate your need to maintain records, verify transaction value and support HS classification and origin. Require a cost breakdown from the vendor so the value declared to CBSA can be reconciled with the actual goods and freight.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

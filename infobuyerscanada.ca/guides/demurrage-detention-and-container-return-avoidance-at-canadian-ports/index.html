@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Demurrage &amp; Detention Avoidance at Canadian Ports | InfoBuyers Canada</title>
+<meta name="description" content="Practical guide for Canadian importers to avoid demurrage, detention, and container return penalties at Vancouver, Montreal, and Toronto ports with CBSA CARM and carrier workflows.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/demurrage-detention-and-container-return-avoidance-at-canadian-ports/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between demurrage and detention in Canada?", "acceptedAnswer": {"@type": "Answer", "text": "Demurrage is charged by the terminal when a loaded container stays on the dock beyond its grace-period days. Detention is charged by the carrier or equipment provider when the container leaves the terminal and is not returned to an approved depot within the agreed window. They run one after the other, and both can apply to the same shipment."}}, {"@type": "Question", "name": "When does the demurrage clock start at the Port of Vancouver?", "acceptedAnswer": {"@type": "Answer", "text": "At Vancouver, the demurrage clock generally starts the day after discharge and accrues once the contract's grace-period days expire. The exact start date depends on the terminal tariff and your service contract, so confirm both before the vessel arrives. Rail storage at an inland yard is a separate charge."}}, {"@type": "Question", "name": "Can I return an empty container to any depot near Toronto?", "acceptedAnswer": {"@type": "Answer", "text": "No. Carriers approve specific depots, and some steamship lines accept empties only at certain facilities in the Brampton, Vaughan, or Mississauga area. Returning to an unapproved depot means the gate receipt is rejected and detention continues. Confirm the approved depot, its hours, and appointment rules before you book drayage."}}, {"@type": "Question", "name": "How does CBSA CARM affect demurrage risk?", "acceptedAnswer": {"@type": "Answer", "text": "Under CARM, release data and duty payment must be transmitted before the container can leave the terminal. If the release message is late, the container sits on the dock while demurrage accrues. Pre-lodging commercial invoices, HS codes, and origin data well before vessel arrival is the most effective way to avoid this."}}, {"@type": "Question", "name": "Who pays demurrage and detention under FOB or DDP terms?", "acceptedAnswer": {"@type": "Answer", "text": "Under FOB, the buyer usually controls the destination leg and bears demurrage and detention risk. Under DDP, the seller arranges delivery, but the buyer can still be billed if the seller's carrier passes the charge through. Always read the Incoterms clause alongside the carrier's service contract."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How Canadian Importers Can Avoid Demurrage, Detention, and Container Return Penalties", "item": "https://infobuyerscanada.ca/guides/demurrage-detention-and-container-return-avoidance-at-canadian-ports/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>How Canadian Importers Can Avoid Demurrage, Detention, and Container Return Penalties</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Demurrage is charged when a loaded container sits at the port terminal beyond its grace-period days, while detention applies when the container is held outside the terminal past the carrier&#x27;s return deadline. In Ontario, the biggest exposure is at the Vancouver and Montreal gateways feeding Toronto and the GTA, where rail dwell, appointment backlogs, and CBSA release delays stack up. The fix is sequencing: pre-lodge release data in CARM, book drayage before vessel arrival, and return empties to the correct depot within the carrier&#x27;s window.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Importers, wholesalers, and e-commerce brands moving containerized freight through Vancouver, Montreal, Prince Rupert, and Toronto rail terminals.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Demurrage clock starts after grace-period days at the terminal; detention clock starts on pickup and ends when the empty is gated into an approved depot.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Assuming a carrier appointment equals a terminal appointment, then discovering the empty cannot be returned to the nearest depot.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>Toronto and GTA importers absorb rail dwell from Vancouver and Montreal; Brampton and Vaughan rail yards often hold empties for specific steamship lines only.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Map every container&#x27;s terminal, depot, and carrier return rules before booking, then request a callback to audit your current drayage and release workflow.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Demurrage vs. Detention: Two Separate Clocks</h2><p>Demurrage and detention are billed by different parties for different failures, and confusing them is the fastest way to lose money. Demurrage is a terminal charge applied when a loaded container remains on the marine terminal beyond the grace-period days granted in your service contract. Detention is a carrier or equipment-provider charge applied when the container leaves the terminal and is not returned to an approved depot inside the agreed window. The two clocks run sequentially, not concurrently, so a delay at one stage does not pause the other.</p><p>In Canada, the demurrage clock typically begins the day after discharge and accrues daily until the container is gated out. Detention starts at pickup and stops only when the empty is physically accepted at a depot the carrier recognizes. For Ontario importers routing through Vancouver or Montreal, the detention clock is the more dangerous one because it runs across a multi-day rail leg and a drayage move that you do not fully control.</p><p>Read your service contract's equipment section before the first booking. Look specifically for the number of grace-period days, whether weekends and statutory holidays count, and whether the carrier recognizes third-party depots.</p></section>
+    <section class="blk"><h2>Where the Clock Starts at Canadian Gateways</h2><p>Each Canadian gateway starts its clocks differently, and the difference matters more than most importers expect. At the Port of Vancouver, discharge day is generally day zero, and demurrage accrues from the day after the grace-period days expire. Prince Rupert follows a similar pattern but with a shorter rail leg to the Toronto area, which can actually reduce detention exposure if your drayage is booked early. Montreal's terminals apply their own tariff schedules, and the clock can be affected by winter navigation and ice-class scheduling.</p><p>Toronto-area importers rarely see the marine terminal at all. Their containers arrive via rail at intermodal yards in Brampton, Vaughan, and surrounding industrial corridors, where the rail carrier's storage tariff replaces marine demurrage. That rail storage clock is separate from the steamship line's detention clock, and both can run at once while you wait for a chassis or a delivery appointment.</p><ul><li>Confirm the terminal or rail yard named on the arrival notice, not the port of discharge.</li><li>Check whether the carrier's grace-period days include weekends and Ontario statutory holidays.</li><li>Verify the exact depot address the carrier will accept for the empty return.</li><li>Ask whether the rail storage tariff is billed by the rail carrier or passed through by your freight forwarder.</li></ul></section>
+    <section class="blk"><h2>CBSA CARM Release and the Paperwork Bottleneck</h2><p>Most demurrage at Canadian ports is not caused by the carrier or the terminal; it is caused by release data that arrives too late. Under CBSA's CARM framework, importers and their brokers must transmit commercial data and pay applicable duties and taxes before the shipment can be released. If the release message is not on file when the vessel discharges, the container sits on the terminal while the demurrage clock runs and nobody can gate it out.</p><p>Pre-lodging is the single highest-value habit for Ontario importers. Commercial invoices, packing lists, HS classification, country of origin, and any permits or OGD data should be finalized well before vessel arrival, not after. CARM also requires importers to maintain a current bond and to manage their own account security, so a lapsed bond or an unpaid statement of account can stall release even when the broker has done everything correctly.</p><p>Watch for classification disputes and valuation questions. A CBSA exam or a request for additional information can hold a container for several days, and during that window the terminal still charges storage. Build a buffer into your delivery schedule rather than assuming same-day release.</p></section>
+    <section class="blk"><h2>Sequencing Drayage, Rail, and Empty Returns</h2><p>The operational fix for detention is sequencing, and it starts before the vessel arrives. Book drayage once you have a confirmed ETA and a release path, not after the container is available. Carriers and terminals operate appointment systems that fill quickly, and a missed appointment at a Brampton or Vaughan rail yard can push your pickup by a full day or more.</p><p>Empty return is where most Ontario importers get caught. A carrier's approved depot list is often narrower than the network of yards near your warehouse, and some steamship lines accept empties only at specific facilities. Returning an empty to the wrong depot means the gate receipt is rejected, the detention clock keeps running, and you may need a second move to reposition the box.</p><p>Build a simple rule into your workflow: confirm the return depot, its hours, and its appointment requirements on the day you book the drayage. Photograph the gate receipt and the interchange. If a terminal is congested, ask your carrier about an extended detention grace period before the shipment sails, not after the invoice arrives.</p></section>
+    <section class="blk"><h2>Container Types, Chassis, and Equipment Mismatches</h2><p>Equipment mismatches quietly extend both clocks. A 40-foot high-cube requires a suitable chassis, and chassis pools in the Toronto area can be tight during peak import season. If the chassis you booked is not available when the container is ready, you lose a day and the detention clock does not care. Special equipment such as flat racks, open tops, and refrigerated containers are even more constrained and often need to be returned to a specific depot with a specific inspection.</p><p>Reefer containers add a power and cleaning dimension. If the empty is returned dirty or without the correct temperature setting, the depot can reject it, and the carrier may bill detention until it is accepted. For hazardous or food-contact cargo, the depot may require a cleaning certificate before it will accept the empty.</p><p>Confirm the container type, chassis requirement, and return conditions at the quotation stage. A five-minute check against the carrier's equipment tariff prevents a multi-day detention dispute later.</p></section>
+    <section class="blk"><h2>Supplier and Booking Discipline That Prevents Charges</h2><p>Demurrage avoidance begins at the supplier, long before the vessel loads. Poorly prepared shipping documents, late booking confirmations, and split shipments all push release data past the arrival date. In Canadian procurement, this is where a disciplined supplier vetting process pays for itself: confirm that your factory can produce accurate commercial invoices, correct HS codes, and packing lists that match the physical cargo.</p><p>Incoterms matter too. Under FOB or CIF, the buyer often controls the destination leg, which means the buyer owns the demurrage and detention risk. Under DAP or DDP, the seller arranges delivery, but the buyer can still be billed if the seller's carrier passes the charge through. Read the Incoterms clause alongside the service contract so you know who bears terminal storage and equipment detention.</p><p>Request a callback to review your current supplier and booking workflow if you are seeing repeated charges. A short review of document timelines, Incoterm allocation, and carrier terms usually identifies the two or three recurring gaps.</p></section>
+    <section class="blk"><h2>Freight Forwarder and Carrier Contracts: Read the Fine Print</h2><p>Your freight forwarder's terms and the carrier's tariff are two different documents, and both can create liability. Forwarders often pass through terminal and carrier charges with an administration margin, and some contracts include a fixed detention allowance that is shorter than what the steamship line actually grants. Ask for the detention and demurrage terms in writing before you confirm a booking.</p><p>Check whether your forwarder offers an extended grace-period arrangement or a terminal storage package. Ask how disputes are handled, what evidence is required, and whether charges are billed at cost. For Ontario importers, confirm how rail storage at Brampton or Vaughan yards is billed and who receives the rail carrier's invoice.</p><p>If you are tendering multiple shipments, request a quarterly review of all demurrage, detention, and storage charges. Patterns usually emerge: one terminal, one carrier, or one supplier lane is responsible for most of the cost, and that is where process changes deliver the fastest return.</p></section>
+    <section class="blk"><h2>Disputing Charges and Recovering Money</h2><p>Not every demurrage or detention charge is valid, and Canadian importers should dispute errors promptly. Common grounds include late arrival notices, terminal congestion that prevented gate-out, incorrect clock start dates, and charges billed after the carrier's own unencumbered-time allowance was miscalculated. Keep the arrival notice, the gate appointment confirmation, the interchange, and the gate receipt together for every container.</p><p>Most carriers and terminals have a formal dispute window, often measured in days from the invoice date. Submit a concise claim with supporting documents and a clear timeline. If the terminal was closed or the appointment system failed, say so with evidence. Where a CBSA exam caused the delay, include the exam notice in the claim.</p><p>Track dispute outcomes and feed them back into your booking process. If a particular depot repeatedly rejects empties or a terminal consistently misstates clock start dates, adjust your routing rather than absorbing the cost on every shipment.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What is the difference between demurrage and detention in Canada?</summary><p>Demurrage is charged by the terminal when a loaded container stays on the dock beyond its grace-period days. Detention is charged by the carrier or equipment provider when the container leaves the terminal and is not returned to an approved depot within the agreed window. They run one after the other, and both can apply to the same shipment.</p></details>
+    <details class="fq"><summary>When does the demurrage clock start at the Port of Vancouver?</summary><p>At Vancouver, the demurrage clock generally starts the day after discharge and accrues once the contract&#x27;s grace-period days expire. The exact start date depends on the terminal tariff and your service contract, so confirm both before the vessel arrives. Rail storage at an inland yard is a separate charge.</p></details>
+    <details class="fq"><summary>Can I return an empty container to any depot near Toronto?</summary><p>No. Carriers approve specific depots, and some steamship lines accept empties only at certain facilities in the Brampton, Vaughan, or Mississauga area. Returning to an unapproved depot means the gate receipt is rejected and detention continues. Confirm the approved depot, its hours, and appointment rules before you book drayage.</p></details>
+    <details class="fq"><summary>How does CBSA CARM affect demurrage risk?</summary><p>Under CARM, release data and duty payment must be transmitted before the container can leave the terminal. If the release message is late, the container sits on the dock while demurrage accrues. Pre-lodging commercial invoices, HS codes, and origin data well before vessel arrival is the most effective way to avoid this.</p></details>
+    <details class="fq"><summary>Who pays demurrage and detention under FOB or DDP terms?</summary><p>Under FOB, the buyer usually controls the destination leg and bears demurrage and detention risk. Under DDP, the seller arranges delivery, but the buyer can still be billed if the seller&#x27;s carrier passes the charge through. Always read the Incoterms clause alongside the carrier&#x27;s service contract.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

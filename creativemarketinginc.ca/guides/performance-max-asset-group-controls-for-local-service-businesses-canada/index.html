@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Performance Max Asset Group Controls for Local Service Businesses | Creative Marketing Inc.</title>
+<meta name="description" content="Learn how to configure Performance Max asset groups for local service businesses in Ontario: service-specific targeting, geo controls, brand exclusions, and accurate lead attribution.">
+<link rel="canonical" href="https://creativemarketinginc.ca/guides/performance-max-asset-group-controls-for-local-service-businesses-canada/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "Creative Marketing Inc.", "url": "https://creativemarketinginc.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many asset groups should a local service contractor run in Performance Max?", "acceptedAnswer": {"@type": "Answer", "text": "Start with one group per distinct service line that has its own landing page and conversion path. For a typical Ontario contractor, that is three to six groups. Add groups only when a service line has enough budget and conversion volume to learn, and avoid groups that duplicate headlines or target the same page."}}, {"@type": "Question", "name": "Can I target specific neighbourhoods in the GTA within a single Performance Max campaign?", "acceptedAnswer": {"@type": "Answer", "text": "Geo targeting is campaign-level, not asset-group-level. To target specific neighbourhoods, build separate campaigns per region with their own asset groups. This lets you control budget and location signals independently, which matters when service response time varies across the GTA."}}, {"@type": "Question", "name": "Should conversion tracking in Performance Max use form fills or booked calls?", "acceptedAnswer": {"@type": "Answer", "text": "Use qualified booked calls and confirmed consultation requests as primary conversions. Raw form fills include unqualified leads and bot traffic, which teaches the algorithm to chase volume. Feed CRM qualification data back to Google through offline conversion imports so bidding reflects real business outcomes, not raw form activity."}}, {"@type": "Question", "name": "What is brand exclusion and why does it matter for Ontario service businesses?", "acceptedAnswer": {"@type": "Answer", "text": "Brand exclusion prevents Performance Max from serving ads on searches for your own business name. Without it, the campaign claims cheap branded conversions that are already captured by your brand campaign. Add a brand exclusion list at the account level and keep brand terms in a dedicated search campaign for accurate reporting."}}, {"@type": "Question", "name": "How does CASL affect Performance Max lead follow-up?", "acceptedAnswer": {"@type": "Answer", "text": "New leads from Performance Max are usually new contacts and need express consent before you send commercial electronic messages. Add a clear consent checkbox to your lead forms, name the communication channels you will use, and keep records of consent. Text message follow-up requires explicit SMS consent under CASL."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Creative Marketing Inc.", "item": "https://creativemarketinginc.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://creativemarketinginc.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How Service Contractors in Ontario Can Control Performance Max Asset Groups", "item": "https://creativemarketinginc.ca/guides/performance-max-asset-group-controls-for-local-service-businesses-canada/"}]}]}</script>
+<style>
+:root{--bg:#f7f8fc;--ink:#0f172a;--acc:#4f46e5;--soft:rgba(79,70,229,.12);--line:#e2e6f3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;width:27%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.blk h2{margin:0 0 10px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 10px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://creativemarketinginc.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#0f172a">Creative Marketing Inc.</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#4f46e5;font-weight:700">Performance Lead Generation</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#4f46e5">Request Growth Audit</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://creativemarketinginc.ca/">Creative Marketing Inc.</a> &rsaquo; <a href="https://creativemarketinginc.ca/guides/">In-Depth Guides</a></div>
+    <h1>How Service Contractors in Ontario Can Control Performance Max Asset Groups</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Performance Max asset groups are the containers that tell Google which services, locations, and creative combinations to test for your campaign. For Toronto and GTA home-service contractors, the key control levers are separate asset groups per service line, precise geo targeting down to service neighbourhoods, brand exclusions, high-quality lead-form assets, and server-side conversion tracking so the algorithm optimizes toward booked calls rather than raw form fills.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Segmenting service lines like HVAC, roofing, and renovation into distinct asset groups so creative and targeting match the job type.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Key Technical Spec</th><td>Google Ads asset groups allow up to 15 headline variants, 5 long headlines, 5 descriptions, 15 images, and 5 videos per group.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Common Mistake</th><td>Mixing multiple unrelated service lines in one asset group, causing Google to favour one service and starve the others of impressions.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Ontario Context</th><td>Geo targeting should extend beyond the city core to surrounding GTA municipalities and include French-language assets where bilingual service matters.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Next Step</th><td>Audit existing asset groups for service overlap, then build one group per revenue line with paired conversion tracking before scaling spend.</td><td>Creative Marketing Inc.</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Asset Group Structure Decides Performance Max Outcomes</h2><p>Performance Max is not a single campaign; it is a collection of asset groups that compete against each other for impressions. For a Toronto HVAC contractor, placing furnace installation, air conditioning repair, and commercial rooftop service in one group forces Google to choose one signal set and ignore the others. Splitting asset groups per service line gives the algorithm distinct creative and targeting inputs, which is the foundation of consistent lead flow across all Ontario service areas.</p><p>The number of groups you maintain should match your revenue priorities, not your service list. A renovation firm with ten service pages might run four groups: kitchen renovation, bathroom renovation, basement finishing, and whole-home additions. Each group then receives tailored headlines, images, and location signals that accurately reflect the service being advertised, reducing wasted impressions and improving conversion rates across the GTA.</p><p>Before restructuring, audit existing groups for service overlap. Groups that share more than two headline variants or target the same landing page should be merged. Groups with distinct service pages and distinct geographic relevance should remain separate. This audit is the first step in any Performance Max rebuild for Ontario contractors.</p></section>
+    <section class="blk"><h2>Geo Targeting and Location Signals for Ontario Service Areas</h2><p>Geo targeting in Performance Max is controlled at the campaign level, which means all asset groups share the same geographic settings. This is a critical limitation for GTA contractors serving multiple municipalities. The practical workaround is to build separate campaigns per major service region, each with its own asset groups, so that a Mississauga-focused group does not compete with a Scarborough-focused one for the same budget.</p><p>Within each campaign, set location targeting to presence rather than interest. Presence targeting ensures ads appear only for users physically in the service area, which matters for emergency services like plumbing or electrical work where response time is a factor in conversion. Interest targeting casts a wider net across Ontario and often wastes budget on users outside the realistic service radius.</p><p>For bilingual neighbourhoods in the GTA, add French-language headlines and descriptions to relevant asset groups. Google's language targeting is campaign-level, so French assets should sit in a dedicated French-language campaign rather than mixed into an English group. This keeps the algorithm from serving mixed-language combinations that read awkwardly and convert poorly.</p></section>
+    <section class="blk"><h2>Asset Composition: Headlines, Descriptions, and Image Requirements</h2><p>Each asset group accepts up to 15 headlines, 5 long headlines, 5 descriptions, 15 images, and 5 videos. Google mixes these assets dynamically, so every headline must be understandable on its own and every image must work in any combination. Avoid headlines that reference another asset group or assume a specific landing page context, because the algorithm will pair assets across the group without regard to your intended sequence.</p><ul><li>Include at least three headlines that name the specific service, such as "Toronto Roof Repair" or "GTA Furnace Installation," so service relevance is explicit.</li><li>Use one headline for the primary call to action, one for trust signals like licensing or insurance, and one for geographic specificity.</li><li>Avoid all-caps headlines and excessive punctuation; Google's policy approval is stricter for Performance Max than for standard search ads.</li><li>Supply square, landscape, and portrait image ratios so the algorithm can fill every placement without letterboxing.</li><li>Upload at least one video; Google auto-generates video when none is supplied, but auto-generated video often underperforms for local service messaging.</li></ul></section>
+    <section class="blk"><h2>Conversion Tracking and Bidding Controls for Lead Services</h2><p>Performance Max optimizes toward whatever conversion actions you mark as primary. For a Toronto renovation contractor, the primary actions should be qualified phone calls and booked consultation requests, not raw form submissions. Using raw form fills as primary conversions teaches the algorithm to chase volume, which results in unqualified leads and higher cost per booked job.</p><p>Implement server-side tracking through a tag manager or measurement protocol so that form submissions are validated before they reach Google Ads. This removes bot traffic and test submissions from the conversion signal. Ontario contractors using a CRM can feed back qualified-lead status through offline conversion imports, which lets the algorithm optimize toward leads that actually became booked appointments.</p><p>Set bid strategy to maximise conversions with a target cost per acquisition only after the campaign has accumulated at least thirty conversions in the last thirty days. Running target CPA too early starves the campaign of impressions. Start with maximise conversions and no target, then layer in a target once conversion volume is stable and the lead quality is confirmed.</p></section>
+    <section class="blk"><h2>Brand Exclusions and Search Term Controls</h2><p>Performance Max can serve brand-name searches if you do not exclude them, which results in cheap conversions that inflate reported performance without adding new business. For Ontario contractors whose brand search volume is already handled by a dedicated brand campaign, add a brand exclusion list at the account level. Google's brand exclusion feature excludes your own brand terms from Performance Max, keeping the campaign focused on non-brand discovery.</p><p>Search term reporting in Performance Max is limited compared to standard search campaigns, but the search themes feature provides directional data on what queries triggered your assets. Review search themes monthly and add negative keywords at the account level for terms that produce unqualified leads, such as "DIY," "training," or "job." Ontario contractors should also exclude competitor brand terms from Performance Max and handle them with a dedicated competitive campaign if budget allows.</p><p>Keep in mind that Performance Max reads account-level negative keyword lists, not campaign-level ones. Maintain a single negative list owned by your SEM lead and review it alongside search term reports from standard campaigns so that learnings transfer across the account without duplication.</p></section>
+    <section class="blk"><h2>Landing Page and URL Expansion Controls</h2><p>Final URL expansion allows Google to send traffic to pages other than the one specified in the asset group. For local service businesses, this can be helpful when you have strong service pages, but it can also send paid traffic to blog posts or service pages that are not optimized for conversion. Disable final URL expansion when your service pages are the only pages designed to capture leads, or when you are running seasonal promotions that require a specific landing page.</p><p>If you enable URL expansion, audit the pages Google selects by reviewing the landing page report in the campaign. Exclude pages that are not conversion-ready, such as contact pages without a form or blog articles with no call to action. Ontario contractors in competitive GTA markets often find that expansion sends traffic to service-area pages that rank organically but have low conversion rates, diluting the campaign's overall ROAS.</p><p>For each asset group, set the final URL to the most relevant service page and ensure the page loads quickly on mobile. Google's mobile speed signal affects ad rank and conversion rates, and a slow loading page in a Toronto emergency service context will lose leads before the form ever renders.</p></section>
+    <section class="blk"><h2>CASL and PIPEDA Compliance for Performance Max Lead Data</h2><p>Performance Max campaigns generate form submissions and call data that fall under Canada's anti-spam legislation (CASL) and privacy law (PIPEDA). Every lead form must include a clear consent checkbox or opt-in statement describing how contact information will be used. Implied consent exists for existing business relationships, but new leads from Performance Max are almost always new contacts and require express consent for commercial electronic messages such as follow-up emails.</p><p>Call tracking numbers must be disclosed in your privacy policy, and recordings of inbound calls require prior consent notification. Ontario contractors should also ensure that lead data stored in a CRM is protected by reasonable security safeguards, as required by PIPEDA. Data collected through Google Ads forms is subject to Google's own data processing terms and should not be exported to third-party tools without a compliant data processing agreement.</p><p>Review your consent language quarterly, especially if you change how leads are contacted. A renovation firm in the GTA that contacts new leads by text message must have express consent for that channel; a generic form opt-in does not cover SMS unless the wording explicitly names text messaging as a contact method.</p></section>
+    <section class="blk"><h2>Testing, Iteration, and Cross-Campaign Attribution</h2><p>Performance Max asset groups should be tested systematically rather than swapped monthly on instinct. Hold one variable at a time: creative, targeting, or landing page. Changing all three simultaneously makes it impossible to attribute performance shifts to a specific change. For a Toronto contractor running multiple groups, stagger changes so that at least one group remains stable as a performance baseline.</p><p>Attribution in Performance Max is more opaque than in standard campaigns because Google combines data across placements. Use a consistent conversion definition across campaigns, and compare Performance Max results against brand and non-brand search campaigns for the same period. If Performance Max appears to capture conversions already attributed to brand search, your brand exclusion list may be incomplete or attribution settings may be double-counting.</p><p>Review the asset performance report to identify headlines and images with low impressions or poor performance, and replace them with new variants. Google's asset performance reporting ranks assets as Best, Good, or Low, but the ranking is relative to other assets in the group. Replace Low assets quarterly and add new variants to keep the group fresh and competitive in GTA auction prices.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>How many asset groups should a local service contractor run in Performance Max?</summary><p>Start with one group per distinct service line that has its own landing page and conversion path. For a typical Ontario contractor, that is three to six groups. Add groups only when a service line has enough budget and conversion volume to learn, and avoid groups that duplicate headlines or target the same page.</p></details>
+    <details class="fq"><summary>Can I target specific neighbourhoods in the GTA within a single Performance Max campaign?</summary><p>Geo targeting is campaign-level, not asset-group-level. To target specific neighbourhoods, build separate campaigns per region with their own asset groups. This lets you control budget and location signals independently, which matters when service response time varies across the GTA.</p></details>
+    <details class="fq"><summary>Should conversion tracking in Performance Max use form fills or booked calls?</summary><p>Use qualified booked calls and confirmed consultation requests as primary conversions. Raw form fills include unqualified leads and bot traffic, which teaches the algorithm to chase volume. Feed CRM qualification data back to Google through offline conversion imports so bidding reflects real business outcomes, not raw form activity.</p></details>
+    <details class="fq"><summary>What is brand exclusion and why does it matter for Ontario service businesses?</summary><p>Brand exclusion prevents Performance Max from serving ads on searches for your own business name. Without it, the campaign claims cheap branded conversions that are already captured by your brand campaign. Add a brand exclusion list at the account level and keep brand terms in a dedicated search campaign for accurate reporting.</p></details>
+    <details class="fq"><summary>How does CASL affect Performance Max lead follow-up?</summary><p>New leads from Performance Max are usually new contacts and need express consent before you send commercial electronic messages. Add a clear consent checkbox to your lead forms, name the communication channels you will use, and keep records of consent. Text message follow-up requires explicit SMS consent under CASL.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Virtual Consult Quiz</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Growth Priority</h3>
+      <button type="button" class="qopt" data-v="Meta & Google Paid Funnel Scaling"><span>A</span><strong>Meta & Google Paid Funnel Scaling</strong></button>
+      <button type="button" class="qopt" data-v="Local SEO & AI Overview Authority"><span>B</span><strong>Local SEO & AI Overview Authority</strong></button>
+      <button type="button" class="qopt" data-v="Tracking, CAPI & CRM Automation"><span>C</span><strong>Tracking, CAPI & CRM Automation</strong></button>
+      <button type="button" class="qopt" data-v="Full Multi-Channel Growth Audit"><span>D</span><strong>Full Multi-Channel Growth Audit</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Contact Details</h3>
+      <div class="fld"><label for="vName">Full Name</label><input id="vName" placeholder="Your name" required></div>
+      <div class="fld"><label for="vPhone">Mobile Number</label><input id="vPhone" type="tel" placeholder="(647) 555-0199" required></div>
+      <button type="button" class="btn" id="vNext">Continue To Step 3 &rarr;</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Consultation Format &amp; City</h3>
+      <div class="fld"><label for="vMode">Preferred Format</label><select id="vMode"><option>Virtual Review (Fastest)</option><option>On-Site / Phone Follow-Up</option></select></div>
+      <div class="fld"><label for="vAddr">City / Postal Area</label><input id="vAddr" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="vSend">Request My Review &rarr;</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Confirmed</h3>
+      <p style="font-size:14px;color:#475569;margin:0">Thank you. Our Ontario specialist desk has received your details and will follow up promptly.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 Creative Marketing Inc. &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var st={source:'guides/performance-max-asset-group-controls-for-local-service-businesses-canada',domain:'creativemarketinginc.ca',pick:''};
+  function go(n){document.querySelectorAll('.st').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===String(n));});}
+  document.querySelectorAll('.qopt').forEach(function(b){b.addEventListener('click',function(){st.pick=b.getAttribute('data-v');go(2);});});
+  document.getElementById('vNext').addEventListener('click',function(){
+    var n=document.getElementById('vName').value.trim(),ph=document.getElementById('vPhone').value.trim();
+    if(!n||ph.replace(/\D/g,'').length<7){alert('Please enter your name and mobile number.');return;}
+    st.name=n;st.phone=ph;
+    try{navigator.sendBeacon('/api/lead',new Blob([JSON.stringify({...st,stage:'q2'})],{type:'application/json'}));}catch(e){}
+    go(3);
+  });
+  document.getElementById('vSend').addEventListener('click',async function(){
+    st.mode=document.getElementById('vMode').value;st.address=document.getElementById('vAddr').value.trim();
+    try{await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...st,stage:'complete'})});}catch(e){}
+    go(4);
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>DDP Shipping: Hidden CBSA Audit Risks for Canadian Importers | InfoBuyers Canada</title>
+<meta name="description" content="DDP terms can mask who is the importer of record. Learn how CBSA audits, CARM penalties, and vendor DDP declarations create risk for Ontario buyers.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/why-ddp-shipping-from-overseas-suppliers-creates-cbsa-audit-risk-in-canada/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does DDP make the supplier responsible for CBSA penalties?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. CBSA penalties and assessments follow the importer of record on the entry, which may be the supplier, a freight forwarder, or a Canadian affiliate. If the declaration is inaccurate and you are the beneficial owner or reseller, CBSA can still seek records from you. Confirm importer-of-record status and keep complete documentation."}}, {"@type": "Question", "name": "Can I claim GST/HST input tax credits on DDP shipments?", "acceptedAnswer": {"@type": "Answer", "text": "You can claim input tax credits only if you have valid documentation showing GST/HST was paid and that you are the importer or recipient of the supply. DDP invoices often bundle taxes without a breakdown. Request itemized invoices and customs release evidence to support your claim."}}, {"@type": "Question", "name": "What happens if CBSA audits a DDP shipment I received?", "acceptedAnswer": {"@type": "Answer", "text": "CBSA may request commercial invoices, B3 entries, proof of payment, origin certificates, and compliance records. If the supplier handled clearance, you may need to obtain these from them. Missing or inconsistent records can lead to reassessment, penalties, and interest. Respond promptly with accurate documentation."}}, {"@type": "Question", "name": "Is DAP safer than DDP for Ontario importers?", "acceptedAnswer": {"@type": "Answer", "text": "DAP gives you importer-of-record status and direct control over customs clearance, which improves audit visibility. DDP shifts clearance to the supplier but can hide entry data. Neither term is inherently unsafe if roles are documented and customs records are shared. Review terms before each shipment."}}, {"@type": "Question", "name": "How long should I keep customs records for DDP imports?", "acceptedAnswer": {"@type": "Answer", "text": "CBSA generally expects importers to retain records for six years from the date of importation. Keep invoices, B3 entries, release summaries, origin documents, and proof of payment. Ontario businesses should store them centrally so finance, compliance, and logistics can access them during an audit."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Why DDP Shipping From Overseas Suppliers Triggers CBSA Audit Exposure", "item": "https://infobuyerscanada.ca/guides/why-ddp-shipping-from-overseas-suppliers-creates-cbsa-audit-risk-in-canada/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Why DDP Shipping From Overseas Suppliers Triggers CBSA Audit Exposure</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>DDP shipping creates CBSA audit risk because the supplier often acts as importer of record or makes customs declarations using its own business number, leaving your company invisible to CBSA records. When valuation, HS classification, or origin declarations are wrong, CBSA reassessment, penalties, and CARM adjustments trace to the importer of record—not necessarily to you. Ontario buyers who later claim input tax credits or deduct landed costs may face proof gaps. If the vendor controls clearance, you also lose visibility of duty, anti-dumping exposure, and CSA/cETL compliance evidence tied to entry.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Suppliers offering DDP to simplify door delivery for Ontario importers and e-commerce brands who want single-source logistics without managing customs brokers.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>CBSA CARM assesses importer of record, transaction value, HS classification, country of origin, and duty/tax liability; DDP declarations must reconcile commercial invoice, B3 data, and proof of origin.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Accepting a DDP quote without confirming who is importer of record or whether the supplier uses a Canadian business number; the resulting audit trail may not match your accounting.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>Toronto and GTA warehouses receiving DDP freight often lack customs release evidence, causing issues during CARM reconciliation, GST/HST input tax credit claims, and CBSA compliance verification.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Request a consultation to review your DDP shipment documentation, confirm importer of record status, and restructure terms to preserve audit-ready customs records.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>What DDP Actually Means Under CBSA Rules</h2><p>Delivered Duty Paid sounds straightforward: the supplier handles freight, duty, and taxes to your Ontario door. Under CBSA rules, however, DDP is a commercial term, not a customs status. Someone must still be named importer of record on the entry. When the supplier or its freight forwarder uses its own business number to clear the goods, CBSA records do not link the shipment to your company.</p><p>That matters because CBSA's CARM platform tracks importers by business number, not by commercial invoice recipient. If the vendor declares value, classification, or origin using its own number, any later verification, penalty, or adjustment starts with the importer of record—often a foreign entity with no Canadian compliance footprint. Your accounting may show a single DDP invoice, but the customs file is effectively invisible to your importer profile.</p><p>Before committing to DDP terms, establish in writing who will be importer of record, what business number will appear on the B3 entry, and how CBSA release documentation will be shared after clearance. Ambiguity here is the root of most audit exposure.</p></section>
+    <section class="blk"><h2>Why CBSA Audits Target Importer-of-Record Records</h2><p>CBSA verification activity is driven by risk scoring on declared value, HS classification, country of origin, and related-party relationships. When a supplier imports under DDP using its own importer number, the declaration data CBSA sees may not match the commercial reality of your purchase. This creates a mismatch that can trigger an audit or verification request.</p><p>For Toronto and GTA importers, the problem compounds when goods are warehoused or distributed in Canada and the customs file belongs elsewhere. If CBSA requests proof of transaction value, freight costs, or origin declarations, you may have only a summarized invoice from your vendor. That weakens your position and can lead to reassessment, penalty, or amended entry under CBSA's trade compliance program.</p><p>DDP does not eliminate liability; it shifts who appears responsible on paper. If the underlying declaration is inaccurate, the audit trail still leads back to Canadian buyers who received and resold the goods.</p></section>
+    <section class="blk"><h2>Hidden Valuation and Duty Traps in DDP Quotes</h2><p>Bundled DDP quotes often hide how duty, freight, and taxes were calculated. CBSA requires transaction value to include the price paid or payable plus certain adjustments such as selling commissions, packing, and the value of assists. When a vendor folds duty and freight into a single delivered price, the declared customs value may not be supportable.</p><p>Watch for suppliers who under-declare value to reduce duty, use a lower HS classification than the product requires, or claim preferential origin without documentation. Each shortcut creates exposure. If CBSA verifies and finds undervaluation or misclassification, the importer of record—or the Canadian company considered beneficial owner—can face penalties, interest, and duty reassessment.</p><p>In Ontario, the risk is especially acute for e-commerce brands using DDP across multiple suppliers. A single audit can open several entry files at once, which is why reconciling DDP invoices against customs entries before shipment is more important than comparing quoted delivery costs.</p><ul><li>Confirm declared value includes freight, insurance, and assists where required.</li><li>Check HS classification against the actual product specification, not just the supplier's code.</li><li>Require origin documentation if preferential duty is claimed.</li></ul></section>
+    <section class="blk"><h2>Importer of Record and CARM Account Implications</h2><p>CBSA's CARM system ties all commercial activity to a business number. If your supplier uses its own number as importer of record, your company may not appear on the entry at all. That becomes a problem when you need to substantiate GST/HST input tax credits, prove duty paid for resale, or respond to CBSA verification.</p><p>Some vendors offer DDP by using a Canadian affiliate or a third-party consolidator as importer of record. This can work commercially, but the chain of accountability must be documented: who pays duty, who receives CBSA release, who holds power of attorney, and who can obtain copies of the B3 entry and release summaries.</p><p>If CARM account access is not shared, your procurement team cannot reconcile landed cost or respond to CBSA notices quickly. Clarify these roles before the first DDP shipment, not after an audit notice arrives.</p></section>
+    <section class="blk"><h2>Documentation Gaps That Create Audit Evidence</h2><p>CBSA expects importers to retain customs records including commercial invoices, purchase orders, packing lists, bills of lading, certificates of origin, and proof of payment. DDP shipments often arrive with a consolidated invoice that omits these components. If CBSA requests records, missing documents can be treated as non-compliance.</p><p>The gap is particularly common with factory-direct imports from Asia routed through DDP consolidators. The vendor may provide a summary invoice, but freight, insurance, and duty breakdowns are hidden inside the delivered price. Without a proper customs file, your Ontario finance team cannot reconcile inventory valuation or support input tax credit claims.</p><p>Preventive measures include requiring supplier invoices to itemize goods, freight, insurance, duty, and taxes; asking for the B3 entry number and release summary after clearance; and retaining a copy of the commercial invoice that CBSA received. These records should be stored centrally for at least six years.</p></section>
+    <section class="blk"><h2>Product Compliance and DDP Bundling Risks</h2><p>DDP arrangements often bundle compliance requirements without clarifying responsibility. Electrical goods imported into Ontario must meet CSA, cETL, or ULC standards; children's products, PPE, and machinery may require bilingual labelling, safety marks, or registration. If the supplier handles customs under DDP, it may not hold the necessary compliance certificates or provide them to you.</p><p>CBSA is not the only regulator watching imports. Health Canada, the Competition Bureau, and the Canada Border Services Agency may all verify product compliance, and a DDP shipment with unclear importer responsibility can delay release or trigger detention. Ontario importers who later resell the goods may face penalties and recalls if marks or certificates are missing.</p><p>Ask DDP suppliers for proof of cETL, CSA, or ULC certification, bilingual labelling confirmation, and any applicable import permits before shipment. Confirm whether the certificate holder matches the importer or the manufacturer, because CBSA and other regulators may require that link.</p></section>
+    <section class="blk"><h2>Comparing DDP With DAP and FCA Terms</h2><p>DAP and DDP both deliver to a named destination, but DAP leaves duty and import clearance to the buyer. FCA is earlier in the chain, requiring the buyer to arrange carriage and clearance. The trade-off is control versus convenience: DDP reduces logistics work, while DAP or FCA preserves your importer-of-record status and customs visibility.</p><p>For many Ontario wholesalers and e-commerce brands, DAP or FCA with a trusted customs broker provides a better audit posture because your business number appears on the entry, your broker has power of attorney, and you receive the B3 and release summaries directly. DDP can still work if roles are documented and the supplier provides customs evidence.</p><p>Review Incoterms before each new supplier relationship. The term affects risk transfer, insurance, duty responsibility, and who can claim input tax credits. Choosing the right term is a procurement decision as much as a logistics one.</p></section>
+    <section class="blk"><h2>How to De-Risk DDP Shipments Before You Import</h2><p>Protecting your company starts with due diligence before the first shipment. Confirm who will be importer of record, obtain the business number used on the entry, and require the supplier to provide B3 entry data and release documentation after clearance. Ask for itemized invoices separating goods, freight, insurance, duty, and taxes.</p><p>Run a compliance check on HS classification, origin, and product certification before goods leave the factory. For Ontario importers handling electrical, children's, or regulated goods, verify CSA/cETL/ULC marks and bilingual labelling. Keep copies of all customs records for six years.</p><p>If a supplier resists documentation, treat DDP as a red flag rather than a convenience. Request a consultation to review your import structure and align DDP terms with CBSA compliance requirements.</p><ul><li>Confirm importer of record and business number before shipment.</li><li>Require B3 entry and release evidence after clearance.</li><li>Validate HS classification, origin, and product compliance marks.</li><li>Retain customs records centrally for six years.</li></ul></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>Does DDP make the supplier responsible for CBSA penalties?</summary><p>Not necessarily. CBSA penalties and assessments follow the importer of record on the entry, which may be the supplier, a freight forwarder, or a Canadian affiliate. If the declaration is inaccurate and you are the beneficial owner or reseller, CBSA can still seek records from you. Confirm importer-of-record status and keep complete documentation.</p></details>
+    <details class="fq"><summary>Can I claim GST/HST input tax credits on DDP shipments?</summary><p>You can claim input tax credits only if you have valid documentation showing GST/HST was paid and that you are the importer or recipient of the supply. DDP invoices often bundle taxes without a breakdown. Request itemized invoices and customs release evidence to support your claim.</p></details>
+    <details class="fq"><summary>What happens if CBSA audits a DDP shipment I received?</summary><p>CBSA may request commercial invoices, B3 entries, proof of payment, origin certificates, and compliance records. If the supplier handled clearance, you may need to obtain these from them. Missing or inconsistent records can lead to reassessment, penalties, and interest. Respond promptly with accurate documentation.</p></details>
+    <details class="fq"><summary>Is DAP safer than DDP for Ontario importers?</summary><p>DAP gives you importer-of-record status and direct control over customs clearance, which improves audit visibility. DDP shifts clearance to the supplier but can hide entry data. Neither term is inherently unsafe if roles are documented and customs records are shared. Review terms before each shipment.</p></details>
+    <details class="fq"><summary>How long should I keep customs records for DDP imports?</summary><p>CBSA generally expects importers to retain records for six years from the date of importation. Keep invoices, B3 entries, release summaries, origin documents, and proof of payment. Ontario businesses should store them centrally so finance, compliance, and logistics can access them during an audit.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

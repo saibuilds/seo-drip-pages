@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>FX Hedging &amp; USD Forward Contracts for Import Margins | InfoBuyers Canada</title>
+<meta name="description" content="How Canadian importers use USD forward contracts and staged FX hedging to lock landed costs, protect margins and time payments to supplier deposits and CBSA duties.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/fx-hedging-and-usd-cad-forward-contracts-for-canadian-import-margins/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a forward contract if I only import a few containers a year?", "acceptedAnswer": {"@type": "Answer", "text": "Even two or three shipments a year create meaningful exposure when order values are large. A single forward per shipment, matched to the deposit and balance dates, is enough. Many Canadian importers start with fixed-date forwards on the largest orders and expand to a laddered schedule once volumes become predictable."}}, {"@type": "Question", "name": "What happens if my container is delayed and the forward matures first?", "acceptedAnswer": {"@type": "Answer", "text": "You can roll the contract to a later value date, which carries an adjustment based on the rate difference between the original and new dates. Window forwards reduce the risk because settlement can occur across a date range. Discuss roll mechanics with your bank before trading so the cost is understood in advance."}}, {"@type": "Question", "name": "Should I hedge the freight and duty costs as well as the goods?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, where they are denominated in US funds. Ocean freight, insurance and some terminal charges often arrive in US currency, while duties and brokerage are payable in Canadian funds at release. Hedge the US-currency elements as separate tranches so the landed cost model is fully covered."}}, {"@type": "Question", "name": "How does a forward contract compare with a currency option for importers?", "acceptedAnswer": {"@type": "Answer", "text": "A forward fixes the rate and requires settlement regardless of where spot moves. An option preserves upside but carries an upfront premium. Most small and mid-size Canadian importers find forwards simpler and more cost-effective for committed purchase order exposure, reserving options for tenders or unconfirmed programs."}}, {"@type": "Question", "name": "Does hedging affect how CBSA values my goods for duty?", "acceptedAnswer": {"@type": "Answer", "text": "Duty is assessed on the customs value converted into Canadian funds at the applicable rate, which is set by CBSA rules rather than your private hedge. Your forward contract stabilises your internal cost and cash flow; it does not change the declared value or the duty owed at release."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Using Forward Contracts to Protect Canadian Import Margins from Currency Swings", "item": "https://infobuyerscanada.ca/guides/fx-hedging-and-usd-cad-forward-contracts-for-canadian-import-margins/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Using Forward Contracts to Protect Canadian Import Margins from Currency Swings</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>A USD forward contract fixes the exchange rate today for a specific amount settled on a specific future date, letting an Ontario importer convert a volatile supplier quote into a known landed cost. Because most Asian and US factories invoice in US currency while your sales, rent and payroll sit in Canadian funds, hedging each purchase order at confirmation—rather than at payment—protects the margin you calculated when you approved the quote.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Locking the exchange rate on confirmed purchase orders, supplier deposits and balance payments so your landed cost model stays accurate from order to container arrival.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Contract notional, settlement date, fixed forward rate and delivery type (fixed date versus optional window); most Canadian banks quote value dates up to twelve months out, with larger notionals requiring credit approval.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Hedging the full order value at deposit stage, then discovering the balance is due six weeks later on a different settlement date and paying a second, unhedged conversion at spot.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>GTA importers paying CBSA duties and taxes at release, plus freight and warehouse invoices in Canadian funds, need the FX cover aligned to the cash-out date, not the invoice date.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Build a rolling twelve-month exposure schedule by purchase order, then match each tranche to a forward value date and review rolled contracts before maturity.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Currency Exposure Quietly Eats Import Margins</h2><p>Import margin modelling usually starts with the supplier quote and the freight quote, then applies duty, brokerage and inland transport. The exchange rate is often treated as a static number carried over from the day the quote was reviewed. In practice, a factory deposit paid in US currency today and a balance paid eight weeks later can settle at two materially different rates, and that gap lands directly on the gross margin you computed.</p><p>For an Ontario wholesaler running thin spreads on consumer goods, a modest adverse move on a container of mid-value product can wipe out the entire expected profit on the shipment. The exposure is not only the goods: ocean freight, terminal handling, customs brokerage, and the duties and taxes that CBSA collects at release all get converted at some point in the cycle.</p><p>The disciplined approach is to treat foreign exchange as a cost line with its own policy, separate from purchasing. Map every future outflow in US funds by date and amount, then decide which portion you are willing to leave floating and which portion needs to be fixed before the purchase order is released.</p></section>
+    <section class="blk"><h2>How a USD Forward Contract Actually Works</h2><p>A forward contract is an agreement with your financial institution to exchange a set amount of one currency for another on a future value date at a rate agreed today. There is no premium paid up front; the rate you receive reflects the interest rate differential between the two currencies plus the bank's spread. For Canadian importers, that means the forward rate will differ from today's spot rate, and that difference is normal, not a penalty.</p><p>Most commercial facilities quote forwards at a minimum notional and scale credit limits as volumes grow. Settlement is typically by actual delivery of funds into your account, though some importers use a net-settlement arrangement where only the rate difference changes hands. Documentation is straightforward: the trading mandate, a credit application, and a dealing instruction naming the notional, value date and direction.</p><ul><li>Fixed-date forward: one exact settlement date, suited to a known balance payment tied to a bill of lading.</li><li>Window forward: settlement permitted within a stated date range, useful when vessel schedules slip.</li><li>Participating or average-rate forward: a portion of the notional benefits if spot moves in your favour, at the cost of a less favourable base rate.</li><li>Tranche laddering: several smaller forwards maturing monthly, matching a rolling import calendar.</li></ul></section>
+    <section class="blk"><h2>Matching Forward Dates to Deposit and Balance Payments</h2><p>Supplier terms in factory-direct sourcing usually split payment: a deposit at order confirmation, sometimes a pre-shipment balance against inspection approval, and occasionally a sight or usance payment against documents. Each of those is a separate currency outflow on a separate date, so a single hedge covering the whole order value will mismatch the cash flows.</p><p>Build the exposure schedule from the purchase order itself. Note the deposit percentage and its expected payment date, the inspection milestone, the balance trigger, and the realistic arrival window for the container. Then create one forward per tranche, or a window forward where the balance date depends on production completion and vessel booking.</p><p>Where a quality inspection under an AQL sampling plan could delay shipment, leave the balance tranche on a window forward rather than a rigid fixed date. If a shipment genuinely slips beyond the window, the bank can roll the contract, but rolling carries an adjustment based on the rate difference between the original and new dates, so build a small buffer into the schedule.</p></section>
+    <section class="blk"><h2>Building a Rolling Hedging Policy for a Canadian Import Desk</h2><p>A hedging policy does not need to be elaborate, but it should state a coverage ratio and a horizon. Many small and mid-size Canadian importers hedge between half and three-quarters of confirmed purchase order exposure inside a ninety-day window, leaving the remainder floating to retain some upside. What matters is consistency: a policy applied every order removes the temptation to speculate on the direction of the exchange rate.</p><p>Set the trigger clearly. Hedging at purchase order confirmation is the cleanest rule because the landed cost used to approve the order is then locked. Hedging only when payment is due converts a procurement decision into a currency call, and it is the most common reason importers find their margin forecast drifting.</p><p>Review the schedule monthly with your freight and customs data. Outstanding orders, deposits paid, containers in transit, and duty and tax obligations collected by CBSA all belong on the same sheet so the exposure number reflects reality rather than the purchasing spreadsheet alone.</p></section>
+    <section class="blk"><h2>Landed Cost Modelling with a Locked Rate</h2><p>Once a tranche is hedged, the rate becomes a fixed input to the landed cost calculation. That lets you calculate a true delivered cost per unit: factory price, international freight, insurance, brokerage, duty, and inland delivery, all converted at the contracted rate rather than a guess. The result is a margin you can defend to a buyer or a channel partner.</p><p>Duty treatment deserves separate attention because it is calculated on the customs value, which CBSA determines under valuation rules and which is expressed in Canadian funds for duty assessment. Exchange movements between order and release can shift the declared value slightly, so a hedged position keeps the duty estimate close to the number you modelled.</p><p>Product compliance costs also belong in the model: testing for CSA, cETL or ULC marks, bilingual labelling amendments under Canadian consumer packaging rules, and any rework at your Ontario warehouse. Those are Canadian-fund costs, and mixing them into the US-currency layer distorts the comparison between suppliers.</p></section>
+    <section class="blk"><h2>When to Leave a Portion Unhedged</h2><p>Full hedging removes risk but also removes the possibility of a better rate, and it costs you the flexibility to absorb small schedule changes without roll charges. Importers with steady, repeating programs often hedge the committed core and leave a floating slice for spot purchases, samples, and short-lead top-ups.</p><p>The floating portion should be a deliberate decision with a defined maximum, not a residual. Write down the percentage you will leave open, the maximum notional, and the review point at which the position gets closed. That discipline keeps a floating slice from becoming an accumulating exposure that nobody is monitoring.</p><p>Consider correlation as well. Importers who sell into the United States earn US funds and can naturally offset part of their supplier exposure without any contract at all. If your revenue and cost currencies partly match, net the two before deciding how much notional to hedge, and document the netting logic so the schedule stays auditable.</p></section>
+    <section class="blk"><h2>Documentation, Credit Lines and Common Traps</h2><p>Banks require a trading mandate and an approved credit facility before forwards are available, and the facility size caps how much notional you can hold open at once. Growing importers sometimes find the credit limit is the binding constraint rather than the hedging policy, so review the limit alongside your order book each quarter.</p><p>Watch for mismatches in the settlement mechanics. Paying a forward from a different account than the one named at trade date, or settling a fixed-date contract a few days early, can trigger an adjustment. Where the factory accepts staged payments, confirm the exact dates in writing so your forward dates match the wire dates rather than the invoice dates.</p><p>Finally, keep the paper trail. Retain the purchase order, pro forma invoice, forward confirmation and payment advice together per shipment. If a contract is rolled or cancelled, the confirmation should sit with the file so the cost is recorded against the right order when you reconcile the landed cost after the container clears.</p></section>
+    <section class="blk"><h2>Coordinating FX with Freight, Customs and Supplier Terms</h2><p>Currency timing interacts with Incoterms. Under FOB, your freight and insurance costs begin at the port of loading, so those invoices often arrive in US funds and need their own hedge line. Under CIF or DAP terms, more of the cost sits in the supplier invoice and therefore in the same tranche as the goods, which simplifies the schedule but concentrates the exposure.</p><p>Customs release adds another date to watch. Duties and taxes are payable to CBSA at release under CARM, and the customs broker's invoice typically lands in Canadian funds shortly after. Keeping the goods tranche hedged means the funds you set aside for duty and brokerage are not eroded by a rate move while the container is on the water.</p><p>When you change suppliers or renegotiate terms, re-run the schedule. A shift from a deposit-plus-balance structure to full payment against documents changes both the number of forwards and their value dates, and the hedge should follow the commercial terms rather than the calendar.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>Do I need a forward contract if I only import a few containers a year?</summary><p>Even two or three shipments a year create meaningful exposure when order values are large. A single forward per shipment, matched to the deposit and balance dates, is enough. Many Canadian importers start with fixed-date forwards on the largest orders and expand to a laddered schedule once volumes become predictable.</p></details>
+    <details class="fq"><summary>What happens if my container is delayed and the forward matures first?</summary><p>You can roll the contract to a later value date, which carries an adjustment based on the rate difference between the original and new dates. Window forwards reduce the risk because settlement can occur across a date range. Discuss roll mechanics with your bank before trading so the cost is understood in advance.</p></details>
+    <details class="fq"><summary>Should I hedge the freight and duty costs as well as the goods?</summary><p>Yes, where they are denominated in US funds. Ocean freight, insurance and some terminal charges often arrive in US currency, while duties and brokerage are payable in Canadian funds at release. Hedge the US-currency elements as separate tranches so the landed cost model is fully covered.</p></details>
+    <details class="fq"><summary>How does a forward contract compare with a currency option for importers?</summary><p>A forward fixes the rate and requires settlement regardless of where spot moves. An option preserves upside but carries an upfront premium. Most small and mid-size Canadian importers find forwards simpler and more cost-effective for committed purchase order exposure, reserving options for tenders or unconfirmed programs.</p></details>
+    <details class="fq"><summary>Does hedging affect how CBSA values my goods for duty?</summary><p>Duty is assessed on the customs value converted into Canadian funds at the applicable rate, which is set by CBSA rules rather than your private hedge. Your forward contract stabilises your internal cost and cash flow; it does not change the declared value or the duty owed at release.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

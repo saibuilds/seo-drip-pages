@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Reverse Logistics &amp; Warranty Spare Parts Stocking for Canadian Importers | InfoBuyers Canada</title>
+<meta name="description" content="Learn how Canadian importers plan reverse logistics, warranty spare parts stocking, RMA handling, CBSA returns, and vendor recovery for factory-direct goods.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/reverse-logistics-and-warranty-spare-parts-stocking-for-imported-goods/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much spare parts inventory should I stock for imported goods in Canada?", "acceptedAnswer": {"@type": "Answer", "text": "A practical starting point is 1–3% of annual unit volume for critical spare parts, weighted toward the components that fail most often. Adjust using actual RMA data: calculate failures per thousand units shipped, multiply by your forecast, and add safety stock for lead-time variability. Hold parts at the component level where possible, and review buffer levels quarterly to avoid obsolescence."}}, {"@type": "Question", "name": "Can I claim duty drawback when returning defective imported goods to my overseas supplier?", "acceptedAnswer": {"@type": "Answer", "text": "You may be eligible for a duty drawback or export refund when defective goods are exported back to the supplier, provided you can trace them to the original import entry. Keep the original commercial invoice, entry number, and shipping documents linked to each RMA record. Confirm eligibility with your customs broker before shipping, because the rules depend on the goods and the export timing."}}, {"@type": "Question", "name": "What should a supplier warranty clause include for spare parts availability?", "acceptedAnswer": {"@type": "Answer", "text": "Specify which components will remain available after the product is discontinued, for how long, and at what minimum order quantity. Include the warranty period, failure thresholds, credit or replacement mechanism, and evidence required for a claim. Locking in part-availability commitments prevents a supplier from discontinuing a control board while you still carry warranty liability in Ontario."}}, {"@type": "Question", "name": "How do I handle warranty returns from Ontario retailers and e-commerce customers?", "acceptedAnswer": {"@type": "Answer", "text": "Use a reason-code system to separate vendor defects from handling damage and customer remorse. Route domestic returns to your Ontario facility, then decide whether to repair, scrap, or export back to the factory. Keep the original import entry linked to each RMA record, and compare the landed cost of exporting versus scrapping before committing to a return-to-vendor shipment."}}, {"@type": "Question", "name": "What reverse logistics metrics should I track for imported goods?", "acceptedAnswer": {"@type": "Answer", "text": "Track return rate by SKU, lot, and vendor; recovery rate from vendor credits and parts; repair turnaround time; and the share of claims resolved from your domestic spare parts buffer. Review these quarterly with your supplier, using lot-specific data to renegotiate thresholds or adjust inspection levels. Warranty performance should feed into sourcing and quote comparisons."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to Build a Reverse Logistics and Warranty Spare Parts Program for Imported Goods", "item": "https://infobuyerscanada.ca/guides/reverse-logistics-and-warranty-spare-parts-stocking-for-imported-goods/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>How to Build a Reverse Logistics and Warranty Spare Parts Program for Imported Goods</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>A workable reverse logistics and warranty spare parts program starts with SKU-level failure data, a warranty reserve, and a bonded or domestic parts buffer so Ontario buyers can replace failed units without re-importing. Map every return to an RMA reason code, confirm CBSA duty drawback or refund eligibility before goods move, and agree spare-part lead times and MOQs with your overseas factory in the purchase contract. For GTA wholesalers and e-commerce brands, stocking 1–3% of annual unit volume in critical spares usually covers warranty claims while keeping carrying costs and obsolescence risk under control.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Warranty replacement, RMA triage, and spare-parts buffering for imported consumer, industrial, and commercial goods sold across Ontario and Canada.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Set a spare-parts fill rate target of 92–96% on A-class failure parts, with min/max reorder points tied to 90-day rolling failure rates.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Importing spares only after failures appear, which triggers costly air freight, missed SLA windows, and avoidable chargebacks from Ontario retail and e-commerce channels.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>GTA distribution centres face tight retailer compliance windows, so parts buffers near Mississauga, Brampton, or Vaughan reduce trucking delays and cross-border return friction.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Audit your top 20 failure SKUs, confirm HS codes and duty treatment for returns, then book a consultation to structure vendor recovery and spare-part terms.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Reverse Logistics Belongs in Your Import Planning</h2><p>Most Canadian importers treat reverse logistics as an afterthought, then absorb the cost when defective units come back from Ontario retailers or e-commerce customers. Reverse logistics is the flow of goods backward from the point of sale to repair, refurbishment, resale, recycling, or disposal. For factory-direct imports, that flow crosses an international border, which means CBSA documentation, duty recovery, and vendor negotiation all intersect with warranty obligations.</p><p>The practical starting point is a failure-reason taxonomy. Tag every returned unit with a reason code such as dead on arrival, intermittent fault, cosmetic damage, missing accessory, or customer remorse. Without that structure, you cannot separate vendor defects from handling damage, and you cannot prove a claim against an overseas factory. Ontario wholesalers who track reason codes by lot and by supplier typically recover far more warranty credit than those who simply scrap returns.</p><p>Build the reverse flow into your initial purchase order terms rather than retrofitting it later. Specify who pays return freight, who authorizes an RMA, and how defective units are credited. That single clause set often determines whether a warranty program stays solvent.</p></section>
+    <section class="blk"><h2>Designing a Spare Parts Buffer for Warranty Claims</h2><p>A spare parts buffer is a deliberate inventory of replacement components held close to your Canadian customers so failures can be resolved in days, not weeks. For imported goods, the buffer matters most when the factory lead time for a replacement part exceeds the service window your retail channel expects. GTA-based e-commerce brands frequently face 48-hour replacement expectations, which is impossible from an overseas shipment.</p><p>Size the buffer using failure data, not guesswork. Pull twelve months of RMA records, calculate failures per thousand units shipped, and multiply by your forecast volume for the next two quarters. Add a safety allowance for lead-time variability and any seasonal spike, such as winter-related failures on heating or outdoor products. Hold the buffer at the component level where possible, because a single control board can resolve several finished-goods SKUs.</p><ul><li>Classify parts as A, B, or C by failure frequency and service impact.</li><li>Set min/max reorder points at 90-day rolling failure rates plus safety stock.</li><li>Import spares under the same HS classification and country of origin as the parent product.</li><li>Store critical parts in a climate-controlled Ontario location to prevent corrosion and connector damage.</li><li>Review buffer levels quarterly and retire stock that has not moved in twelve months.</li></ul></section>
+    <section class="blk"><h2>RMA Handling and Cross-Border Returns Under CBSA Rules</h2><p>Returns of imported goods to Canada create customs questions that many importers overlook. When a defective unit is returned to a Canadian warehouse from a domestic customer, no new import entry is triggered, but the original import entry still governs duty and tax treatment. If you later export that defective unit back to the overseas factory for credit or repair, you may be eligible for duty drawback or an export refund, provided you can trace the goods to the original import transaction.</p><p>The most reliable approach is to treat each return as two separate movements: domestic return to your Ontario facility, then export to the vendor. Keep the original commercial invoice, entry number, and bill of lading linked to the RMA record. For repaired units re-imported into Canada, confirm whether the goods qualify for returned-goods provisions or whether duty applies again on the full value. Incorrect assumptions here create unexpected assessments during a CBSA audit.</p><p>For low-value units, scrapping domestically and claiming vendor credit is often more economical than exporting. That decision should be made with a landed-cost comparison, not on habit.</p></section>
+    <section class="blk"><h2>Contracting Vendor Recovery and Warranty Credit Terms</h2><p>Warranty recovery lives or dies on the purchase contract. If your supplier agreement does not define failure thresholds, credit mechanisms, and spare-part availability, your warranty reserve becomes an open-ended cost. Before placing a factory-direct order, negotiate a warranty period that matches your retail channel obligations, typically twelve months for consumer goods and longer for industrial equipment.</p><p>Ask for agreed failure-rate thresholds. Many factories will accept a return allowance, expressed as a percentage of order value or a percentage of units shipped, credited against future orders. Others will ship replacement parts against a documented claim. Both models work, but each requires different evidence. A credit model needs count-based claims; a parts model needs serial numbers and failure descriptions per unit.</p><p>Also lock in spare-part supply terms. Specify which components will remain available after the product is discontinued, for how long, and at what minimum order quantity. A common failure mode is a supplier discontinuing a control board eighteen months after launch while you still carry warranty liability in Ontario. Written part-availability commitments, reviewed each year, prevent that gap.</p></section>
+    <section class="blk"><h2>Inspection and Quality Controls That Reduce Returns</h2><p>Effective reverse logistics begins before the first unit ships. Every return is a cost you can often prevent upstream. Factory-direct importers who run pre-shipment inspections and AQL-based quality checks typically see lower return rates because defects are caught at the source rather than in the GTA warehouse. AQL sampling at a 1.5 or 2.5 level on critical defects is standard for consumer goods.</p><p>Combine pre-shipment inspection with packaging and drop-test verification, since a significant share of warranty claims trace to transit damage rather than manufacturing defects. Confirm carton strength, internal cushioning, and label legibility for bilingual Canadian requirements. If a unit fails in the field because of a weak carton, your warranty reserve absorbs a cost you could have eliminated at the factory.</p><p>Retain inspection reports and lot numbers so that when a failure cluster appears, you can identify the affected production run and isolate inventory. Traceability from lot to serial number to RMA record is what turns a vague complaint into a documented vendor claim.</p><ul><li>Require pre-shipment inspection on every production run above agreed minimum quantities.</li><li>Test cartons and internal packing to the distribution environment your goods will face.</li><li>Record serial numbers by lot to enable targeted recalls and vendor claims.</li><li>Keep bilingual labelling and CSA, cETL, or ULC marks verified before shipment.</li></ul></section>
+    <section class="blk"><h2>Stocking Spares Without Importing Obsolescence</h2><p>Spare parts inventory is a trade-off between service level and write-off risk. Import too little and you air-freight emergency parts at premium cost. Import too much and discontinued components sit on Ontario shelves until they are scrapped. The balance point depends on failure rate, part lead time, and the remaining warranty life of the installed base.</p><p>Focus on the parts that cannot be sourced locally. Generic fasteners, standard cables, and commodity batteries can usually be bought in Canada. Proprietary control boards, moulded housings, and custom connectors cannot, and those are the components worth stocking. For each critical part, calculate the reorder point and confirm the factory can still supply it within your service window.</p><p>Set a clear obsolescence rule. Any part that has not moved in twelve months should be reviewed for scrapping, bundling, or return to the vendor. Track the installed base by warranty expiry date so that parts demand can be projected as the warranty period ends. As the base ages out, taper the buffer rather than holding it indefinitely.</p></section>
+    <section class="blk"><h2>The Role of a Canadian Procurement Desk</h2><p>A procurement desk helps Canadian importers manage the operational details that make warranty and reverse logistics work: supplier vetting, spare-part sourcing, freight coordination, and customs documentation. For Ontario buyers dealing with multiple factories across different regions, a desk consolidates communications and keeps part availability and warranty terms consistent across vendors.</p><p>Reverse logistics also benefits from centralized freight planning. Consolidating returns, spare parts, and replacement units into fewer shipments reduces per-unit freight cost and simplifies CBSA documentation. If you are already importing finished goods, adding spare parts to the same container or air consolidation is often the least expensive way to build a buffer.</p><p>Before scaling a warranty program, book a consultation to review your current supplier terms, failure data, and customs records. A structured review typically reveals missing recovery clauses, misclassified spares, and buffer levels that are either too thin or too expensive for the warranty period you actually carry.</p></section>
+    <section class="blk"><h2>Measuring and Improving the Reverse Logistics Program</h2><p>A reverse logistics program should be measured, not just operated. Track return rate by SKU, by lot, and by vendor. Track recovery rate, meaning the portion of defect cost recovered through vendor credit, parts, or resale. Track repair turnaround time and the share of claims resolved from the domestic spare parts buffer. These four metrics tell you whether the program is reducing cost or simply absorbing it.</p><p>Review the data quarterly with your supplier. Vendors respond to evidence, not general complaints. A report showing a specific part failing at twice the agreed threshold, tied to a production lot, is far more persuasive than a summary of returns. Use that evidence to renegotiate thresholds, request replacement stock, or adjust inspection levels for future orders.</p><p>Finally, connect the metrics back to procurement. If one factory consistently generates higher return rates, factor that into sourcing decisions and quote comparisons. Warranty performance is a sourcing criterion, not just a customer service outcome.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>How much spare parts inventory should I stock for imported goods in Canada?</summary><p>A practical starting point is 1–3% of annual unit volume for critical spare parts, weighted toward the components that fail most often. Adjust using actual RMA data: calculate failures per thousand units shipped, multiply by your forecast, and add safety stock for lead-time variability. Hold parts at the component level where possible, and review buffer levels quarterly to avoid obsolescence.</p></details>
+    <details class="fq"><summary>Can I claim duty drawback when returning defective imported goods to my overseas supplier?</summary><p>You may be eligible for a duty drawback or export refund when defective goods are exported back to the supplier, provided you can trace them to the original import entry. Keep the original commercial invoice, entry number, and shipping documents linked to each RMA record. Confirm eligibility with your customs broker before shipping, because the rules depend on the goods and the export timing.</p></details>
+    <details class="fq"><summary>What should a supplier warranty clause include for spare parts availability?</summary><p>Specify which components will remain available after the product is discontinued, for how long, and at what minimum order quantity. Include the warranty period, failure thresholds, credit or replacement mechanism, and evidence required for a claim. Locking in part-availability commitments prevents a supplier from discontinuing a control board while you still carry warranty liability in Ontario.</p></details>
+    <details class="fq"><summary>How do I handle warranty returns from Ontario retailers and e-commerce customers?</summary><p>Use a reason-code system to separate vendor defects from handling damage and customer remorse. Route domestic returns to your Ontario facility, then decide whether to repair, scrap, or export back to the factory. Keep the original import entry linked to each RMA record, and compare the landed cost of exporting versus scrapping before committing to a return-to-vendor shipment.</p></details>
+    <details class="fq"><summary>What reverse logistics metrics should I track for imported goods?</summary><p>Track return rate by SKU, lot, and vendor; recovery rate from vendor credits and parts; repair turnaround time; and the share of claims resolved from your domestic spare parts buffer. Review these quarterly with your supplier, using lot-specific data to renegotiate thresholds or adjust inspection levels. Warranty performance should feed into sourcing and quote comparisons.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Port of Vancouver vs Montreal to GTA Warehouse Transit | InfoBuyers Canada</title>
+<meta name="description" content="Transit times from the Port of Vancouver and Port of Montreal to Toronto-area warehouses, including rail, drayage, customs clearance, and scheduling trade-offs.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/port-of-vancouver-vs-port-of-montreal-transit-times-to-gta-warehouses/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Montreal always faster than Vancouver for Toronto warehouses?", "acceptedAnswer": {"@type": "Answer", "text": "No. Montreal usually has a shorter rail leg to Toronto, but Vancouver can win when Asian sailings are direct and frequent, or when Montreal requires transhipment. Compare realistic door-delivery dates, including customs release, rail dwell, drayage, and warehouse appointment availability, rather than assuming one port is always quicker."}}, {"@type": "Question", "name": "How much buffer should I add for winter rail and drayage delays?", "acceptedAnswer": {"@type": "Answer", "text": "Build several days of buffer for January and February shipments on both corridors. Snow, ice, rail switching, and warehouse dock closures can delay receiving. Confirm the warehouse's weather policy and appointment rescheduling rules before the vessel arrives, and ask your forwarder for exception alerts."}}, {"@type": "Question", "name": "Does CBSA CARM change transit time from either port?", "acceptedAnswer": {"@type": "Answer", "text": "CARM itself does not add transit time, but inaccurate importer data can. Rejected entries, examinations, or missing compliance documents hold containers at either port. Pre-arrival processing with accurate HS codes, values, origin, and bilingual labels helps secure release before rail allocation."}}, {"@type": "Question", "name": "Can I inspect goods before they leave the factory if I ship via Montreal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pre-shipment inspection and AQL checks happen at the factory regardless of port. Confirm carton marks, SKU counts, label artwork, and packaging before sealing. Keep inspection reports with the customs file, because CBSA or your broker may request compliance evidence after arrival."}}, {"@type": "Question", "name": "What should a multi-quote comparison include for port choice?", "acceptedAnswer": {"@type": "Answer", "text": "Ask each vendor for door delivery using the same Incoterm, warehouse appointment assumptions, and customs brokerage scope. Include rail, drayage, terminal fees, detention, demurrage, and chassis charges. Compare realistic delivery windows and exception handling, not only ocean freight rates."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Vancouver vs Montreal: Which Port Delivers Faster to GTA Warehouses?", "item": "https://infobuyerscanada.ca/guides/port-of-vancouver-vs-port-of-montreal-transit-times-to-gta-warehouses/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Vancouver vs Montreal: Which Port Delivers Faster to GTA Warehouses?</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>For containers destined to GTA warehouses, the Port of Montreal is typically two to five days faster end-to-end because rail to Toronto is short, while Vancouver adds four to six days of rail transit and larger terminal congestion. However, Asian factory-direct shipments often still favour Vancouver because trans-Pacific routing avoids extra transhipment, and Prince Rupert can be faster than both on rail. Customs release timing, CBSA CARM data accuracy, and warehouse appointment slots usually matter more than the port choice itself.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Montreal suits European, Mediterranean, and some South Asian cargo; Vancouver suits trans-Pacific Asian imports with direct sailings.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Typical Transit to GTA</th><td>Montreal rail is about two to four days to Toronto; Vancouver rail is about four to six days, plus drayage and unloading windows.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Booking on ocean transit alone without checking rail dwell, terminal appointment delays, customs release timing, or warehouse receiving cut-offs.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>GTA warehouses face tight appointment windows, congestion near major rail intermodal hubs, and winter weather delays on both corridors.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Request a multi-quote routing comparison with door delivery, CBSA release milestones, and warehouse appointment lead time built in.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>How Ocean Transit, Rail, and Drayage Stack Up End-to-End</h2><p>Containers arriving at the Port of Vancouver begin a rail move of roughly four to six days to Toronto intermodal terminals, before drayage to the warehouse. Montreal rail to Toronto is commonly two to four days, so the port-to-door spread is narrower than ocean schedules suggest. These figures assume normal terminal dwell and a cleared container; congestion can add days on either corridor.</p><p>Ocean transit dominates the comparison. Trans-Pacific sailings to Vancouver are usually shorter than Asia-to-Montreal routings, which may involve transhipment or a longer all-water path. Montreal can also receive European and Mediterranean cargo quickly. When comparing quotes, look at the door delivery date, not only port arrival.</p><p>Drayage and receiving appointments often decide the winner. A container released Friday afternoon may sit until Monday, and a missed warehouse slot can push delivery a week. For Ontario buyers, book inspection and receiving capacity before the vessel arrives.</p></section>
+    <section class="blk"><h2>Why Montreal Often Wins on Door-to-Door Timing for the GTA</h2><p>For a Toronto warehouse, Montreal's main advantage is a short rail leg and frequent intermodal service. Once the container clears CBSA and the terminal releases it, rail to the GTA is measured in days rather than weeks. That shorter tail reduces exposure to rail congestion, winter delays, and missed appointments.</p><p>Montreal also serves as a useful gateway for European machinery, Mediterranean building products, and some Indian or Middle Eastern cargo. If your factory is in those regions, comparing Montreal door delivery against a Vancouver routing is sensible, especially when the product needs bilingual labelling or CSA/cETL review before release.</p><p>Do not assume Montreal is always faster. Vessel schedules, terminal labour, rail car supply, and CBSA examination rates all move. Ask your freight forwarder for two realistic door dates per port, then compare against your warehouse receiving calendar and promotional deadlines.</p></section>
+    <section class="blk"><h2>When Vancouver Still Makes Sense for Ontario Importers</h2><p>Vancouver remains the natural gateway for most Asian factory-direct cargo because trans-Pacific sailings are frequent and direct. Even with a longer rail leg, a Vancouver routing can beat an Asia-to-Montreal option that requires transhipment or a longer ocean path. For high-volume programs, the difference may be only a few days.</p><p>Vancouver also offers strong connections to Prince Rupert, where rail service can be competitive and sometimes faster to Toronto. Ask whether your forwarder can route via Prince Rupert when Vancouver terminals are congested. The trade-off is fewer sailings and less flexibility if your factory misses a cutoff.</p><ul><li>Compare total door dates, not just port arrival.</li><li>Check whether the rate includes rail to Toronto and drayage.</li><li>Confirm terminal and rail dwell trends for your sailing week.</li><li>Build buffer for CBSA examinations and warehouse appointments.</li></ul></section>
+    <section class="blk"><h2>Customs Release and CBSA CARM Timing at Each Port</h2><p>Customs release is often the real bottleneck. Under CBSA CARM, importers need accurate commercial invoices, Harmonized System codes, country of origin, value for duty, and importer of record data. Errors trigger rejected entries, examinations, or refunds, and containers sit while corrections are made. Release timing matters more than port choice when documentation is incomplete.</p><p>At both ports, a container can arrive and be ready for rail only after CBSA releases it and the terminal issues a release. Examination referrals add days and can require drayage to a sufferance warehouse. Pre-arrival processing helps, but only when the data is complete and consistent with the supplier's documents.</p><p>For GTA importers, line up your customs broker before the vessel departs. Confirm whether your supplier can provide accurate packing lists, bilingual product labels, and compliance certificates. A clean release at either port saves more time than switching gateways.</p></section>
+    <section class="blk"><h2>Terminal Dwell, Rail Allocation, and Winter Reality in Canada</h2><p>Vancouver terminals handle large trans-Pacific volumes, so dwell times can stretch during peak season. Montreal has its own congestion patterns, particularly around winter storms and labour disruptions. Rail allocation also matters: a container can be released but waiting for a rail slot, and that wait is not visible on an ocean tracking page.</p><p>Winter adds risk on both corridors. Snow and ice can slow drayage, rail switching, and warehouse receiving. Ontario warehouses may close docks during extreme weather, and appointments can be rescheduled at short notice. Build extra buffer into delivery promises for January and February shipments.</p><p>Track milestones daily: vessel arrival, discharge, CBSA release, terminal release, rail departure, rail arrival, and drayage booking. Ask your forwarder for exception alerts rather than passive tracking. The earlier you see a dwell problem, the more options remain.</p></section>
+    <section class="blk"><h2>Product Compliance and Inspection Before the Container Reaches Ontario</h2><p>Port choice does not change product compliance obligations. Electrical products may need CSA, cETL, or ULC marks; consumer goods may need bilingual labelling under Canadian rules; and certain categories require specific documentation. Non-compliant goods can be held, refused, or destroyed, which makes transit speed irrelevant.</p><p>Arrange pre-shipment inspection and AQL checks at the factory before the container is sealed. Confirm carton marks, SKU counts, label artwork, and packaging condition. If the factory ships from Asia to Vancouver, a pre-shipment inspection catches defects before a long rail move; if shipping to Montreal, the same discipline applies.</p><p>Keep compliance files with the customs entry. Inspectors and brokers may ask for test reports, declarations, or product labels. Ontario wholesalers and e-commerce brands should also confirm that warehouse staff can handle bilingual labels and retail-ready cartons on arrival.</p></section>
+    <section class="blk"><h2>Incoterms, Drayage, and Warehouse Appointment Coordination</h2><p>Incoterms determine who books freight, pays terminal charges, and controls delivery. FOB or EXW terms can leave you managing drayage and rail separately, while DAP or DDP terms shift more responsibility to the seller. Either way, confirm who pays detention, demurrage, and chassis fees, because those charges accumulate when appointments slip.</p><p>GTA warehouses often require appointment booking, dock level, and receiving hours. Share the warehouse address, contact, and cut-off rules with your forwarder before sailing. If the container arrives early, storage and detention can apply; if it arrives late, your appointment may be lost.</p><p>For multi-quote procurement, ask each vendor to quote door delivery with the same Incoterm and appointment assumptions. That makes Vancouver and Montreal comparisons honest and reveals hidden accessorial charges before you commit.</p></section>
+    <section class="blk"><h2>How to Choose and Validate a Routing Before You Book</h2><p>Start with the factory location, product compliance profile, and warehouse receiving calendar. Then request two door-delivery scenarios per port, including rail, drayage, customs brokerage, and appointment coordination. Compare the realistic delivery window, not the fastest theoretical transit.</p><p>Validate the supplier before booking. Check business registration, production capacity, previous shipments, and quality inspection history. A reliable factory with clean documentation will outperform a faster port routing tied to a supplier that misses cutoffs or ships non-compliant goods.</p><p>Finally, review performance after delivery. Track actual versus quoted transit, customs holds, detention charges, and receiving delays. Use that data to adjust future routing, buffer, and supplier selection for your Ontario warehouse.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>Is Montreal always faster than Vancouver for Toronto warehouses?</summary><p>No. Montreal usually has a shorter rail leg to Toronto, but Vancouver can win when Asian sailings are direct and frequent, or when Montreal requires transhipment. Compare realistic door-delivery dates, including customs release, rail dwell, drayage, and warehouse appointment availability, rather than assuming one port is always quicker.</p></details>
+    <details class="fq"><summary>How much buffer should I add for winter rail and drayage delays?</summary><p>Build several days of buffer for January and February shipments on both corridors. Snow, ice, rail switching, and warehouse dock closures can delay receiving. Confirm the warehouse&#x27;s weather policy and appointment rescheduling rules before the vessel arrives, and ask your forwarder for exception alerts.</p></details>
+    <details class="fq"><summary>Does CBSA CARM change transit time from either port?</summary><p>CARM itself does not add transit time, but inaccurate importer data can. Rejected entries, examinations, or missing compliance documents hold containers at either port. Pre-arrival processing with accurate HS codes, values, origin, and bilingual labels helps secure release before rail allocation.</p></details>
+    <details class="fq"><summary>Can I inspect goods before they leave the factory if I ship via Montreal?</summary><p>Yes. Pre-shipment inspection and AQL checks happen at the factory regardless of port. Confirm carton marks, SKU counts, label artwork, and packaging before sealing. Keep inspection reports with the customs file, because CBSA or your broker may request compliance evidence after arrival.</p></details>
+    <details class="fq"><summary>What should a multi-quote comparison include for port choice?</summary><p>Ask each vendor for door delivery using the same Incoterm, warehouse appointment assumptions, and customs brokerage scope. Include rail, drayage, terminal fees, detention, demurrage, and chassis charges. Compare realistic delivery windows and exception handling, not only ocean freight rates.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Container Drayage Chassis Splits &amp; GTA Warehouse Scheduling | InfoBuyers Canada</title>
+<meta name="description" content="Avoid demurrage and missed warehouse slots: how chassis splits, per-diem fees, and GTA appointment scheduling work for Ontario importers.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/container-drayage-chassis-splits-and-gta-warehouse-appointment-scheduling/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What causes a chassis split in GTA container drayage?", "acceptedAnswer": {"@type": "Answer", "text": "A chassis split happens when the drayage carrier cannot supply a chassis from its own pool and draws one from a third-party provider. This is common at CN and CP rail yards in Brampton, Vaughan, and Etobicoke during volume spikes. The carrier then bills the per-diem separately, and the importer is responsible for the daily charge until the chassis is returned."}}, {"@type": "Question", "name": "How far in advance should I book a GTA warehouse appointment?", "acceptedAnswer": {"@type": "Answer", "text": "Most GTA warehouses release appointment slots 24 to 48 hours in advance, and some require longer notice for live unloads. The appointment should be confirmed before drayage is booked, because the warehouse slot is the anchor for the entire sequence. Booking drayage first and the appointment second is the most common cause of missed slots and split-chassis charges."}}, {"@type": "Question", "name": "Can demurrage and chassis per-diem accrue at the same time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A container sitting at the rail yard on a split chassis generates both demurrage (for remaining on the terminal beyond the grace-period) and per-diem (for the chassis). The only way to stop both is to move the container to the warehouse and return the chassis promptly. Tracking both charges by container helps identify which warehouse or carrier is causing the delay."}}, {"@type": "Question", "name": "What documentation should accompany a drayage move?", "acceptedAnswer": {"@type": "Answer", "text": "The move should be supported by a confirmed customs release through CARM, a delivery order, the carrier's dispatch confirmation with the chassis number and appointment slot, and a signed proof of delivery. Where a split chassis is involved, the chassis return receipt should be retained. These documents substantiate the timeline if a carrier or warehouse disputes a charge."}}, {"@type": "Question", "name": "Does a CBSA examination affect the warehouse appointment?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A container flagged for examination must be moved to a sufferance warehouse or designated examination site, which resets the appointment clock. The drayage carrier may need a sufferance warehouse authorization before the move. Importers should build a buffer of two to three days into the schedule for containers flagged for inspection, particularly for first-time suppliers."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Managing Container Drayage, Chassis Splits, and GTA Warehouse Appointments", "item": "https://infobuyerscanada.ca/guides/container-drayage-chassis-splits-and-gta-warehouse-appointment-scheduling/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Managing Container Drayage, Chassis Splits, and GTA Warehouse Appointments</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Container drayage in the Greater Toronto Area hinges on two variables: chassis availability and a confirmed warehouse appointment. Chassis splits—where a carrier provides a chassis and later re-bills the per-diem—often add three to five days of cost if returns are not tracked. Most GTA warehouses, especially in Brampton, Vaughan, and Mississauga, require appointment slots booked before the container leaves the rail yard, with 24 to 48 hours&#x27; notice for live unloads.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Moving import containers from CN and CP rail yards in Brampton, Vaughan, and Etobicoke to GTA warehouses on confirmed appointment slots.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Standard 40-foot chassis with twist-locks, 20/40/45-foot configurations; GTA rail yards typically release containers within a set window after customs clearance.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Booking a live unload without confirming chassis availability, forcing a carrier to split the chassis and incurring daily per-diem charges.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>Brampton and Vaughan warehouses book appointment windows 24 to 48 hours ahead; missed slots push containers back to the yard and trigger demurrage.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Confirm chassis ownership, per-diem rate, and appointment window in writing with the drayage carrier before the container is released.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>What a Chassis Split Actually Means in Ontario Drayage</h2><p>A chassis split occurs when the drayage carrier cannot supply a chassis from its own pool and instead draws one from a third-party provider, then bills the per-diem separately. In the Greater Toronto Area, this is common at CN and CP intermodal yards in Brampton, Vaughan, and Etobicoke, where container release volumes spike and carrier chassis pools deplete. The importer typically sees the split as a line item on the drayage invoice rather than a surprise, but the per-diem accumulates daily until the chassis is returned.</p><p>The financial exposure is straightforward: a chassis that sits at a warehouse dock for three days while the appointment slips can generate per-diem charges that exceed the original drayage move. Carriers often release the container to the consignee but retain the chassis liability, meaning the importer is on the hook for return timing. Understanding whether the chassis is carrier-owned or third-party is the first step in controlling this cost.</p><p>Ontario importers should ask the drayage carrier, before the container is dispatched, whether a split is likely and what the daily per-diem rate is. Written confirmation of chassis ownership, return location, and the appointment window prevents most disputes. Where volumes are steady, negotiating a dedicated chassis pool with the carrier can eliminate splits entirely.</p></section>
+    <section class="blk"><h2>How GTA Warehouse Appointment Scheduling Works</h2><p>Most commercial warehouses in Brampton, Vaughan, Mississauga, and Toronto operate on appointment-only receiving, with slots typically released 24 to 48 hours in advance. A live unload requires the container to arrive within a narrow window; a missed slot often means the container returns to the rail yard and the appointment resets. The drayage carrier must coordinate the appointment time with the terminal release and the driver's schedule, which is where most failures occur.</p><p>Warehouses differ in how they handle late arrivals. Some allow a grace-period of 30 to 60 minutes; others turn the truck away and charge a rebooking fee. Drop-and-hook arrangements, where the container is left for later unloading, reduce appointment pressure but require yard space and a chassis that can be detached. Importers should confirm whether the warehouse accepts live unload, drop-and-hook, or both before booking drayage.</p><ul><li>Confirm the appointment window and any grace-period policy with the warehouse before the container leaves the rail yard.</li><li>Verify whether the warehouse requires a delivery order, customs release, or proof of duty payment at the gate.</li><li>Ask whether the dock can handle a 40-foot container or requires a 20-foot split for tighter yards.</li><li>Confirm who signs the proof of delivery and how it is returned to the carrier for billing.</li></ul></section>
+    <section class="blk"><h2>Sequencing: From Rail Release to Warehouse Dock</h2><p>The sequence begins with customs release through CBSA's CARM system, which must be confirmed before the rail yard will release the container. Once released, the drayage carrier books the appointment, dispatches the chassis, and coordinates the driver. The critical path is the gap between rail release and appointment confirmation: if the warehouse cannot accept the container within the carrier's unencumbered window, demurrage at the rail yard begins to accrue.</p><p>In practice, the importer should treat the warehouse appointment as the anchor and work backward. Confirm the appointment first, then book drayage, then confirm chassis availability. Reversing this order—booking drayage before the appointment is locked—is the most common cause of missed slots and split-chassis charges. The rail yard's release window and the warehouse's receiving hours must overlap, which often means morning rail pulls and afternoon dock slots.</p><p>Where the container is subject to a CBSA examination, the sequence pauses entirely. The container must be moved to a sufferance warehouse or designated examination site, which resets the appointment clock. Importers should build a buffer of two to three days into the schedule for containers flagged for inspection, particularly for first-time suppliers or commodities with high examination rates.</p></section>
+    <section class="blk"><h2>Chassis Per-Diem and Demurrage: Controlling the Cost</h2><p>Per-diem charges accumulate daily from the moment the chassis leaves the carrier's pool until it is returned to the designated location. In the GTA, return locations are typically the carrier's yard or a rail terminal, and returning a chassis to the wrong location can trigger a repositioning charge. The importer should confirm the return address and hours before the move, because a chassis returned after hours is billed for the next day.</p><p>Demurrage at the rail yard is a separate charge, accruing when the container remains on the terminal beyond the unencumbered period. The two charges can run concurrently: a container sitting at the rail yard on a split chassis generates both demurrage and per-diem. The only way to stop both is to move the container to the warehouse and return the chassis promptly.</p><p>A practical control is to schedule the chassis return in the same trip where possible, or to use a drop-and-hook arrangement that lets the carrier retrieve the chassis independently. Importers with recurring volumes should track per-diem and demurrage by container and by carrier, since patterns—such as a particular warehouse that consistently misses slots—are easier to correct when the data is visible.</p></section>
+    <section class="blk"><h2>Customs Release and CARM: The Prerequisite for Drayage</h2><p>No drayage move can begin until CBSA releases the container, and in the CARM environment that release is tied to the importer's registration and the broker's transmission. A container that arrives at the rail yard without a confirmed release will not be dispatched, regardless of the appointment. Importers should verify release status with their broker at least 24 hours before the intended drayage date.</p><p>Release can be delayed by a missing commercial invoice, a valuation query, or a random examination flag. Each delay pushes the drayage appointment and risks demurrage. Where the importer is using a new supplier or a commodity with a high examination rate, the release timeline should be treated as uncertain and the warehouse appointment booked with flexibility.</p><p>For containers moving under a bond or with a pending examination, the drayage carrier may need a sufferance warehouse authorization before the move. This is a separate step from the warehouse appointment and should be confirmed with the carrier and the broker together. Ontario importers moving regular volumes benefit from a standing arrangement with a broker who can flag release issues before the container arrives.</p></section>
+    <section class="blk"><h2>Warehouse Readiness and Dock Constraints</h2><p>GTA warehouses vary widely in dock capacity. A facility with a single dock door and no yard space cannot accept a live unload without blocking other traffic, and many will only accept drop-and-hook. Confirming the warehouse's dock configuration, receiving hours, and appointment policy before booking drayage avoids the scenario where a driver arrives and is turned away.</p><p>Some warehouses require the container to be unloaded within a set time, with detention charges applying beyond that window. Others require the importer to provide labour for unloading. These terms should be confirmed in advance, because a container that sits on the dock beyond the allowed time generates detention on top of per-diem. The drayage carrier's driver is typically not responsible for unloading.</p><p>Where the warehouse is in a dense industrial area—Brampton's Steeles corridor or Vaughan's Highway 7 industrial parks—driver access and parking can also constrain scheduling. Morning slots are often easier for large containers, while afternoon slots may be limited by shift changes. Importers should ask the warehouse which windows are most reliable and book accordingly.</p></section>
+    <section class="blk"><h2>Documentation and Proof of Delivery</h2><p>The proof of delivery is the document that closes the drayage move and triggers billing. It should record the container number, the appointment time, the actual arrival and departure times, and the signature of the warehouse receiver. Discrepancies between the appointment time and the actual arrival are the most common source of billing disputes, particularly where per-diem or detention is involved.</p><p>Importers should also retain the delivery order, the customs release confirmation, and the carrier's dispatch record. These documents substantiate the timeline if a carrier or warehouse disputes a charge. In Ontario, where drayage carriers often operate on short notice, having the documentation organized before the move reduces the time spent resolving invoice queries after the fact.</p><p>A simple practice is to require the carrier to send a dispatch confirmation with the chassis number and appointment slot, and to require the warehouse to return the signed proof of delivery within 24 hours. This creates a verifiable record that supports both cost control and any subsequent claim. Where a split chassis is involved, the return receipt should be retained alongside the proof of delivery.</p></section>
+    <section class="blk"><h2>Working With a Drayage Carrier: What to Confirm</h2><p>Not all GTA drayage carriers operate the same way. Some maintain their own chassis pools and rarely split; others rely on third-party chassis and pass the per-diem through. The importer should ask directly whether the carrier owns its chassis, what the per-diem rate is, and where the chassis must be returned. These three answers determine most of the cost variability in a drayage move.</p><p>Carriers also differ in how they handle appointments. Some book the warehouse slot on the importer's behalf; others require the importer to provide a confirmed appointment before dispatch. Clarifying this responsibility prevents the scenario where both parties assume the other has booked the slot. The carrier's dispatch desk should confirm the appointment in writing before the driver is sent.</p><p>For importers moving regular volumes, a standing arrangement with a carrier—covering chassis allocation, appointment coordination, and per-diem terms—reduces the administrative load and the risk of surprises. Where volumes are irregular, a broker or procurement desk that coordinates drayage alongside customs and freight can consolidate the scheduling and keep the sequence intact.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What causes a chassis split in GTA container drayage?</summary><p>A chassis split happens when the drayage carrier cannot supply a chassis from its own pool and draws one from a third-party provider. This is common at CN and CP rail yards in Brampton, Vaughan, and Etobicoke during volume spikes. The carrier then bills the per-diem separately, and the importer is responsible for the daily charge until the chassis is returned.</p></details>
+    <details class="fq"><summary>How far in advance should I book a GTA warehouse appointment?</summary><p>Most GTA warehouses release appointment slots 24 to 48 hours in advance, and some require longer notice for live unloads. The appointment should be confirmed before drayage is booked, because the warehouse slot is the anchor for the entire sequence. Booking drayage first and the appointment second is the most common cause of missed slots and split-chassis charges.</p></details>
+    <details class="fq"><summary>Can demurrage and chassis per-diem accrue at the same time?</summary><p>Yes. A container sitting at the rail yard on a split chassis generates both demurrage (for remaining on the terminal beyond the grace-period) and per-diem (for the chassis). The only way to stop both is to move the container to the warehouse and return the chassis promptly. Tracking both charges by container helps identify which warehouse or carrier is causing the delay.</p></details>
+    <details class="fq"><summary>What documentation should accompany a drayage move?</summary><p>The move should be supported by a confirmed customs release through CARM, a delivery order, the carrier&#x27;s dispatch confirmation with the chassis number and appointment slot, and a signed proof of delivery. Where a split chassis is involved, the chassis return receipt should be retained. These documents substantiate the timeline if a carrier or warehouse disputes a charge.</p></details>
+    <details class="fq"><summary>Does a CBSA examination affect the warehouse appointment?</summary><p>Yes. A container flagged for examination must be moved to a sufferance warehouse or designated examination site, which resets the appointment clock. The drayage carrier may need a sufferance warehouse authorization before the move. Importers should build a buffer of two to three days into the schedule for containers flagged for inspection, particularly for first-time suppliers.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

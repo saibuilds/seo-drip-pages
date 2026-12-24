@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Build a Landed Cost Model for Canadian Wholesale Procurement | InfoBuyers Canada</title>
+<meta name="description" content="A practical, Ontario-focused guide to building an accurate landed cost model for Canadian wholesale imports, covering freight, duties, CARM, compliance and FX.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/building-a-complete-landed-cost-model-for-canadian-wholesale-procurement/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What costs must be included in a Canadian landed cost model?", "acceptedAnswer": {"@type": "Answer", "text": "Include the FOB or EXW unit price, packaging, export clearance, inland freight, ocean or air freight, insurance, terminal handling, brokerage, duty, HST, CBSA CARM fees, compliance testing, inspection and warehousing. Each line should carry its own currency and timing so cash-flow peaks are visible."}}, {"@type": "Question", "name": "How does CBSA CARM affect landed cost calculations?", "acceptedAnswer": {"@type": "Answer", "text": "CARM requires importers to post security and file accounting declarations electronically. Brokerage and bond fees become recurring costs, and release timing affects cash flow. Build these into the model rather than treating them as one-time setup expenses."}}, {"@type": "Question", "name": "Should I model FOB or DDP for Ontario wholesale imports?", "acceptedAnswer": {"@type": "Answer", "text": "FOB gives you control over freight and brokerage and clearer visibility of each cost. DDP simplifies the supplier relationship but can hide compliance and CBSA obligations. Most Ontario importers get better margins and control by modelling FOB or CIF and managing the forwarder and broker directly."}}, {"@type": "Question", "name": "How do I account for duty and HST in the model?", "acceptedAnswer": {"@type": "Answer", "text": "Classify the HS code and country of origin first, then apply the correct duty rate. HST is calculated on the duty-paid value plus freight and insurance to the border, so it compounds. Although HST is recoverable as an input tax credit, the cash outlay still affects working capital."}}, {"@type": "Question", "name": "What compliance costs should Ontario importers budget for?", "acceptedAnswer": {"@type": "Answer", "text": "Budget for CSA, cETL or ULC certification on electrical goods, bilingual English and French labelling, and any testing required under the Canada Consumer Product Safety Act. Add pre-shipment inspection using AQL sampling and a contingency for rework so defects are caught before freight is booked."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to Build a Complete Landed Cost Model for Canadian Wholesale Procurement", "item": "https://infobuyerscanada.ca/guides/building-a-complete-landed-cost-model-for-canadian-wholesale-procurement/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>How to Build a Complete Landed Cost Model for Canadian Wholesale Procurement</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>A complete landed cost model sums every cost from factory gate to your Ontario warehouse: unit price, packaging, inland freight, export clearance, ocean or air freight, terminal and brokerage fees, duties, taxes, and compliance testing. Model each line separately, convert currency at a conservative rate, and add a contingency. Use it to compare quotes on a like-for-like basis and set wholesale margins that hold up after CBSA assessment.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Comparing factory-direct quotes on true delivered cost before committing purchase orders, deposits or container space.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Line-item model covering FOB, freight, insurance, duty, GST, brokerage, ACI/eManifest, and compliance testing costs.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Treating supplier FOB price as the landed cost and ignoring duty, brokerage, GST cash flow and inspection fees.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>GTA wholesalers face 13% HST, CBSA CARM accounting, and CSA/cETL/ULC compliance on electrical and consumer goods.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Build a scenario model with three freight and FX assumptions, then validate with your customs broker and supplier.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Defining Landed Cost and Why It Matters for Canadian Importers</h2><p>Landed cost is the total expense of getting a product from the factory gate to your Ontario distribution centre, including every fee, duty, tax and compliance cost incurred along the way. It is the only number that lets you compare a Chinese factory quote against a domestic wholesaler quote on equal terms. Many Canadian importers set wholesale prices from FOB values and discover mid-season that freight surcharges, duty and brokerage have eroded margins.</p><p>A structured model turns those hidden charges into visible, forecastable line items. It also supports better decisions: whether to buy a full container or consolidate, whether to air freight a launch SKU, and whether a lower-priced supplier is actually cheaper once duty rates and inspection costs are applied. For GTA wholesalers, the model becomes the foundation for pricing, cash-flow planning and supplier negotiation.</p></section>
+    <section class="blk"><h2>Mapping Every Cost Component From Factory Gate to Warehouse</h2><p>Start at the supplier's door and work forward. The first layer is the FOB or EXW unit price, plus packaging, labelling, palletisation and any pre-shipment inspection. Add export clearance and inland freight to the port. Then layer international freight, marine or air insurance, terminal handling, documentation and customs brokerage. Finally add duty, HST, and any provincial fees such as Ontario tire or electronics levies where applicable.</p><p>Each component should carry its own currency, exchange rate and timing. A supplier may quote in US dollars while freight is billed in Chinese yuan and brokerage in Canadian dollars. Track when each cost is paid, because a deposit at order placement and duty at release create different cash-flow peaks. That timing view is as important as the total.</p><ul><li>Unit price, tooling amortisation and packaging at origin</li><li>Export clearance, inland haulage and origin port charges</li><li>Ocean or air freight, insurance and destination terminal fees</li><li>Brokerage, duty, HST and CBSA CARM accounting</li><li>Inspection, compliance testing and warehousing at destination</li></ul></section>
+    <section class="blk"><h2>Choosing the Right Incoterms to Anchor Your Cost Model</h2><p>Incoterms determine where cost and risk transfer, and they change which lines you must model. FOB places cost on the buyer once goods are on board at origin, so you model freight, insurance and destination charges yourself. DDP pushes nearly everything to the seller, but the seller may not handle Canadian compliance or CBSA accounting correctly. CIF includes freight and insurance to the destination port but leaves duty and brokerage to you.</p><p>For most Ontario wholesale procurement, FOB or CIF gives the clearest visibility because you control the freight forwarder and broker. DAP can work for consolidated shipments where the seller uses a reliable carrier. Whichever term you choose, align your model with it and confirm who is the importer of record, because that party is liable for duty, HST and compliance obligations under Canadian law.</p></section>
+    <section class="blk"><h2>Calculating Duty, Taxes and CBSA CARM Costs Accurately</h2><p>Duty depends on the HS classification and country of origin. Most goods from China face Most-Favoured-Nation rates, while USMCA-origin goods may enter duty-free with a valid certification of origin. Misclassification is the most common cause of surprise duty assessments. Confirm the HS code with your broker and document the rationale, then check whether any anti-dumping or countervailing duties apply to your product category.</p><p>HST is calculated on the duty-paid value plus freight and insurance to the border, so it compounds. Although importers can recover input tax credits, the cash outlay still affects working capital. Under CBSA's CARM system, importers must post security and file accounting declarations electronically. Build brokerage, bond and CARM transaction fees into the model as recurring costs rather than one-time setup.</p></section>
+    <section class="blk"><h2>Freight, Insurance and Logistics Variables That Swing Margins</h2><p>Freight is the most volatile line in any landed cost model. Ocean rates move with capacity, fuel and seasonal demand, while air freight spikes for launch windows. Model at least three scenarios: a base rate, a peak-season rate and a disruption rate. Include destination terminal handling, chassis fees, drayage to your Ontario warehouse and any congestion surcharges. For LCL shipments, add consolidation and deconsolidation fees that are easy to overlook.</p><p>Insurance should reflect the cargo value plus freight, not just the FOB price. For high-value electronics or fragile goods, confirm coverage for water damage and handling. If you use a 3PL in the GTA, include receiving, put-away and storage. These logistics lines often decide whether a container is profitable, so review them monthly rather than annually.</p></section>
+    <section class="blk"><h2>Compliance, Inspection and Certification Costs to Include</h2><p>Canadian product compliance is a real cost line, not an afterthought. Electrical and electronic goods may need CSA, cETL or ULC certification, and sellers must provide bilingual English and French labelling and manuals. Children's products, toys and certain consumer goods face additional testing under the Canada Consumer Product Safety Act. Add testing, certification, labelling artwork and any rework at origin to your model.</p><p>Quality inspection is equally important. Pre-shipment inspections using AQL sampling catch defects before freight is booked, avoiding the far higher cost of returns or disposal in Canada. Include inspection fees, travel or third-party agent costs and a contingency for rework. If a supplier cannot meet compliance requirements, the model should show the true cost of switching rather than assuming a cheaper quote is better.</p></section>
+    <section class="blk"><h2>Building and Validating the Model in a Spreadsheet</h2><p>A practical model uses one row per SKU and one column per cost component, with a summary sheet for the container or purchase order. Add currency columns, a conservative exchange rate, and a scenario switch for freight and duty. Include a contingency of five to ten percent for surcharges and FX movement. The goal is not precision to the cent but reliable ranking of suppliers and products.</p><p>Validate the model against actual invoices after the first shipment. Compare estimated brokerage, duty, HST and freight with the CBSA accounting and carrier invoices, then adjust assumptions. Over two or three shipments the model becomes a dependable pricing tool. Share it with your broker and forwarder so they can flag charges you have missed, such as detention, demurrage or exam fees.</p></section>
+    <section class="blk"><h2>Using Landed Cost to Negotiate and Price Wholesale</h2><p>Once the model is reliable, use it in supplier negotiations. Show a factory that a lower FOB price is offset by higher freight or inspection costs, and ask for packaging or loading improvements that reduce damage and volume. Compare quotes on total landed cost per unit, not sticker price. For Ontario wholesalers, this clarity supports consistent margins across retail, e-commerce and B2B channels.</p><p>Set wholesale prices from landed cost plus overhead and target margin, then stress-test against a ten percent freight increase and a five percent currency shift. If margins collapse under those scenarios, renegotiate terms or adjust the product mix. A well-built landed cost model is not just an accounting exercise; it is the commercial backbone of profitable Canadian importing.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What costs must be included in a Canadian landed cost model?</summary><p>Include the FOB or EXW unit price, packaging, export clearance, inland freight, ocean or air freight, insurance, terminal handling, brokerage, duty, HST, CBSA CARM fees, compliance testing, inspection and warehousing. Each line should carry its own currency and timing so cash-flow peaks are visible.</p></details>
+    <details class="fq"><summary>How does CBSA CARM affect landed cost calculations?</summary><p>CARM requires importers to post security and file accounting declarations electronically. Brokerage and bond fees become recurring costs, and release timing affects cash flow. Build these into the model rather than treating them as one-time setup expenses.</p></details>
+    <details class="fq"><summary>Should I model FOB or DDP for Ontario wholesale imports?</summary><p>FOB gives you control over freight and brokerage and clearer visibility of each cost. DDP simplifies the supplier relationship but can hide compliance and CBSA obligations. Most Ontario importers get better margins and control by modelling FOB or CIF and managing the forwarder and broker directly.</p></details>
+    <details class="fq"><summary>How do I account for duty and HST in the model?</summary><p>Classify the HS code and country of origin first, then apply the correct duty rate. HST is calculated on the duty-paid value plus freight and insurance to the border, so it compounds. Although HST is recoverable as an input tax credit, the cash outlay still affects working capital.</p></details>
+    <details class="fq"><summary>What compliance costs should Ontario importers budget for?</summary><p>Budget for CSA, cETL or ULC certification on electrical goods, bilingual English and French labelling, and any testing required under the Canada Consumer Product Safety Act. Add pre-shipment inspection using AQL sampling and a contingency for rework so defects are caught before freight is booked.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

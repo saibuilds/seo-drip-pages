@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>CN &amp; CPKC Intermodal Drayage Planning for Ontario Importers | InfoBuyers Canada</title>
+<meta name="description" content="Plan CN and CPKC intermodal drayage for Ontario imports: terminal cut-offs, chassis pools, appointment systems, demurrage control and GTA delivery sequencing.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/cn-and-cpkc-intermodal-rail-drayage-planning-for-ontario-importers/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How far in advance should I book drayage for a CN or CPKC container arriving in Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "Request the appointment as soon as the rail ETA and CBSA release are confirmed, ideally several days before arrival. Morning slots fill first, so early booking protects your receiving window. Keep a backup slot strategy for peak weeks, and confirm the last-gate cut-off for the specific terminal and day."}}, {"@type": "Question", "name": "What is the difference between terminal storage and chassis per-diem?", "acceptedAnswer": {"@type": "Answer", "text": "Terminal storage applies when a container sits at the intermodal yard beyond the grace period after it is grounded and available. Chassis per-diem applies to the trailer unit, usually from the time it leaves the pool until it is returned. Both clocks run separately and can accumulate at the same time."}}, {"@type": "Question", "name": "Can drayage start before customs release?", "acceptedAnswer": {"@type": "Answer", "text": "No. The terminal will not release the container for delivery until CBSA clears it. Booking a truck before release risks a gate rejection and wasted chassis time. Confirm release status and check terminal hold codes the morning of dispatch before the carrier leaves the yard."}}, {"@type": "Question", "name": "How do I handle a container flagged for CBSA examination?", "acceptedAnswer": {"@type": "Answer", "text": "Plan a secondary movement to the examination site and back, and expect a separate appointment and additional chassis time. Build buffer days into the schedule and notify the consignee before the receiving window is missed. Keep the exam documentation with the dispatch record for cost disputes."}}, {"@type": "Question", "name": "Why do multi-stop drayage deliveries often fail in the GTA?", "acceptedAnswer": {"@type": "Answer", "text": "Each stop adds unloading time, and a delay at the first consignee can cause the second appointment to expire. Multi-stop only works when stops are close, receiving windows are flexible and the empty return can still be completed within terminal operating hours."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How Ontario Importers Plan Drayage Around CN and CPKC Intermodal Terminals", "item": "https://infobuyerscanada.ca/guides/cn-and-cpkc-intermodal-rail-drayage-planning-for-ontario-importers/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>How Ontario Importers Plan Drayage Around CN and CPKC Intermodal Terminals</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>Intermodal drayage planning means matching your CN or CPKC rail arrival to a booked truck, chassis and receiving window before containers hit the terminal. In Ontario, most importers route through Brampton, Vaughan, Mississauga and Toronto yards, where appointment slots, last-gate cut-offs and dwell charges decide total landed cost. Build a drayage plan from the rail ETA, customs release status, terminal appointment availability and consignee receiving hours, then confirm chassis supply and per-diem terms before the train arrives.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Moving import containers from CN and CPKC Ontario intermodal yards to GTA warehouses, distribution centres and cross-dock facilities on booked appointment slots.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Track last-gate cut-off times, unencumbered-time clocks, chassis pool availability, terminal appointment windows and per-diem start dates before the rail ETA.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Booking drayage before customs release or before the terminal appointment is confirmed, then absorbing storage, chassis and per-diem charges while the container sits.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>Brampton, Vaughan and Mississauga yards serve dense GTA receivers, so morning appointment slots and Highway 401 corridor congestion shape daily drayage sequencing.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Confirm rail ETA, CBSA release, appointment slot and chassis allocation in one tracking sheet, then dispatch the carrier only after all four are verified.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>How CN and CPKC Intermodal Terminals Fit Into an Ontario Import Plan</h2><p>CN and CPKC intermodal terminals in the Greater Toronto Area are transfer points, not final destinations. A container arriving from Vancouver, Prince Rupert or a Montreal interchange is lifted from a flatcar, grounded in a stack block and released for pickup only after the terminal processes the rail arrival and your customs status. Ontario importers should treat the terminal as a queue with its own rules, separate from the ocean carrier's schedule and separate from the trucker's dispatch board.</p><p>Planning starts with the rail ETA, not the vessel ETA. Ocean schedules slip, but rail ETAs are usually tighter once the container is ingated at the port. Build a timeline working backward from the consignee's receiving window: appointment slot, chassis pickup, gate transaction, highway transit through the 401 corridor, unloading and empty return. Each step has a cut-off that can move a delivery by a full day.</p><p>Because GTA terminals sit close to dense industrial receivers in Brampton, Vaughan and Mississauga, short highway distances do not guarantee short drayage. Congestion, terminal queueing and appointment scarcity matter more than kilometres, so sequence deliveries by slot availability rather than straight-line distance.</p></section>
+    <section class="blk"><h2>Appointment Systems, Last-Gate Cut-Offs and Terminal Windows</h2><p>Most Ontario intermodal terminals require a confirmed appointment before a truck presents at the gate. Appointment pools open on a rolling schedule, and popular morning slots fill quickly. Importers who wait for customs release before requesting an appointment often find only afternoon windows, pushing delivery past the consignee's cut-off and adding a second day of chassis use.</p><p>Last-gate cut-offs are the hard stop. If the truck has not cleared the gate by the terminal's published time, the transaction rolls to the next business day. That single missed gate can trigger storage, per-diem and a rebooking fee. Confirm the cut-off for your specific terminal and day of week, because holiday schedules and weather delays compress windows without extra notice.</p><ul><li>Book the appointment the moment rail arrival and CBSA release are confirmed.</li><li>Track the last-gate cut-off separately from the appointment start time.</li><li>Flag containers with hold codes before dispatch so trucks are not turned away.</li><li>Keep a backup slot strategy for peak import weeks and holiday closures.</li></ul></section>
+    <section class="blk"><h2>Chassis Pools, Per-Diem Clocks and Equipment Risk</h2><p>Chassis supply is one of the most common failure points in Ontario drayage planning. Terminal pools, carrier-owned chassis and leased units behave differently, and availability tightens during peak import periods. Confirm which pool your carrier will draw from, whether the chassis is roadworthy and whether the unit is permitted to leave the terminal for your delivery address.</p><p>Per-diem clocks usually start when the chassis leaves the pool and run until it is returned, not until the container is emptied. A delivery that slips from morning to afternoon can add a full day of chassis cost. Ask your carrier how return is handled: same-day, next-day or via a designated empty depot. Return logistics often determine whether a multi-stop drayage plan works.</p><p>For importers moving high volumes, a dedicated chassis arrangement or a carrier with confirmed pool access reduces the risk of a truck arriving without equipment. Document chassis numbers, pool source and return location on every dispatch instruction so demurrage disputes have a clear trail.</p></section>
+    <section class="blk"><h2>Customs Release, CBSA CARM and Hold Codes Before Dispatch</h2><p>Drayage cannot start until CBSA releases the container. Under CARM, importers and their brokers manage release through the commercial accounting process, and a container with an outstanding release, exam or missing documentation will sit regardless of appointment status. Check release status before booking the truck, not after.</p><p>Terminal hold codes are separate from customs release. A container can be customs-cleared but still held for terminal reasons such as weight verification, damage inspection or documentation review. Ask your carrier to run the container number through the terminal's inquiry tool the morning of dispatch and confirm there are no holds.</p><p>For exam-flagged containers, plan for a secondary movement to a CBSA examination site and back to the terminal or directly to the consignee. This changes the drayage sequence, adds chassis time and usually requires a separate appointment. Build buffer days into the plan whenever an exam is likely, and notify the consignee before the receiving window is missed.</p></section>
+    <section class="blk"><h2>Sequencing Multi-Container and Multi-Stop Deliveries in the GTA</h2><p>When several containers arrive on the same train, sequence them by appointment slot, consignee receiving hours and chassis return route. A truck that delivers to Vaughan before Brampton may face a longer return leg to the empty depot than one that reverses the order. Small routing decisions compound across a week of drayage.</p><p>Multi-stop drayage is possible but risky. Each stop adds unloading time, and a delayed first stop can cause the second appointment to expire. Use multi-stop only when consignees are close, receiving windows are flexible and the carrier has confirmed the terminal will accept the empty return within the same operating day.</p><ul><li>Group containers by terminal, appointment window and consignee zone.</li><li>Schedule the longest highway leg first when morning congestion is heaviest.</li><li>Confirm empty return depot hours before committing to a late-afternoon delivery.</li><li>Keep one float day per week for exam holds, weather and missed slots.</li></ul><p>Cross-dock and transload options can relieve pressure when a consignee cannot receive on time, but they add handling cost and require a clear custody trail.</p></section>
+    <section class="blk"><h2>Storage, Demurrage and Per-Diem Cost Control</h2><p>Intermodal costs accumulate in layers: terminal storage after the grace period, ocean carrier demurrage and chassis per-diem. Each has its own clock and its own dispute process. Ontario importers often focus on demurrage and overlook terminal storage, which can start sooner than expected once the container is grounded and available for pickup.</p><p>Cost control depends on daily visibility. Track rail arrival, grounding, customs release, appointment booking, gate-out and empty return in one sheet. When a charge appears, match it against terminal records and carrier invoices before paying. Many disputes are resolved by showing a confirmed appointment that the terminal could not honour or a hold code that blocked dispatch.</p><p>Negotiate grace periods where volume justifies it, and align your drayage carrier's reporting so you receive gate-out and return confirmations the same day. Importers who review drayage performance weekly catch recurring slot misses and chassis delays before they become a monthly cost pattern.</p></section>
+    <section class="blk"><h2>Carrier Selection, Insurance and Documentation for Ontario Drayage</h2><p>Not every trucking company is set up for intermodal work. Confirm the carrier has terminal access, appointment-system credentials, chassis pool agreements and cargo insurance that covers containerized freight. Ask for proof of commercial general liability and cargo coverage, and confirm the carrier can handle overweight permits if your container exceeds provincial limits.</p><p>Documentation should travel with the dispatch: container number, terminal, appointment time, consignee address, receiving hours, chassis number, return depot and any special handling instructions. A clear dispatch record reduces gate rejections and speeds up resolution when something goes wrong.</p><p>For importers using multiple carriers, standardize the dispatch template and require same-day status updates. Consistent reporting makes it easier to compare performance, spot recurring delays at a specific terminal and adjust appointment strategy before the next rail arrival.</p></section>
+    <section class="blk"><h2>Building a Repeatable Weekly Drayage Rhythm</h2><p>A repeatable rhythm beats reactive dispatch. Set a weekly review of rail ETAs, customs release status and consignee receiving capacity. Identify containers at risk of missing their appointment and move them to a backup slot before the last-gate cut-off. This is where most avoidable storage and per-diem charges are prevented.</p><p>Coordinate with your broker on release timing and with your carrier on chassis availability. When a train is delayed, recalculate the appointment plan immediately rather than waiting for the terminal to update. Early communication with the consignee protects the receiving window and keeps the drayage sequence intact.</p><p>Track a small set of metrics: appointment success rate, average gate-to-delivery time, chassis return timeliness and storage days per container. Reviewing these monthly reveals whether the problem is terminal congestion, customs timing or carrier performance, and gives you a factual basis for changing your drayage plan.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>How far in advance should I book drayage for a CN or CPKC container arriving in Ontario?</summary><p>Request the appointment as soon as the rail ETA and CBSA release are confirmed, ideally several days before arrival. Morning slots fill first, so early booking protects your receiving window. Keep a backup slot strategy for peak weeks, and confirm the last-gate cut-off for the specific terminal and day.</p></details>
+    <details class="fq"><summary>What is the difference between terminal storage and chassis per-diem?</summary><p>Terminal storage applies when a container sits at the intermodal yard beyond the grace period after it is grounded and available. Chassis per-diem applies to the trailer unit, usually from the time it leaves the pool until it is returned. Both clocks run separately and can accumulate at the same time.</p></details>
+    <details class="fq"><summary>Can drayage start before customs release?</summary><p>No. The terminal will not release the container for delivery until CBSA clears it. Booking a truck before release risks a gate rejection and wasted chassis time. Confirm release status and check terminal hold codes the morning of dispatch before the carrier leaves the yard.</p></details>
+    <details class="fq"><summary>How do I handle a container flagged for CBSA examination?</summary><p>Plan a secondary movement to the examination site and back, and expect a separate appointment and additional chassis time. Build buffer days into the schedule and notify the consignee before the receiving window is missed. Keep the exam documentation with the dispatch record for cost disputes.</p></details>
+    <details class="fq"><summary>Why do multi-stop drayage deliveries often fail in the GTA?</summary><p>Each stop adds unloading time, and a delay at the first consignee can cause the second appointment to expire. Multi-stop only works when stops are close, receiving windows are flexible and the empty return can still be completed within terminal operating hours.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

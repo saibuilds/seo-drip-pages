@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Weighted Vendor Scorecards for Ontario Facility Buyers | InfoBuyers Canada</title>
+<meta name="description" content="Build weighted vendor scorecards for Ontario facility and construction procurement: criteria, weights, scoring math, samples, and supplier approval.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/weighted-vendor-scorecards-for-ontario-facility-and-construction-buyers/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a weighted vendor scorecard in Ontario procurement?", "acceptedAnswer": {"@type": "Answer", "text": "It is a scoring model that rates suppliers against defined criteria, each with a weight that reflects project risk. Ontario facility and construction buyers use it to compare fabricators, distributors, and import suppliers on a single index, supported by evidence such as inspection reports, delivery logs, and conformity certificates."}}, {"@type": "Question", "name": "How many criteria should a construction vendor scorecard include?", "acceptedAnswer": {"@type": "Answer", "text": "Six to eight criteria is the practical range. Fewer than six flattens real differences between vendors; more than eight makes scoring slow and inconsistent. Common criteria are quality, delivery, total landed cost, conformity, safety, and commercial responsiveness, with optional customs readiness for imported suppliers."}}, {"@type": "Question", "name": "Should price be the highest-weighted criterion?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Weighting price above 30–35% rewards low quotes that often fail inspection, arrive late, or create rework. Total landed cost, including freight, duty, brokerage, and inspection, is a better cost measure. Quality and delivery typically deserve comparable weight in construction and facility buying."}}, {"@type": "Question", "name": "How do I score imported suppliers fairly against local vendors?", "acceptedAnswer": {"@type": "Answer", "text": "Score both on the same criteria but add customs readiness and Incoterms clarity. Use total landed cost rather than unit price, and require evidence of accurate commercial invoices, HS codes, and origin statements. This lets an overseas factory compete on merit without hiding the friction it creates."}}, {"@type": "Question", "name": "How often should vendor scores be updated?", "acceptedAnswer": {"@type": "Answer", "text": "Quarterly for active or high-spend vendors and annually for low-spend suppliers. Refresh scores whenever a major incident occurs, such as a failed inspection or a customs hold. Flag any vendor whose score drops by more than one point and review the cause before the next tender."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "How Ontario Facility and Construction Buyers Build Weighted Vendor Scorecards", "item": "https://infobuyerscanada.ca/guides/weighted-vendor-scorecards-for-ontario-facility-and-construction-buyers/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>How Ontario Facility and Construction Buyers Build Weighted Vendor Scorecards</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>A weighted vendor scorecard is a structured scoring model that converts supplier performance into a single comparable index. Ontario facility and construction buyers typically weight quality and conformity, delivery reliability, total landed cost, safety and documentation, and commercial responsiveness, then grade each vendor on a consistent scale. It works best when every criterion has an explicit definition, an evidence source, and a calibrated weight, so Toronto-area procurement teams can compare fabricators, distributors, and import suppliers objectively and defend the award.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Comparing fabricators, distributors, and import suppliers on a common index before awarding repeat or multi-year Ontario supply contracts.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Weighted criteria total 100%, each scored on a 1-to-5 rubric with defined anchors, evidence requirements, and review frequency.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Weighting price at 50% or more, which rewards low quotes that later fail inspection, delay shipments, or create rework on site.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>Conformity to Ontario Building Code, CSA/cETL/ULC marks, bilingual labelling, and WSIB status carry real project risk.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Run a pilot scorecard on your three highest-spend vendors, back-test against last year&#x27;s disputes, then formalize approval thresholds.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Ontario Facility and Construction Buyers Need a Weighted Scorecard</h2><p>Facility managers and construction buyers in Ontario rarely buy from a single source. A typical Toronto-area project might involve a local fabricator, a GTA distributor, and an overseas factory-direct supplier, each with different strengths. A weighted scorecard turns those mixed signals into one comparable index so the award decision is defensible to finance, legal, and operations.</p><p>The scorecard also creates a feedback loop. When a vendor misses a delivery window or fails an AQL inspection, the score drops, and the next tender reflects that history. Over time, the model separates reliable partners from suppliers who look good on paper but create rework, site delays, or customs headaches.</p><p>Ontario buyers face an added layer of risk because compliance is project-specific. A product that is acceptable in one municipality may fail a fire-safety review in another. The scorecard forces the team to define what "acceptable" means before the bid, not after the shipment lands.</p></section>
+    <section class="blk"><h2>Choosing Criteria: Quality, Delivery, Cost, Compliance, and Responsiveness</h2><p>A strong scorecard balances six to eight criteria. Too few and the model flattens real differences; too many and the team spends more time scoring than buying. The common core for Ontario facility and construction procurement includes product quality, on-time delivery, total landed cost, conformity and documentation, safety performance, and commercial responsiveness.</p><p>Quality should measure first-pass acceptance, not just price. Delivery should track on-time-in-full performance and lead-time variance. Total landed cost must include freight, duty, brokerage, and inspection, not just the unit quote. Conformity covers CSA, cETL, ULC, and Ontario Building Code documentation. Safety includes WSIB clearance and incident history. Responsiveness covers quote turnaround, change handling, and warranty support.</p><ul><li>Quality: first-pass acceptance rate, AQL inspection results, and rework frequency.</li><li>Delivery: on-time-in-full percentage, lead-time variance, and expedite capability.</li><li>Cost: total landed cost, not sticker price, including freight, duty, and brokerage.</li><li>Conformity: CSA/cETL/ULC marks, bilingual labelling, and technical documentation.</li><li>Commercial: quote turnaround, change responsiveness, and warranty behaviour.</li></ul></section>
+    <section class="blk"><h2>Assigning Weights That Reflect Real Project Risk</h2><p>Weights are where most scorecards go wrong. A 50% price weight looks objective, but it rewards the lowest quote and punishes vendors who invest in quality and documentation. For construction and facility buying, quality and delivery usually deserve 20–25% each, cost 20–25%, conformity 15–20%, and the remainder split across safety and responsiveness.</p><p>Weights should differ by category. Safety-critical items such as electrical components or fire-rated assemblies warrant higher conformity and safety weights. Commodity consumables can lean more on cost and delivery. Document the rationale so the model survives scrutiny when a buyer challenges an award.</p><p>Test the weights with a sensitivity check: change one weight by five points and see whether the ranking flips. If a small tweak changes the winner, the model is too fragile. Stable rankings usually mean the criteria are doing real work rather than amplifying noise.</p></section>
+    <section class="blk"><h2>Scoring Rubrics and Normalization Across Criteria</h2><p>Each criterion needs a rubric with clear anchors. A five-point scale works well: 5 is consistently exceeds expectations, 3 is meets expectations with minor issues, and 1 is unacceptable. Define what evidence supports each score, such as inspection reports, delivery logs, or certificate copies.</p><p>Because criteria use different units, normalize them before weighting. Convert on-time percentage, cost variance, and inspection pass rates to the same 1–5 scale. For cost, score relative to the lowest compliant bid, not the absolute price. A vendor who is 10% above the lowest compliant bid might still score well if delivery and quality are strong.</p><p>Avoid averaging scores across projects without adjustment. A vendor who performed well on a small order should not automatically outrank one who handled a complex, high-risk installation. Track project complexity and adjust or segment the scorecard by spend and risk tier.</p></section>
+    <section class="blk"><h2>Data Sources, Evidence, and Audit Trail</h2><p>A scorecard is only as good as its evidence. Ontario buyers should link each score to a source: receiving records, AQL inspection reports, delivery timestamps, certificate copies, or email threads. Without an audit trail, scores become opinions and the model loses credibility.</p><p>Set a review cadence. Quarterly reviews suit active vendors; annual reviews suit low-spend suppliers. Require the buyer to attach evidence to each score and have a second reviewer check high-weight criteria. This prevents recency bias, where one late shipment overshadows a year of strong performance.</p><ul><li>Receiving and inspection data from warehouse or site staff.</li><li>Delivery performance from freight and customs documentation.</li><li>Conformity evidence: CSA/cETL/ULC certificates and bilingual labels.</li><li>Commercial records: quote logs, change orders, and warranty claims.</li><li>Safety records: WSIB clearance and incident reports.</li></ul></section>
+    <section class="blk"><h2>Handling Imported Suppliers and Customs Factors</h2><p>Ontario buyers sourcing factory-direct often compare domestic distributors with overseas suppliers. The scorecard must capture the extra friction: customs clearance, duty exposure, freight variability, and documentation quality. A supplier with a low unit price can lose on total landed cost once brokerage, duty, and inspection are included.</p><p>Include a customs readiness criterion. Does the supplier provide accurate commercial invoices, HS codes, country-of-origin statements, and packing lists? Do they understand CBSA CARM requirements? A vendor who repeatedly triggers customs holds will drag down delivery scores and create demurrage costs.</p><p>Also assess Incoterms clarity. A supplier quoting FOB versus DDP changes who bears risk and cost. Score the supplier on how transparently they state terms, not just the number. Buyers who ignore this often discover the true cost only after the container arrives.</p></section>
+    <section class="blk"><h2>From Score to Decision: Thresholds and Approval Rules</h2><p>Scores should drive decisions, not sit in a spreadsheet. Define thresholds: vendors above a set index are approved for repeat orders, those in a middle band require buyer review, and those below are placed on hold or removed from tenders. Thresholds should be set before scoring begins to avoid moving the goalposts.</p><p>Use the scorecard alongside, not instead of, judgment. A vendor with a strong score but a unresolved safety incident should not be approved automatically. Build an override rule that requires documented justification and a second approver.</p><p>For multi-year agreements, include a probationary period. New vendors start with a conditional status and must clear a minimum score after two or three orders before receiving full approval. This protects Ontario buyers from committing to an unproven supplier on the strength of a polished proposal.</p></section>
+    <section class="blk"><h2>Common Pitfalls and How to Fix Them</h2><p>The most common failure is scoring too many vendors with too little data. A scorecard built on one quote and a phone call is noise. Start with your highest-spend or highest-risk suppliers, where evidence already exists, and expand once the model is calibrated.</p><p>Another pitfall is letting one criterion dominate. If delivery is weighted at 40%, a vendor with excellent logistics but poor conformity can still win, which is dangerous in construction. Cap any single criterion at 30% unless the category genuinely justifies it.</p><p>Finally, avoid stale scores. A vendor's performance six months ago may not reflect current capacity. Refresh scores at each review cycle and flag any vendor whose score drops by more than one point, triggering a root-cause conversation before the next award.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What is a weighted vendor scorecard in Ontario procurement?</summary><p>It is a scoring model that rates suppliers against defined criteria, each with a weight that reflects project risk. Ontario facility and construction buyers use it to compare fabricators, distributors, and import suppliers on a single index, supported by evidence such as inspection reports, delivery logs, and conformity certificates.</p></details>
+    <details class="fq"><summary>How many criteria should a construction vendor scorecard include?</summary><p>Six to eight criteria is the practical range. Fewer than six flattens real differences between vendors; more than eight makes scoring slow and inconsistent. Common criteria are quality, delivery, total landed cost, conformity, safety, and commercial responsiveness, with optional customs readiness for imported suppliers.</p></details>
+    <details class="fq"><summary>Should price be the highest-weighted criterion?</summary><p>Usually not. Weighting price above 30–35% rewards low quotes that often fail inspection, arrive late, or create rework. Total landed cost, including freight, duty, brokerage, and inspection, is a better cost measure. Quality and delivery typically deserve comparable weight in construction and facility buying.</p></details>
+    <details class="fq"><summary>How do I score imported suppliers fairly against local vendors?</summary><p>Score both on the same criteria but add customs readiness and Incoterms clarity. Use total landed cost rather than unit price, and require evidence of accurate commercial invoices, HS codes, and origin statements. This lets an overseas factory compete on merit without hiding the friction it creates.</p></details>
+    <details class="fq"><summary>How often should vendor scores be updated?</summary><p>Quarterly for active or high-spend vendors and annually for low-spend suppliers. Refresh scores whenever a major incident occurs, such as a failed inspection or a customs hold. Flag any vendor whose score drops by more than one point and review the cause before the next tender.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

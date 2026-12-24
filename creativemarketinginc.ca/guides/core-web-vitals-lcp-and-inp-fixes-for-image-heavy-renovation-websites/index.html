@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Core Web Vitals: LCP &amp; INP Fixes for Renovation Websites | Creative Marketing Inc.</title>
+<meta name="description" content="Learn how to fix LCP and INP on image-heavy renovation websites. Practical tactics for faster loading, better interaction, and improved local SEO rankings.">
+<link rel="canonical" href="https://creativemarketinginc.ca/guides/core-web-vitals-lcp-and-inp-fixes-for-image-heavy-renovation-websites/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "Creative Marketing Inc.", "url": "https://creativemarketinginc.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What Core Web Vitals thresholds should a renovation website target?", "acceptedAnswer": {"@type": "Answer", "text": "Aim for Largest Contentful Paint under 2.5 seconds, Interaction to Next Paint under 200 milliseconds, and Cumulative Layout Shift under 0.1, measured at the 75th percentile of real-user data. These thresholds apply to mobile and desktop, and Google uses field data from the Chrome User Experience Report to assess them."}}, {"@type": "Question", "name": "Why is my hero image slow even after I compressed it?", "acceptedAnswer": {"@type": "Answer", "text": "Compression alone does not fix LCP if the image is still oversized, lazy-loaded, or delivered from a distant server. Check that the browser downloads a viewport-appropriate size via srcset, that loading is eager with high fetch priority, and that your CDN has Canadian edge presence. Time to first byte above 600 milliseconds also caps LCP."}}, {"@type": "Question", "name": "How do I improve INP on a project gallery with many images?", "acceptedAnswer": {"@type": "Answer", "text": "Use event delegation with a single listener on the gallery container instead of per-image handlers. Load only visible thumbnails, defer lightbox scripts until a click occurs, and avoid heavy animation libraries. Break long tasks by yielding to the main thread and debounce any filter inputs so interactions respond within 200 milliseconds."}}, {"@type": "Question", "name": "Do Core Web Vitals affect local SEO rankings for contractors in Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Page experience signals, including Core Web Vitals, are part of Google's ranking systems and influence local pack and organic visibility. They also affect conversion rates: Toronto and GTA homeowners on mobile connections abandon slow pages, which reduces leads from both organic and paid campaigns."}}, {"@type": "Question", "name": "How often should I recheck Core Web Vitals after fixing issues?", "acceptedAnswer": {"@type": "Answer", "text": "Field data updates monthly, so wait four to six weeks after deployment before evaluating CrUX improvements. Use real-user monitoring to see changes sooner, segmented by device and template. Recheck quarterly and after major changes such as new galleries, plugins, or marketing tags that can reintroduce performance regressions."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Creative Marketing Inc.", "item": "https://creativemarketinginc.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://creativemarketinginc.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Core Web Vitals Fixes for Image-Heavy Renovation Websites", "item": "https://creativemarketinginc.ca/guides/core-web-vitals-lcp-and-inp-fixes-for-image-heavy-renovation-websites/"}]}]}</script>
+<style>
+:root{--bg:#f7f8fc;--ink:#0f172a;--acc:#4f46e5;--soft:rgba(79,70,229,.12);--line:#e2e6f3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;width:27%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.blk h2{margin:0 0 10px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 10px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://creativemarketinginc.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#0f172a">Creative Marketing Inc.</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#4f46e5;font-weight:700">Performance Lead Generation</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#4f46e5">Request Growth Audit</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://creativemarketinginc.ca/">Creative Marketing Inc.</a> &rsaquo; <a href="https://creativemarketinginc.ca/guides/">In-Depth Guides</a></div>
+    <h1>Core Web Vitals Fixes for Image-Heavy Renovation Websites</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>To fix LCP and INP on image-heavy renovation websites, prioritize converting and properly sizing hero images, serving them in modern formats like AVIF or WebP through a CDN, and deferring non-critical scripts. For INP, reduce main-thread work by breaking up long tasks, avoiding heavy JavaScript libraries, and using event delegation. Ontario renovation firms serving Toronto and the GTA should also test on real mobile devices and monitor field data to ensure sustained performance improvements.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Improving load speed and interaction responsiveness on portfolio-rich contractor sites with large project galleries.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Key Technical Spec</th><td>LCP under 2.5 seconds, INP under 200 milliseconds, measured at the 75th percentile of real-user field data.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Common Mistake</th><td>Uploading uncompressed 5MB JPEGs directly from a camera and relying on lazy-loading for the hero image.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Ontario Context</th><td>Toronto-area renovation sites often load slow due to shared hosting and unoptimized plugin stacks; field data matters more than lab scores.</td><td>Creative Marketing Inc.</td></tr>
+<tr><th>Next Step</th><td>Audit your top three landing pages with PageSpeed Insights and CrUX data, then prioritize hero image fixes and script deferral.</td><td>Creative Marketing Inc.</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why Image-Heavy Renovation Sites Struggle with Core Web Vitals</h2><p>Renovation and home-service websites naturally lean on visual proof: before-and-after galleries, project walkthroughs, and high-resolution photos of kitchens, basements, and custom builds. Those images are your best sales tool, but they are also the most common cause of poor Largest Contentful Paint scores. In the Toronto and GTA market, where mobile searches for contractors spike during spring and fall renovation seasons, a slow hero image can cost you qualified leads before a visitor ever scrolls.</p><p>The typical culprit is a page builder that loads full-resolution images at display size, often several megabytes each, without responsive srcset attributes. Add a slideshow plugin, a chat widget, and a review carousel, and the main thread gets clogged, pushing Interaction to Next Paint well past the 200-millisecond threshold. Google's field data, drawn from the Chrome User Experience Report, reflects what real Ontario homeowners experience on LTE connections, not what your desktop browser shows on fibre.</p><p>Understanding the distinction between lab and field metrics is critical. A Lighthouse score run on a fast connection can look acceptable while CrUX data reveals that three-quarters of your mobile visitors wait over four seconds to see your main headline image. Fixing the real-world experience means measuring the right thing first.</p></section>
+    <section class="blk"><h2>Diagnosing LCP and INP Before You Touch Code</h2><p>Start with PageSpeed Insights to pull both lab diagnostics and field data for your highest-traffic pages, typically the home page and top service pages like kitchen renovations or basement finishing. Identify which element is the LCP candidate: it is usually the hero image, a large headline, or a background video poster. In Chrome DevTools, the Performance panel's LCP breakdown shows time to first byte, resource load delay, resource load duration, and element render delay, which tells you exactly where to intervene.</p><p>For INP, use the Interactions pane in DevTools and the Web Vitals extension to capture slow interactions on real pages. Common triggers on contractor sites include opening a quote form modal, filtering a project gallery, and tapping a hamburger menu that loads a heavy JavaScript bundle. Look for long tasks over 50 milliseconds and excessive DOM size, which frequently results from page builders nesting dozens of wrapper divs around each image.</p><ul><li>Run CrUX data at the origin level and page level to see which templates underperform.</li><li>Use Lighthouse in mobile emulation with throttling to reproduce field conditions.</li><li>Record a performance trace while interacting with your quote form and gallery filters.</li><li>Check server response times from Canadian hosting locations using WebPageTest.</li><li>Compare Core Web Vitals across your top five landing pages, not just the home page.</li></ul></section>
+    <section class="blk"><h2>Fixing LCP: Image Format, Sizing, and Delivery</h2><p>The fastest LCP win on a renovation site is serving properly sized, modern-format images. Convert hero and gallery images to AVIF or WebP, generate multiple widths using srcset and sizes attributes, and ensure the browser downloads only the version matching the visitor's viewport. A 4000-pixel-wide camera export displayed at 1200 pixels wastes bandwidth and delays rendering. Target hero images under 150 kilobytes where visual quality allows.</p><p>Never lazy-load the LCP image. Add fetchpriority="high" and loading="eager" to the hero, and preload it in the document head with a matching imagesrcset if you use responsive images. For background-image heroes, consider moving to an img element or preloading the CSS asset. On WordPress sites, plugins like Imagify or ShortPixel can automate conversion, but verify they are not also lazy-loading the above-the-fold image.</p><p>Deliver images through a CDN with Canadian edge presence to reduce latency for Toronto, Mississauga, and Durham Region visitors. If your hosting is a shared plan in the United States, time to first byte alone can add a second to LCP. Combine CDN delivery with a caching layer and ensure your server sends proper cache-control headers so repeat visitors load nearly instantly.</p></section>
+    <section class="blk"><h2>Fixing INP: Reducing Main-Thread Work</h2><p>Interaction to Next Paint measures how quickly your page responds to clicks, taps, and key presses. On renovation websites, the biggest offenders are page builders that enqueue jQuery, sliders, and animation libraries on every page. Audit your scripts with Chrome DevTools Coverage to see how much JavaScript goes unused, then dequeue plugins you no longer need. A single gallery lightbox library can add hundreds of kilobytes of parse and execute time.</p><p>Break up long tasks by deferring non-critical scripts and using requestIdleCallback for analytics and chat widgets that do not need to run immediately. Avoid third-party tags that fire synchronously in the head. For your quote form, use lightweight native validation rather than a heavy form builder, and debounce input handlers on any live search or filter feature in your project gallery.</p><p>Event delegation is essential for image grids. Attaching individual click listeners to 60 gallery thumbnails creates unnecessary work; attach one listener to the container instead. Also watch for layout shifts triggered by late-loading fonts or ads, which force the browser to recalculate and can delay interaction response. Serve fonts locally with font-display: swap and reserve space for dynamic elements.</p></section>
+    <section class="blk"><h2>Server-Side and Hosting Considerations for Ontario Contractors</h2><p>Many GTA renovation companies run on budget shared hosting that struggles under seasonal traffic. If your TTFB exceeds 600 milliseconds, no amount of image optimization will get LCP under 2.5 seconds. Consider managed WordPress hosting with PHP 8.2 or newer, object caching, and a CDN configured for Canadian visitors. Server-side rendering or static generation for your service pages eliminates database queries on every request and stabilizes INP by reducing hydration work.</p><p>Enable Brotli compression for text assets and HTTP/2 or HTTP/3 for multiplexed image delivery. Set long cache lifetimes for images and versioned assets so returning visitors get near-instant loads. If you use a CRM or booking widget embedded on the page, load it only when the user scrolls near it or clicks a call-to-action, rather than on initial page load.</p><p>Monitor server response times across Ontario cities using synthetic tools and alert when they degrade. During peak renovation season, when paid search campaigns drive traffic spikes, ensure your hosting plan scales. A slow booking form during a Google Ads campaign is a direct waste of ad spend and a poor experience for homeowners comparing contractors.</p></section>
+    <section class="blk"><h2>Measuring Field Data and Sustaining Improvements</h2><p>Fixes are only proven when field data improves. CrUX data updates monthly, so allow four to six weeks after deployment before drawing conclusions. Set up a RUM tool such as web-vitals library reporting to your analytics platform, segmented by device type and page template, so you can see whether mobile users in Brampton or Vaughan are experiencing slow interactions that desktop tests hide.</p><p>Track LCP, INP, and CLS at the 75th percentile, which is the threshold Google uses for Core Web Vitals assessment. Averages mask problems; the 75th percentile ensures you are improving the experience for the slowest quarter of visitors. Combine this with conversion data from your lead forms to correlate speed improvements with higher quote request rates.</p><p>Establish a performance budget for new pages: maximum image weight per template, limit on third-party scripts, and a cap on total JavaScript. Add these checks to your content publishing workflow so a new portfolio gallery does not reintroduce the same problems. For agencies managing multiple contractor clients across Ontario, template-level fixes scaled across sites deliver the biggest return.</p></section>
+    <section class="blk"><h2>Common Pitfalls and Trade-Offs on Image-Heavy Sites</h2><p>One frequent mistake is aggressive compression that introduces visible artefacts in before-and-after photos, undermining trust with homeowners evaluating workmanship. Use quality settings around 75 to 80 for WebP and 50 to 60 for AVIF, then verify visually on a calibrated display. Another trap is lazy-loading images that appear above the fold, which delays LCP rather than helping it.</p><p>Sliders and hero carousels are tempting for showcasing multiple projects, but they often load several large images at once and create INP problems through auto-advance scripts. A single strong hero image with a clear call-to-action typically performs better for both speed and conversion. If a carousel is required, load only the first slide eagerly and defer the rest until interaction.</p><p>Finally, avoid chasing a perfect Lighthouse score at the expense of functionality. A chat widget that boosts lead capture may be worth a small INP cost if it is loaded lazily and efficiently. Balance technical performance with business outcomes, and validate changes with real users rather than relying solely on lab metrics.</p></section>
+    <section class="blk"><h2>Prioritizing Fixes for Maximum Impact</h2><p>Sequence your work by expected impact and effort. Start with the LCP element on your home page and top service pages: compress, resize, convert to modern formats, preload, and remove lazy-loading. This alone often moves scores from poor to good. Next, remove unused JavaScript and defer third-party scripts, which typically produces the largest INP gains. Only then address smaller items like font loading and layout shift.</p><p>For Toronto and GTA renovation businesses running Google Ads and Local Services Ads, speed affects both organic rankings and paid conversion rates. A fast landing page reduces bounce, improves Quality Score signals, and increases form completion. Treat Core Web Vitals as a conversion optimization project, not just an SEO checkbox.</p><p>If your team lacks the technical capacity, book a consultation with a specialist who understands both performance engineering and the contractor marketing stack. Document what changed, monitor field data, and revisit quarterly as you add new project photos and marketing tags.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What Core Web Vitals thresholds should a renovation website target?</summary><p>Aim for Largest Contentful Paint under 2.5 seconds, Interaction to Next Paint under 200 milliseconds, and Cumulative Layout Shift under 0.1, measured at the 75th percentile of real-user data. These thresholds apply to mobile and desktop, and Google uses field data from the Chrome User Experience Report to assess them.</p></details>
+    <details class="fq"><summary>Why is my hero image slow even after I compressed it?</summary><p>Compression alone does not fix LCP if the image is still oversized, lazy-loaded, or delivered from a distant server. Check that the browser downloads a viewport-appropriate size via srcset, that loading is eager with high fetch priority, and that your CDN has Canadian edge presence. Time to first byte above 600 milliseconds also caps LCP.</p></details>
+    <details class="fq"><summary>How do I improve INP on a project gallery with many images?</summary><p>Use event delegation with a single listener on the gallery container instead of per-image handlers. Load only visible thumbnails, defer lightbox scripts until a click occurs, and avoid heavy animation libraries. Break long tasks by yielding to the main thread and debounce any filter inputs so interactions respond within 200 milliseconds.</p></details>
+    <details class="fq"><summary>Do Core Web Vitals affect local SEO rankings for contractors in Ontario?</summary><p>Yes. Page experience signals, including Core Web Vitals, are part of Google&#x27;s ranking systems and influence local pack and organic visibility. They also affect conversion rates: Toronto and GTA homeowners on mobile connections abandon slow pages, which reduces leads from both organic and paid campaigns.</p></details>
+    <details class="fq"><summary>How often should I recheck Core Web Vitals after fixing issues?</summary><p>Field data updates monthly, so wait four to six weeks after deployment before evaluating CrUX improvements. Use real-user monitoring to see changes sooner, segmented by device and template. Recheck quarterly and after major changes such as new galleries, plugins, or marketing tags that can reintroduce performance regressions.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Virtual Consult Quiz</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Growth Priority</h3>
+      <button type="button" class="qopt" data-v="Meta & Google Paid Funnel Scaling"><span>A</span><strong>Meta & Google Paid Funnel Scaling</strong></button>
+      <button type="button" class="qopt" data-v="Local SEO & AI Overview Authority"><span>B</span><strong>Local SEO & AI Overview Authority</strong></button>
+      <button type="button" class="qopt" data-v="Tracking, CAPI & CRM Automation"><span>C</span><strong>Tracking, CAPI & CRM Automation</strong></button>
+      <button type="button" class="qopt" data-v="Full Multi-Channel Growth Audit"><span>D</span><strong>Full Multi-Channel Growth Audit</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Contact Details</h3>
+      <div class="fld"><label for="vName">Full Name</label><input id="vName" placeholder="Your name" required></div>
+      <div class="fld"><label for="vPhone">Mobile Number</label><input id="vPhone" type="tel" placeholder="(647) 555-0199" required></div>
+      <button type="button" class="btn" id="vNext">Continue To Step 3 &rarr;</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Consultation Format &amp; City</h3>
+      <div class="fld"><label for="vMode">Preferred Format</label><select id="vMode"><option>Virtual Review (Fastest)</option><option>On-Site / Phone Follow-Up</option></select></div>
+      <div class="fld"><label for="vAddr">City / Postal Area</label><input id="vAddr" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="vSend">Request My Review &rarr;</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Confirmed</h3>
+      <p style="font-size:14px;color:#475569;margin:0">Thank you. Our Ontario specialist desk has received your details and will follow up promptly.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 Creative Marketing Inc. &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var st={source:'guides/core-web-vitals-lcp-and-inp-fixes-for-image-heavy-renovation-websites',domain:'creativemarketinginc.ca',pick:''};
+  function go(n){document.querySelectorAll('.st').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===String(n));});}
+  document.querySelectorAll('.qopt').forEach(function(b){b.addEventListener('click',function(){st.pick=b.getAttribute('data-v');go(2);});});
+  document.getElementById('vNext').addEventListener('click',function(){
+    var n=document.getElementById('vName').value.trim(),ph=document.getElementById('vPhone').value.trim();
+    if(!n||ph.replace(/\D/g,'').length<7){alert('Please enter your name and mobile number.');return;}
+    st.name=n;st.phone=ph;
+    try{navigator.sendBeacon('/api/lead',new Blob([JSON.stringify({...st,stage:'q2'})],{type:'application/json'}));}catch(e){}
+    go(3);
+  });
+  document.getElementById('vSend').addEventListener('click',async function(){
+    st.mode=document.getElementById('vMode').value;st.address=document.getElementById('vAddr').value.trim();
+    try{await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...st,stage:'complete'})});}catch(e){}
+    go(4);
+  });
+})();
+</script>
+</body></html>

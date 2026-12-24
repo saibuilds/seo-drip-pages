@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>RFQ Specification Package Templates for Canadian Procurement | InfoBuyers Canada</title>
+<meta name="description" content="Learn how to structure RFQ specification packages for multi-vendor Canadian procurement, covering CBSA CARM, Incoterms, CSA/ULC compliance, and AQL inspection.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/rfq-specification-package-templates-for-multi-vendor-canadian-procurement/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should a Canadian RFQ specification package include?", "acceptedAnswer": {"@type": "Answer", "text": "It should include a cover sheet with revision control, a scope statement, a technical specification with metric tolerances, a compliance annex covering CSA/cETL/ULC and bilingual labelling, a commercial schedule with Incoterms and payment terms, a landed-cost breakdown, and an inspection and acceptance section referencing AQL sampling."}}, {"@type": "Question", "name": "How do Incoterms affect multi-vendor quote comparison?", "acceptedAnswer": {"@type": "Answer", "text": "Incoterms determine who pays freight, insurance, duty, and brokerage. If vendors quote different terms, headline prices cannot be compared. Specify one preferred term, such as FOB or CIF, and require an optional DDP figure so freight and duty can be normalised into a landed-cost model for Ontario delivery."}}, {"@type": "Question", "name": "Which compliance marks should the RFQ require for electrical goods?", "acceptedAnswer": {"@type": "Answer", "text": "For most electrical and electronic products sold in Canada, require CSA or cETL marks, and ULC where fire or life-safety equipment is involved. Vendors should state the certification body, provide the certificate number, confirm the factory is listed, and supply bilingual English and French labelling proofs."}}, {"@type": "Question", "name": "How does CBSA CARM affect RFQ data requirements?", "acceptedAnswer": {"@type": "Answer", "text": "CARM places greater emphasis on accurate import data. The RFQ should require vendors to supply country of origin, six-digit HS classification, declared value, complete product descriptions, and certificates of origin where applicable. Identify who files the entry and what documents must arrive before shipment."}}, {"@type": "Question", "name": "What AQL inspection terms belong in an RFQ?", "acceptedAnswer": {"@type": "Answer", "text": "Specify ISO 2859-1 sampling with critical, major, and minor defect classifications and acceptable quality levels for each. State the inspection stage, the checks performed, whether a third-party agency will be appointed, and that the vendor bears re-inspection costs for failed lots."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "Building RFQ Specification Packages for Multi-Vendor Canadian Procurement", "item": "https://infobuyerscanada.ca/guides/rfq-specification-package-templates-for-multi-vendor-canadian-procurement/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>Building RFQ Specification Packages for Multi-Vendor Canadian Procurement</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>A complete RFQ specification package gives every Canadian vendor the same measurable requirements so quotes can be compared line by line. In Ontario and across Canada, that package should include a bill of materials, dimensional and performance tolerances, CSA/cETL/ULC and bilingual labelling requirements, Incoterms, HS classification guidance, CBSA CARM entry data, packaging and AQL inspection criteria, and a structured pricing schedule. Standardising these elements before you send the RFQ reduces clarification cycles, exposes hidden freight or duty costs, and lets procurement teams rank suppliers on total landed cost rather than headline unit price.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>Multi-vendor sourcing for importers, wholesalers, and e-commerce brands comparing factory-direct quotes across Canadian compliance and logistics requirements.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Bill of materials, tolerances, CSA/cETL/ULC marks, bilingual labelling, Incoterms, HS codes, and AQL inspection levels stated identically for every vendor.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Issuing a narrative RFQ without a pricing schedule or tolerance table, which makes quotes incomparable and hides freight, duty, and brokerage assumptions.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>Ontario buyers must account for CBSA CARM release data, provincial bilingual labelling expectations, and GTA warehouse receiving schedules when specifying delivery terms.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Build a master RFQ template, pilot it with two or three vendors, then refine tolerances and inspection clauses before scaling to a full multi-quote desk.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Why a Standardised RFQ Package Beats Email Quotes</h2><p>Multi-vendor procurement in Canada breaks down when each supplier quotes against a different interpretation of the requirement. One factory quotes FOB Shenzhen with no certification, another quotes DDP Toronto with an assumed HS code, and a third omits packaging entirely. The result is a spreadsheet of numbers that cannot be ranked. A structured RFQ specification package forces every vendor onto the same field of play by defining the product, the compliance evidence, the delivery terms, and the commercial schedule in one document set.</p><p>The package should be issued as a controlled revision with a clear response deadline, a named contact for clarifications, and a requirement that deviations be listed separately rather than embedded in the quote. That single rule prevents vendors from quietly substituting materials or skipping certification. It also gives your procurement desk a defensible audit trail when a Canadian importer needs to justify a supplier selection to internal stakeholders or a lender.</p><p>Standardisation pays off most at the comparison stage. When every quote arrives against the same line items, you can normalise freight, duty, brokerage, and inspection costs into a landed-cost model in Ontario without re-interpreting each vendor's assumptions. The template becomes a repeatable asset for future sourcing cycles.</p></section>
+    <section class="blk"><h2>Core Sections of a Canadian RFQ Specification Package</h2><p>A practical package contains a cover sheet, a scope statement, a technical specification, a compliance annex, a commercial schedule, and an inspection and acceptance section. The cover sheet identifies the revision, the buyer entity, the destination province, and the response format. The scope statement describes the product, annual or initial volume, and any variant or SKU structure the vendor must quote against.</p><p>The technical specification carries the measurable detail: dimensions in metric with tolerances, material grades, surface finish, performance ratings, and test methods. The compliance annex lists the Canadian marks and documentation required, such as CSA, cETL, ULC, or provincial electrical approval, plus bilingual English and French labelling and any applicable packaging and recycling obligations. The commercial schedule captures Incoterms, payment terms, lead time, MOQ, warranty, and a line-by-line price breakdown.</p><ul><li>Bill of materials with part numbers, material, and finish for every component.</li><li>Tolerance table stating nominal, minimum, and maximum values in metric units.</li><li>Compliance annex referencing CSA/cETL/ULC, bilingual labels, and test reports.</li><li>Pricing schedule broken into unit, tooling, packaging, freight, and inspection lines.</li><li>Deviation register where vendors must declare any non-conformance up front.</li></ul><p>Keeping these sections separate but cross-referenced stops vendors from burying critical assumptions inside a narrative response.</p></section>
+    <section class="blk"><h2>Specifying Product Compliance for Ontario and Canadian Markets</h2><p>Canadian product compliance is where multi-vendor RFQs most often fail. Electrical and electronic goods need the correct mark for the intended use: CSA or cETL for many consumer and commercial products, ULC for fire and life-safety equipment, and provincial approval where Ontario's electrical safety regime applies. The RFQ should require the vendor to state which certification body will issue the mark, provide the certificate number, and confirm that the factory is listed on the certification body's directory.</p><p>Bilingual labelling is a frequent gap. Consumer packaged goods sold in Canada generally require English and French text on the principal display panel, and the RFQ should include a label artwork requirement with a proof approval step before production. For food-contact, children's, or textile products, the package should reference the applicable Canadian safety regulations and require test reports from an accredited laboratory.</p><p>Chemical and material declarations matter too. Vendors should confirm compliance with Canadian prohibitions on certain substances and provide material safety data where relevant. Requiring this evidence at quote stage, rather than after purchase order, prevents costly rework, border delays, and rejected shipments at GTA receiving docks.</p></section>
+    <section class="blk"><h2>Incoterms, Freight, and Landed Cost in the RFQ</h2><p>Incoterms are the single biggest source of quote distortion in multi-vendor sourcing. If one vendor quotes EXW and another quotes DDP, the headline numbers are meaningless until freight, insurance, duty, and brokerage are normalised. The RFQ should specify a preferred Incoterm, commonly FOB port of loading or CIF for ocean shipments, and require vendors to quote that term while also providing an optional DDP figure for comparison.</p><p>Freight assumptions must be stated explicitly: container type, pallet dimensions, carton counts, gross and net weight, and whether the vendor will consolidate. Ocean and air options should be priced separately so the buyer can weigh transit time against cost. For Ontario-bound cargo, the package should identify the destination warehouse or 3PL and whether the vendor is responsible for booking to that point.</p><p>A landed-cost model built into the RFQ response sheet lets procurement compare vendors on total cost rather than unit price. Include lines for ocean or air freight, terminal handling, customs brokerage, duty, and inland transport to the GTA. When vendors complete the same schedule, the comparison becomes arithmetic rather than negotiation.</p></section>
+    <section class="blk"><h2>Customs Data and CBSA CARM Readiness</h2><p>Canadian importers now operate under CBSA's CARM environment, which changes how import data is captured and who is responsible for it. The RFQ package should require vendors to supply accurate commercial invoice data, including country of origin, HS classification at the six-digit level, declared value, and a complete product description. Inaccurate or vague descriptions are a common cause of CBSA examination and adjustment.</p><p>Ask vendors to confirm whether they will provide a certificate of origin and, where applicable, a preferential origin declaration under a Canadian trade agreement. For goods subject to anti-dumping or countervailing duties, the RFQ should require disclosure so the buyer can model the additional liability before awarding the order. Vendors should also state whether they will cooperate with a pre-shipment verification or a customs audit.</p><p>CARM also affects the importer's internal data flow. The package should identify who will file the entry, whether a customs broker is already appointed, and what documentation the vendor must send ahead of shipment so the release can be processed without delay at the border.</p></section>
+    <section class="blk"><h2>Quality Inspection and Acceptance Criteria in the Template</h2><p>Inspection clauses belong in the RFQ, not in a separate quality agreement negotiated after award. The package should specify the inspection standard, typically AQL sampling under ISO 2859-1, with critical, major, and minor defect classifications and the acceptable quality levels for each. Vendors must confirm they will accept a pre-shipment inspection and provide access to the production line and finished goods.</p><p>Define the inspection scope precisely: what is checked, at what stage, and by whom. Common elements include dimensional verification against the tolerance table, functional testing, packaging and labelling checks, carton drop tests, and a final random sample before shipment. If a third-party inspection agency will be used, name the agency or state that the buyer will appoint one and that the vendor bears re-inspection costs for failed lots.</p><p>Acceptance criteria should also cover documentation: test reports, certification evidence, and a packing list that matches the commercial invoice. Linking acceptance to payment milestones gives the buyer leverage and makes the inspection regime meaningful rather than ceremonial.</p></section>
+    <section class="blk"><h2>Supplier Vetting and Multi-Quote Comparison Workflow</h2><p>An RFQ package is only as good as the vendor pool it reaches. Before issuing, screen suppliers for business licence, export experience to Canada, certification history, and references from other Canadian buyers. A short vetting questionnaire covering factory capacity, quality management system, and prior CBSA or customs issues helps filter out vendors who cannot meet the specification.</p><p>Issue the RFQ to a controlled list, log every clarification, and circulate answers to all vendors so no one gains an information advantage. When responses arrive, score them against a weighted matrix covering technical compliance, commercial terms, lead time, quality evidence, and landed cost. Vendors who submit incomplete packages should be given one opportunity to correct, then ranked on what remains.</p><p>For Ontario buyers managing several categories, a multi-quote procurement desk can run parallel RFQs using the same template structure, which keeps comparison consistent across products and suppliers. Documenting the scoring rationale also supports later supplier reviews and renegotiation.</p></section>
+    <section class="blk"><h2>Common RFQ Mistakes and How to Correct Them</h2><p>The most frequent error is an RFQ that describes the product but omits the commercial schedule, leaving vendors to guess at Incoterms and payment terms. The correction is to attach a mandatory response spreadsheet with locked fields, so every quote arrives in the same structure and can be imported directly into a comparison model.</p><p>Another common failure is inconsistent units and tolerances. Mixing imperial and metric, or stating dimensions without tolerance, invites disputes at inspection. Standardise on metric, state tolerances explicitly, and require vendors to confirm their measurement method. Vague compliance language such as 'meets Canadian standards' should be replaced with named marks, standards, and documentation requirements.</p><ul><li>No deviation register, so vendors hide substitutions in the narrative.</li><li>Inspection clause added after award, weakening buyer leverage.</li><li>No landed-cost schedule, making headline prices misleading.</li><li>Missing bilingual label artwork requirement for Canadian retail.</li><li>Clarification answers shared with only one vendor, creating unfair advantage.</li></ul><p>Correcting these issues before the next sourcing cycle typically shortens award timelines and reduces post-award change orders.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>What should a Canadian RFQ specification package include?</summary><p>It should include a cover sheet with revision control, a scope statement, a technical specification with metric tolerances, a compliance annex covering CSA/cETL/ULC and bilingual labelling, a commercial schedule with Incoterms and payment terms, a landed-cost breakdown, and an inspection and acceptance section referencing AQL sampling.</p></details>
+    <details class="fq"><summary>How do Incoterms affect multi-vendor quote comparison?</summary><p>Incoterms determine who pays freight, insurance, duty, and brokerage. If vendors quote different terms, headline prices cannot be compared. Specify one preferred term, such as FOB or CIF, and require an optional DDP figure so freight and duty can be normalised into a landed-cost model for Ontario delivery.</p></details>
+    <details class="fq"><summary>Which compliance marks should the RFQ require for electrical goods?</summary><p>For most electrical and electronic products sold in Canada, require CSA or cETL marks, and ULC where fire or life-safety equipment is involved. Vendors should state the certification body, provide the certificate number, confirm the factory is listed, and supply bilingual English and French labelling proofs.</p></details>
+    <details class="fq"><summary>How does CBSA CARM affect RFQ data requirements?</summary><p>CARM places greater emphasis on accurate import data. The RFQ should require vendors to supply country of origin, six-digit HS classification, declared value, complete product descriptions, and certificates of origin where applicable. Identify who files the entry and what documents must arrive before shipment.</p></details>
+    <details class="fq"><summary>What AQL inspection terms belong in an RFQ?</summary><p>Specify ISO 2859-1 sampling with critical, major, and minor defect classifications and acceptable quality levels for each. State the inspection stage, the checks performed, whether a third-party agency will be appointed, and that the vendor bears re-inspection costs for failed lots.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>

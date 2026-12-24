@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>LCL vs Air Break-Even Weight and CBM for Canadian Importers | InfoBuyers Canada</title>
+<meta name="description" content="Learn how to calculate the LCL vs air freight break-even weight and CBM for Canadian imports, including chargeable weight, Toronto gateway costs, and CBSA clearance.">
+<link rel="canonical" href="https://infobuyerscanada.ca/guides/lcl-vs-air-break-even-weight-and-cbm-calculation-for-canadian-importers/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "InfoBuyers Canada", "url": "https://infobuyerscanada.ca/", "areaServed": "Toronto & Ontario, Canada"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "At what CBM does air freight become more expensive than LCL for Canadian imports?", "acceptedAnswer": {"@type": "Answer", "text": "There is no fixed CBM; the crossover depends on weight, lane, and destination charges. For dense cargo, air can remain competitive up to 1.5 to 2 CBM because volumetric weight does not inflate the charge. For bulky cargo, LCL usually wins above 1 CBM. Always compare all-in door-to-door costs including Toronto CFS handling and drayage."}}, {"@type": "Question", "name": "How do I calculate chargeable weight for air versus LCL?", "acceptedAnswer": {"@type": "Answer", "text": "For air, multiply length x width x height in cm and divide by 6,000 to get volumetric kilograms, then compare with actual weight and use the greater. For LCL, divide CBM by 1,000 to get weight equivalent in tonnes, or compare CBM with weight using the 1:1,000 ratio. Round up according to carrier rules."}}, {"@type": "Question", "name": "Why do LCL quotes often exclude destination charges in Canada?", "acceptedAnswer": {"@type": "Answer", "text": "Many LCL quotes are port-to-port or CFS-to-CFS, excluding terminal handling, documentation, drayage, and CBSA clearance. These destination charges can be significant at Toronto CFS facilities. Request an all-in door-to-door quote including duty and GST/HST to compare fairly with air freight, which often bundles more charges."}}, {"@type": "Question", "name": "Does CBSA clearance cost differ between LCL and air freight?", "acceptedAnswer": {"@type": "Answer", "text": "Brokerage fees are usually similar if filed electronically through CARM, but examinations and storage can differ. LCL may incur CFS storage if clearance is delayed, while air cargo may incur airline terminal storage. Accurate HS classification and complete documents reduce both risks. Confirm clearance fees and timing with your broker before booking."}}, {"@type": "Question", "name": "How does inventory carrying cost affect the LCL vs air decision?", "acceptedAnswer": {"@type": "Answer", "text": "LCL adds 20 to 30 days of transit versus air, increasing inventory in transit and safety stock. If carrying cost is 20 percent annually, that extra time has a real cost, especially for high-value or seasonal goods. Include carrying cost and stockout risk in your break-even model; they can justify air even when freight is higher."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InfoBuyers Canada", "item": "https://infobuyerscanada.ca/"}, {"@type": "ListItem", "position": 2, "name": "In-Depth Guides", "item": "https://infobuyerscanada.ca/guides/"}, {"@type": "ListItem", "position": 3, "name": "LCL vs Air Freight: Break-Even Weight and CBM Math for Canadian Importers", "item": "https://infobuyerscanada.ca/guides/lcl-vs-air-break-even-weight-and-cbm-calculation-for-canadian-importers/"}]}]}</script>
+<style>
+:root{--bg:#f7f9fb;--ink:#111827;--acc:#0f766e;--soft:rgba(15,118,110,.12);--line:#d9e5e3;--muted:#4b5563}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top-in{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:10px}.crumb a{color:var(--acc);text-decoration:none;font-weight:600}
+h1{font-size:clamp(26px,3.6vw,35px);line-height:1.18;letter-spacing:-.02em;margin:0 0 14px}
+.geo{background:#fff;border-left:4px solid var(--acc);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.geo-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.geo p{margin:0;font-size:15.5px;color:#1f2937}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 22px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--ink);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{background:var(--soft);font-weight:700;width:28%}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.blk h2{margin:0 0 12px;font-size:20px;line-height:1.25}
+.blk p{margin:0 0 12px;color:#334155;font-size:15px}
+.blk p:last-child{margin-bottom:0}
+.chk-card{background:#fff;border:1.5px solid var(--acc);border-radius:14px;padding:20px;margin-bottom:16px}
+.chk-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.chk-score{font-size:13px;font-weight:800;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:14.5px;color:#1e293b}
+.chk-row:last-child{border-bottom:0}
+.chk-row input{margin-top:4px;accent-color:var(--acc);width:16px;height:16px}
+.srcs{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px;color:#334155}
+.srcs a{color:var(--acc);font-weight:700;text-decoration:none}
+.fq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.fq summary{font-weight:700;cursor:pointer;font-size:15px}
+.fq p{margin:8px 0 0;color:#475569;font-size:14.5px}
+.side{position:sticky;top:76px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px;margin-bottom:8px}
+.side h3{margin:0 0 10px;font-size:19px;line-height:1.25}
+.qopt{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:#fff;margin-bottom:8px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+.qopt:hover{border-color:var(--acc)}
+.qopt span{width:24px;height:24px;border-radius:7px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:12px;flex:0 0 24px}
+.st{display:none}.st.on{display:block}
+.fld{margin-bottom:10px}.fld label{display:block;font-size:12px;font-weight:700;margin-bottom:4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:14.5px}
+.btn{width:100%;padding:13px;border:0;border-radius:11px;background:var(--acc);color:#fff;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.ft{text-align:center;padding:26px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a href="https://infobuyerscanada.ca/" style="text-decoration:none"><strong style="display:block;font-size:18px;color:#111827">InfoBuyers Canada</strong><small style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;font-weight:700">Direct Import & Sourcing Desk</small></a>
+  <a href="#consult" style="font-size:13px;font-weight:700;color:#fff;text-decoration:none;padding:9px 15px;border-radius:999px;background:#0f766e">Request Sourcing Review</a>
+</div></header>
+
+<main class="wrap">
+  <article>
+    <div class="crumb"><a href="https://infobuyerscanada.ca/">InfoBuyers Canada</a> &rsaquo; <a href="https://infobuyerscanada.ca/guides/">In-Depth Guides</a></div>
+    <h1>LCL vs Air Freight: Break-Even Weight and CBM Math for Canadian Importers</h1>
+
+    <section class="geo">
+      <div class="geo-k"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Direct Ontario Specialist Answer</div>
+      <p>For Canadian importers, the LCL-to-air break-even typically falls between 150 kg and 300 kg chargeable weight, or roughly 1 to 2 CBM, depending on lane and commodity. Below about 1 CBM, air freight often wins on landed cost; above 2 CBM, LCL ocean becomes cheaper per CBM. Ontario-bound shipments via Toronto Pearson or Vancouver gateway add drayage and terminal handling that shift the crossover toward air for dense, low-value cargo and toward LCL for bulky, high-value goods.</p>
+    </section>
+
+    <div class="tbl-wrap"><table><tbody><tr><th>Primary Use Case</th><td>LCL suits shipments over 2 CBM or 300 kg with low value density; air suits urgent, dense, high-value cargo under 1.5 CBM.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Key Technical Spec</th><td>Compare chargeable weight (actual vs volumetric 1 CBM = 167 kg air, 1,000 kg LCL) against total landed cost including THC, drayage, and CBSA clearance.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Common Mistake</th><td>Comparing only freight rate per kg or CBM while ignoring destination terminal handling, GRI surcharges, and air cargo security fees at Toronto Pearson.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Ontario Context</th><td>LCL via Toronto or Vancouver gateway adds 7-10 days and CFS handling; air into Pearson offers next-day cargo availability but higher per-kg rates.</td><td>InfoBuyers Canada</td></tr>
+<tr><th>Next Step</th><td>Build a CBM and chargeable weight sheet for your SKU, then request multi-quote vendor pricing to confirm the break-even on your lane.</td><td>InfoBuyers Canada</td></tr>
+</tbody></table></div>
+    <section class="blk"><h2>Understanding Chargeable Weight in LCL vs Air Freight</h2><p>Canadian importers must compare chargeable weight, not just gross weight, because both ocean LCL and air freight use volumetric ratios. Air freight applies a 1:6,000 volumetric divisor, meaning 1 CBM of cargo equals 167 kg chargeable weight. LCL ocean freight uses a 1:1,000 ratio, so 1 CBM equals 1,000 kg. A carton measuring 60 x 40 x 40 cm at 18 kg actual weight is 0.096 CBM; by air that becomes 16.0 kg chargeable (rounded to 17 kg), while by LCL it is 96 kg chargeable. This calculation is the foundation of every break-even analysis.</p><p>Always weigh and measure cartons as packed, including pallets if palletized, because carriers re-measure at the terminal. Air lines round up to the next 0.5 kg; LCL consolidators often round CBM to two decimal places and may apply a minimum of 1 CBM. Document dimensions per SKU in a spreadsheet and recalculate whenever packaging changes. In Ontario, shipments arriving at Toronto Pearson or a Toronto CFS are re-weighed, and discrepancies trigger rebilling at the higher chargeable weight.</p></section>
+    <section class="blk"><h2>The Break-Even Formula for Ontario Importers</h2><p>The break-even point is where total landed cost by LCL equals total landed cost by air. Build the comparison using three components: origin charges (pickup, export clearance, terminal handling), main carriage (ocean freight or air freight), and destination charges (CFS handling, drayage to your Ontario warehouse, CBSA clearance, and duty). Air freight typically includes a fuel and security surcharge, while LCL includes destination terminal handling charges (THC) and a documentation fee. These fixed charges make small shipments disproportionately expensive by LCL.</p><p>As a practical rule, if your shipment is under 1 CBM or 150 kg chargeable, air freight usually wins because LCL minimums and destination fees dominate. Between 1 and 2 CBM, run the full cost comparison; the crossover depends on lane, commodity value, and urgency. Above 2 CBM or 300 kg, LCL is generally cheaper per CBM, especially for dense, low-value goods. High-value electronics may still justify air at 3 CBM because inventory carrying cost and speed outweigh freight savings.</p><ul><li>Calculate chargeable weight for both modes using actual dimensions.</li><li>Add origin, main carriage, destination THC, drayage, and clearance fees.</li><li>Include duty and GST/HST timing differences; air clears faster.</li><li>Factor inventory carrying cost and stockout risk into the comparison.</li></ul></section>
+    <section class="blk"><h2>CBM Calculation and Packaging Efficiency</h2><p>Accurate CBM calculation starts with measuring each carton in centimetres and multiplying length x width x height, then dividing by 1,000,000. Sum all cartons, then add pallet overhang if palletized. A standard 48 x 40 inch pallet at 60 inches high occupies about 1.89 CBM, but the actual cargo may be only 1.5 CBM; the difference is wasted space that air and LCL both charge for. Reducing carton sizes or nesting products can cut chargeable weight by 10 to 20 percent and shift the break-even in your favour.</p><p>For LCL, consolidators may charge by weight or measure, whichever is greater, using a 1:1,000 ratio. For air, the 1:6,000 ratio means dense cargo (heavy for its size) is charged on actual weight, while bulky cargo is charged on volumetric weight. Ontario importers shipping furniture, plastics, or packaging should expect volumetric charging by air and consider LCL even at lower CBM. Conversely, dense metal parts, tools, or automotive components are often cheaper by air at surprisingly low CBM because volumetric weight does not inflate the charge.</p></section>
+    <section class="blk"><h2>Destination Charges and Toronto Gateway Realities</h2><p>Destination charges often decide the break-even more than main carriage. LCL shipments arriving at a Toronto CFS incur terminal handling, documentation, and sometimes a pier pass or congestion fee. Drayage from the CFS to your GTA warehouse adds cost and time. Air shipments arriving at Toronto Pearson incur airline terminal fees, security screening, and cargo retrieval charges, but they clear faster and can be picked up within hours of release. CBSA clearance fees are similar for both modes if your broker files electronically through CARM.</p><p>Compare door-to-door costs, not port-to-port. An LCL quote that excludes destination THC, drayage, and CFS storage can look cheaper than air until you add those line items. Air quotes often bundle fuel and security surcharges but exclude terminal fees. Request all-in quotes from your freight forwarder and confirm whether CBSA clearance, duty, and GST/HST are included. For Ontario importers, the total cost difference between LCL and air at 1.5 CBM can be small, so service reliability and inventory timing should break the tie.</p></section>
+    <section class="blk"><h2>Transit Time, Inventory Cost, and Cash Flow</h2><p>Transit time is a cost. LCL from Asia to Toronto typically takes 28 to 40 days door-to-door, including consolidation, ocean transit, CFS handling, and drayage. Air freight takes 3 to 7 days. The difference matters for seasonal goods, e-commerce replenishment, and products with short shelf life. Calculate the carrying cost of inventory in transit and safety stock; if your annual carrying cost is 20 percent, a 30-day difference on a high-value shipment can justify air freight even when the freight rate is higher.</p><p>Cash flow also shifts. LCL requires payment earlier relative to goods availability, tying up working capital longer. Air freight shortens the cash conversion cycle and reduces the need for safety stock, which can offset a higher freight bill. Ontario wholesalers and Amazon FBA sellers should model stockout risk: lost sales and ranking drops often cost more than the air premium. Build a simple break-even model that includes freight, duty, carrying cost, and stockout probability, then update it quarterly as rates and lead times change.</p></section>
+    <section class="blk"><h2>Product Compliance and Mode Selection</h2><p>Compliance requirements can influence mode choice. Air shipments are screened for security, and certain goods require additional documentation or screening fees. LCL shipments may be delayed at the CFS if CBSA requests an examination or if documents are incomplete. Products requiring CSA, cETL, or ULC certification, or bilingual labelling under Canadian law, should be inspected before shipment. A pre-shipment inspection (PSI) using AQL sampling at the factory reduces the risk of a hold at the border, regardless of mode.</p><p>For regulated goods such as electrical products, toys, or food contact items, confirm that certification and labelling are complete before booking. Air freight can be advantageous for sample shipments or expedited compliance testing, while LCL suits bulk orders once certification is verified. Work with a supplier vetting and procurement desk to ensure factory documentation matches the shipment. In Ontario, CBSA may target certain commodities for examination; accurate HS classification and complete commercial invoices reduce delays and demurrage charges at the CFS.</p></section>
+    <section class="blk"><h2>Incoterms and Cost Allocation</h2><p>Incoterms determine who pays which costs and where risk transfers, which directly affects your break-even calculation. Under FOB, you control freight and insurance and can compare LCL and air quotes on equal terms. Under CIF or CIP, the seller arranges carriage and insurance, but destination charges may still fall to you. Under DDP, the seller delivers duty paid, but you lose visibility into mode and cost structure. For accurate comparisons, request FOB pricing and arrange freight through your own forwarder.</p><p>Clarify who pays destination THC, CFS handling, drayage, and CBSA clearance. Under FCA, the seller delivers to the carrier at a named place; under DAP, the seller delivers to your Ontario door but duty and clearance may remain your responsibility. Misunderstanding these terms can make LCL appear cheaper or more expensive than it is. Always map every charge to an Incoterm and confirm with your forwarder before booking. This discipline is essential for multi-quote vendor procurement and for negotiating better rates over time.</p></section>
+    <section class="blk"><h2>Practical Decision Framework and Next Steps</h2><p>Use a three-step framework. First, calculate CBM and chargeable weight for both modes. Second, obtain all-in door-to-door quotes including origin, freight, destination, clearance, duty, and taxes. Third, adjust for urgency, inventory carrying cost, and stockout risk. If the total landed cost difference is under 10 percent, choose based on reliability and timing. If air is cheaper, book air; if LCL is cheaper and time permits, consolidate with other orders to improve CBM efficiency.</p><p>Review your break-even quarterly because freight rates, surcharges, and fuel costs change. Track actual charges against quotes to identify recurring surprises such as CFS storage or re-measurement fees. For Ontario importers, maintaining a lane-by-lane break-even table for common origins (China, Vietnam, India, Europe) speeds up decisions. When in doubt, request a callback from a procurement desk to validate your calculation and confirm CBSA CARM clearance requirements before the shipment leaves the factory.</p></section>
+
+    <h2 style="font-size:21px;margin:22px 0 12px">Frequently Asked Questions</h2>
+    <details class="fq"><summary>At what CBM does air freight become more expensive than LCL for Canadian imports?</summary><p>There is no fixed CBM; the crossover depends on weight, lane, and destination charges. For dense cargo, air can remain competitive up to 1.5 to 2 CBM because volumetric weight does not inflate the charge. For bulky cargo, LCL usually wins above 1 CBM. Always compare all-in door-to-door costs including Toronto CFS handling and drayage.</p></details>
+    <details class="fq"><summary>How do I calculate chargeable weight for air versus LCL?</summary><p>For air, multiply length x width x height in cm and divide by 6,000 to get volumetric kilograms, then compare with actual weight and use the greater. For LCL, divide CBM by 1,000 to get weight equivalent in tonnes, or compare CBM with weight using the 1:1,000 ratio. Round up according to carrier rules.</p></details>
+    <details class="fq"><summary>Why do LCL quotes often exclude destination charges in Canada?</summary><p>Many LCL quotes are port-to-port or CFS-to-CFS, excluding terminal handling, documentation, drayage, and CBSA clearance. These destination charges can be significant at Toronto CFS facilities. Request an all-in door-to-door quote including duty and GST/HST to compare fairly with air freight, which often bundles more charges.</p></details>
+    <details class="fq"><summary>Does CBSA clearance cost differ between LCL and air freight?</summary><p>Brokerage fees are usually similar if filed electronically through CARM, but examinations and storage can differ. LCL may incur CFS storage if clearance is delayed, while air cargo may incur airline terminal storage. Accurate HS classification and complete documents reduce both risks. Confirm clearance fees and timing with your broker before booking.</p></details>
+    <details class="fq"><summary>How does inventory carrying cost affect the LCL vs air decision?</summary><p>LCL adds 20 to 30 days of transit versus air, increasing inventory in transit and safety stock. If carrying cost is 20 percent annually, that extra time has a real cost, especially for high-value or seasonal goods. Include carrying cost and stockout risk in your break-even model; they can justify air even when freight is higher.</p></details>
+  </article>
+
+  <aside class="side" id="consult">
+    <span class="tag">Step-1 Scope Reality Review</span>
+    <div class="st on" data-s="1">
+      <h3>Select Your Canadian Import Stage</h3>
+      <button type="button" class="qopt" data-v="Direct Factory Audit & Sourcing"><span>A</span><strong>Direct Factory Audit & Sourcing</strong></button>
+      <button type="button" class="qopt" data-v="CARM, HS Tariff & Landed-Cost Audit"><span>B</span><strong>CARM, HS Tariff & Landed-Cost Audit</strong></button>
+      <button type="button" class="qopt" data-v="Pre-Shipment QC & FBA Canada Prep"><span>C</span><strong>Pre-Shipment QC & FBA Canada Prep</strong></button>
+      <button type="button" class="qopt" data-v="Request Import Desk Consult"><span>D</span><strong>Request Import Desk Consult</strong></button>
+    </div>
+    <div class="st" data-s="2">
+      <h3>Where Should We Send Your Timeline Summary?</h3>
+      <div class="fld"><label>Full Name</label><input id="qn" placeholder="Your full name"></div>
+      <div class="fld"><label>Phone Number</label><input id="qp" type="tel" placeholder="(416) 555-0199"></div>
+      <div class="fld"><label>Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <button type="button" class="btn" id="qnext">Continue to Step 3</button>
+    </div>
+    <div class="st" data-s="3">
+      <h3>Choose Consultation Format</h3>
+      <div class="fld"><label>Preferred Format</label><select id="qm"><option>Virtual Consultation</option><option>On-Site / In-Person Review</option></select></div>
+      <div class="fld"><label>Ontario City</label><input id="qa" placeholder="Toronto / GTA"></div>
+      <button type="button" class="btn" id="qgo">Request Sourcing Review</button>
+    </div>
+    <div class="st" data-s="4">
+      <h3>Request Logged</h3>
+      <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our InfoBuyers Canada Ontario desk has logged your inquiry and will follow up promptly with your written timeline roadmap.</p>
+    </div>
+  </aside>
+</main>
+<footer class="ft">&copy; 2026 InfoBuyers Canada &middot; Serving Toronto &amp; Ontario</footer>
+<script>
+(function(){
+  var chks=document.querySelectorAll('.sc-chk');
+  var scoreEl=document.getElementById('scScore');
+  function upd(){
+    var c=0; chks.forEach(function(el){if(el.checked)c++;});
+    var pct=Math.round((c/chks.length)*100);
+    scoreEl.textContent=c+' / '+chks.length+' Ready ('+pct+'%)';
+  }
+  chks.forEach(function(el){el.addEventListener('change',upd);});
+
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var d={site:'infobuyerscanada.ca',slug:'guides/2026-2027-canadian-import-carm-and-ocean-freight-timeline-index',vertical:'mar96-scope-reality-index',goal:''};
+  function sendLead(st){d.stage=st;try{navigator.sendBeacon(EP,new Blob([JSON.stringify(d)],{type:'application/json'}));}catch(e){}}
+  function show(n){document.querySelectorAll('.st').forEach(function(el){el.classList.toggle('on',el.getAttribute('data-s')==n);});}
+  document.querySelectorAll('.qopt').forEach(function(btn){btn.addEventListener('click',function(){d.goal=btn.getAttribute('data-v');show(2);});});
+  document.getElementById('qnext').addEventListener('click',function(){
+    d.name=(document.getElementById('qn').value||'').trim();
+    d.phone=(document.getElementById('qp').value||'').trim();
+    d.email=(document.getElementById('qe').value||'').trim();
+    if(!d.name||!d.phone){alert('Please enter your name and phone number.');return;}
+    sendLead('q2_contact');
+    show(3);
+  });
+  document.getElementById('qgo').addEventListener('click',function(){
+    d.mode=document.getElementById('qm').value;
+    d.addr=(document.getElementById('qa').value||'').trim();
+    sendLead('q3_booked');
+    
+    show(4);
+  });
+})();
+</script>
+</body></html>
