@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:40:00",
+  "updated_at": "2026-12-24T01:05:00",
   "pages": [
     {
       "site": "cabinetspray.ca",
@@ -5095,6 +5095,846 @@
       "url": "https://torontobuildingsupply.ca/guides/moisture-resistant-greenboard-and-cement-board-for-wet-areas/",
       "title": "Moisture-Resistant Drywall vs. Cement Board | Toronto Building Supply",
       "description": "Throughout the Greater Toronto and Hamilton Area, GTA general contractors, millwork shops, and framing crews achieve lasting value on Choosing the Right Wet-A",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/apartment-pantry-cabinet-conversion-toronto-condos/",
+      "url": "https://closetdepot.ca/guides/apartment-pantry-cabinet-conversion-toronto-condos/",
+      "title": "Apartment Pantry Cabinet Conversion for Toronto Condos | Closet Depot",
+      "description": "Turn an apartment pantry cabinet or utility closet into organized kitchen storage for Toronto condos. Learn door options, pull-outs, heights and condo board rules.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/attic-and-sloped-ceiling-closet-organizers-older-gta-homes/",
+      "url": "https://closetdepot.ca/guides/attic-and-sloped-ceiling-closet-organizers-older-gta-homes/",
+      "title": "Attic & Sloped Ceiling Closet Organizers for Older GTA Homes | Closet Depot",
+      "description": "How to fit organizers in attic and sloped-ceiling closets in older GTA homes: knee-wall drawers, hanging heights, moisture checks, permits and sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/basement-storage-room-built-in-shelving-systems-gta/",
+      "url": "https://closetdepot.ca/guides/basement-storage-room-built-in-shelving-systems-gta/",
+      "title": "Basement Storage Room Shelving Systems in the GTA | Closet Depot",
+      "description": "Plan basement storage room built-in shelving in the GTA: moisture checks, materials, shelf depths, layout sequencing, and permits for a durable, organized space.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/closet-organizer-installation-in-occupied-condos-elevator-booking/",
+      "url": "https://closetdepot.ca/guides/closet-organizer-installation-in-occupied-condos-elevator-booking/",
+      "title": "Condo Closet Install: Elevator Booking & Logistics | Closet Depot",
+      "description": "Learn how elevator booking, building insurance and crew scheduling work for closet organizer installation in occupied Toronto and GTA condos, with practical tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/closet-ventilation-and-humidity-control-for-ontario-basements/",
+      "url": "https://closetdepot.ca/guides/closet-ventilation-and-humidity-control-for-ontario-basements/",
+      "title": "Closet Ventilation & Humidity Control in Ontario Basements | Closet Depot",
+      "description": "Learn how to ventilate basement closets and control humidity in Toronto and GTA homes, with practical tips for custom storage and moisture prevention.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/condo-bedroom-closet-sliding-door-organizer-replacement/",
+      "url": "https://closetdepot.ca/guides/condo-bedroom-closet-sliding-door-organizer-replacement/",
+      "title": "Condo Closet Sliding Door Organizer Replacement Guide | Closet Depot",
+      "description": "How Toronto condo owners can replace sliding closet doors and reorganize bedroom storage, including track measuring, panel materials, sequencing and building rules.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/condo-entry-closet-coat-and-shoe-storage-downtown-toronto/",
+      "url": "https://closetdepot.ca/guides/condo-entry-closet-coat-and-shoe-storage-downtown-toronto/",
+      "title": "Condo Entry Closet Storage: Coat & Shoe Ideas | Closet Depot",
+      "description": "Smart storage for a downtown Toronto condo entry closet: slim coat and shoe layouts, benches, hooks and vertical space that fit narrow front halls.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/condo-walk-in-closet-conversion-from-reach-in-toronto/",
+      "url": "https://closetdepot.ca/guides/condo-walk-in-closet-conversion-from-reach-in-toronto/",
+      "title": "Condo Walk-In Closet Conversion in Toronto | Closet Depot",
+      "description": "How to convert a condo reach-in closet into a walk-in in Toronto: wall removal, permits, storage depth, lighting and a realistic sequence for GTA condos.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/craft-room-and-hobby-storage-closet-built-ins-gta/",
+      "url": "https://closetdepot.ca/guides/craft-room-and-hobby-storage-closet-built-ins-gta/",
+      "title": "Craft Room & Hobby Storage Closets in the GTA | Closet Depot",
+      "description": "Plan craft room and hobby closet built-ins for GTA homes: shelving depth, work surfaces, lighting, ventilation and storage for fabric, tools and supplies.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/custom-closet-lighting-motion-sensor-led-strips-guide/",
+      "url": "https://closetdepot.ca/guides/custom-closet-lighting-motion-sensor-led-strips-guide/",
+      "title": "Motion Sensor LED Closet Lighting: GTA Guide | Closet Depot",
+      "description": "Plan motion sensor LED strips for Toronto and GTA closets: placement heights, power options, sensor timing, shelf and drawer details, and installation sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/garage-overhead-ceiling-storage-racks-and-wall-systems-ontario/",
+      "url": "https://closetdepot.ca/guides/garage-overhead-ceiling-storage-racks-and-wall-systems-ontario/",
+      "title": "Garage Overhead Ceiling Storage Racks & Wall Systems | Ontario | Closet Depot",
+      "description": "Plan garage overhead ceiling storage racks and wall systems for Ontario homes: ceiling clearance, load limits, rail spacing, slatwall and sequencing tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/garage-sports-equipment-and-bike-storage-wall-systems-gta/",
+      "url": "https://closetdepot.ca/guides/garage-sports-equipment-and-bike-storage-wall-systems-gta/",
+      "title": "Garage Sports Equipment & Bike Storage Wall Systems | GTA | Closet Depot",
+      "description": "Plan a garage wall storage system for bikes, skis, hockey gear and sports equipment in Toronto and the GTA. Compare wall tracks, overhead racks and layout tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/garage-tire-and-seasonal-storage-cabinets-winter-ontario/",
+      "url": "https://closetdepot.ca/guides/garage-tire-and-seasonal-storage-cabinets-winter-ontario/",
+      "title": "Garage Tire & Seasonal Storage Cabinets for Ontario Winters | Closet Depot",
+      "description": "Plan garage tire racks and seasonal storage cabinets for Ontario winters: humidity, cold, snow-salt, sizing and layout tips for Toronto and GTA homes.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/home-gym-and-yoga-equipment-storage-closet-organizers/",
+      "url": "https://closetdepot.ca/guides/home-gym-and-yoga-equipment-storage-closet-organizers/",
+      "title": "Home Gym & Yoga Equipment Storage Closet Organizers | Closet Depot",
+      "description": "Plan a closet organizer for home gym and yoga equipment in Toronto and the GTA, with sturdy shelving, pegboards, bench storage and moisture-safe layout tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/kitchen-pantry-pull-out-shelving-and-deep-drawer-organizers/",
+      "url": "https://closetdepot.ca/guides/kitchen-pantry-pull-out-shelving-and-deep-drawer-organizers/",
+      "title": "Kitchen Pantry Pull-Out Shelving & Deep Drawer Organizers | Closet Depot",
+      "description": "Learn how pull-out pantry shelving and deep drawer organizers work in Toronto and GTA kitchens, from cabinet widths to hardware and installation sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/laundry-room-folding-counter-and-closet-cabinetry-gta/",
+      "url": "https://closetdepot.ca/guides/laundry-room-folding-counter-and-closet-cabinetry-gta/",
+      "title": "Laundry Room Folding Counter & Cabinet Design Guide | Closet Depot",
+      "description": "How to plan a laundry room folding counter and closet cabinetry in the GTA: dimensions, materials, plumbing, venting, sequence and storage ideas for Ontario homes.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/mens-suit-and-dress-shirt-closet-storage-guide/",
+      "url": "https://closetdepot.ca/guides/mens-suit-and-dress-shirt-closet-storage-guide/",
+      "title": "Men's Suit and Dress Shirt Closet Storage Guide | Closet Depot",
+      "description": "A practical GTA guide to storing men's suits, dress shirts, and ties: rod spacing, shelf heights, cedar and ventilation basics, plus Toronto and condo humidity tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/mudroom-boot-drying-and-wet-gear-storage-ontario-winters/",
+      "url": "https://closetdepot.ca/guides/mudroom-boot-drying-and-wet-gear-storage-ontario-winters/",
+      "title": "Mudroom Boot Drying & Wet Gear Storage for Ontario Winters | Closet Depot",
+      "description": "Plan a mudroom that handles wet boots, slush and salt: raised drying zones, drainage, durable finishes and organized storage for Toronto and GTA winters.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/mudroom-locker-bench-cubbies-for-large-families-gta/",
+      "url": "https://closetdepot.ca/guides/mudroom-locker-bench-cubbies-for-large-families-gta/",
+      "title": "Mudroom Locker Bench Cubbies for Large Families | GTA | Closet Depot",
+      "description": "How to plan mudroom lockers, benches and cubbies for a large family in Toronto and the GTA: sizing, sequencing, materials, ventilation and winter gear storage.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/nursery-and-baby-clothes-closet-organization-built-ins/",
+      "url": "https://closetdepot.ca/guides/nursery-and-baby-clothes-closet-organization-built-ins/",
+      "title": "Nursery Closet Organization: Built-Ins for Baby Clothes | Closet Depot",
+      "description": "Plan a built-in nursery closet with adjustable rods, drawer stacks and safe hardware so baby clothes stay organized now and the system adapts as your child grows.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/open-concept-wardrobe-wall-systems-for-lofts-toronto/",
+      "url": "https://closetdepot.ca/guides/open-concept-wardrobe-wall-systems-for-lofts-toronto/",
+      "title": "Open Concept Wardrobe Wall Systems for Toronto Lofts | Closet Depot",
+      "description": "How open concept wardrobe wall systems work in Toronto lofts: dimensions, materials, lighting, permits and layout tips for exposed storage that looks intentional.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/primary-bedroom-walk-in-closet-island-storage-layouts/",
+      "url": "https://closetdepot.ca/guides/primary-bedroom-walk-in-closet-island-storage-layouts/",
+      "title": "Walk-In Closet Island Layouts for GTA Bedrooms | Closet Depot",
+      "description": "Plan a walk-in closet island for your primary bedroom: dimensions, clearance, drawer layout and electrical rough-ins for Toronto and GTA homes and condos.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/reach-in-closet-sliding-barn-door-organizer-layouts/",
+      "url": "https://closetdepot.ca/guides/reach-in-closet-sliding-barn-door-organizer-layouts/",
+      "title": "Reach-In Closet Barn Door Organizer Layouts | GTA | Closet Depot",
+      "description": "Plan a reach-in closet with sliding barn doors: track clearance, functional depths, interior layouts for GTA homes and condos, plus code and humidity considerations.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/seasonal-clothing-rotation-storage-closet-systems-ontario/",
+      "url": "https://closetdepot.ca/guides/seasonal-clothing-rotation-storage-closet-systems-ontario/",
+      "title": "Seasonal Clothing Storage & Closet Rotation Systems Ontario | Closet Depot",
+      "description": "Build a seasonal clothing rotation system for a GTA closet: off-season zones, reach-in and walk-in layouts, cedar, labels and humidity control in Ontario.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "closetdepot.ca",
+      "path": "/guides/teen-bedroom-closet-organizers-adjustable-hanging-gta/",
+      "url": "https://closetdepot.ca/guides/teen-bedroom-closet-organizers-adjustable-hanging-gta/",
+      "title": "Adjustable Closet Organizers for Teen Bedrooms | GTA | Closet Depot",
+      "description": "Adjustable hanging systems for teen bedroom closets in Toronto and the GTA: sizing, hardware, zones, install timing, and common headaches on older homes and condos.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/ada-and-aoda-accessible-retail-shelving-heights-ontario/",
+      "url": "https://commercialfixtures.ca/guides/ada-and-aoda-accessible-retail-shelving-heights-ontario/",
+      "title": "Accessible Retail Shelving Heights: ADA vs AODA Ontario | CommercialFixtures",
+      "description": "Compare ADA reach limits with AODA requirements for retail shelving heights in Ontario. Practical guidance for gondolas, display fixtures, slatwall and cash wraps.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/bookstore-and-stationery-display-shelving-fixtures-toronto/",
+      "url": "https://commercialfixtures.ca/guides/bookstore-and-stationery-display-shelving-fixtures-toronto/",
+      "title": "Bookstore & Stationery Display Shelving Fixtures in Toronto | CommercialFixtures",
+      "description": "Plan bookstore and stationery display shelving for Toronto retail spaces. Covers gondola capacity, face-out children's sections, slatwall, and installation sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/building-material-showroom-display-fixtures-contractors/",
+      "url": "https://commercialfixtures.ca/guides/building-material-showroom-display-fixtures-contractors/",
+      "title": "Showroom Display Fixtures for Building Material Contractors | CommercialFixtures",
+      "description": "How building material contractors and suppliers in the GTA plan showroom displays: slatwall, gondola, heavy-duty racking, custom millwork and installation sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/clothing-store-fixture-layouts-racks-tables-and-wall-systems/",
+      "url": "https://commercialfixtures.ca/guides/clothing-store-fixture-layouts-racks-tables-and-wall-systems/",
+      "title": "Clothing Store Fixture Layouts: Racks, Tables & Wall Systems | CommercialFixtures",
+      "description": "Plan a clothing store fixture layout with the right mix of racks, display tables and wall systems — practical guidance for Toronto and GTA retailers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/commercial-fixture-maintenance-and-refurbishment-retail-ontario/",
+      "url": "https://commercialfixtures.ca/guides/commercial-fixture-maintenance-and-refurbishment-retail-ontario/",
+      "title": "Retail Fixture Maintenance & Refurbishment in Ontario | CommercialFixtures",
+      "description": "How Ontario retailers plan fixture maintenance and refurbishment: inspection cycles, slatwall and shelving repair, powder coating, and when to refinish or replace.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/convenience-store-shelving-and-checkout-counter-fixtures-gta/",
+      "url": "https://commercialfixtures.ca/guides/convenience-store-shelving-and-checkout-counter-fixtures-gta/",
+      "title": "Convenience Store Shelving & Checkout Fixtures in GTA | CommercialFixtures",
+      "description": "Plan convenience store shelving and checkout counter fixtures for GTA retail spaces. Learn layout, materials, compliance, and installation tips for high-turn stock.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/cosmetics-and-beauty-retail-display-fixtures-lighting/",
+      "url": "https://commercialfixtures.ca/guides/cosmetics-and-beauty-retail-display-fixtures-lighting/",
+      "title": "Cosmetics & Beauty Retail Display Fixtures Lighting Guide | CommercialFixtures",
+      "description": "Lighting and fixture planning for cosmetics and beauty retail in Ontario: colour temperature, CRI, shelf-edge LEDs, slatwall, glass shelving and code-safe layouts.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/custom-reception-and-checkout-counters-for-retail-stores/",
+      "url": "https://commercialfixtures.ca/guides/custom-reception-and-checkout-counters-for-retail-stores/",
+      "title": "Custom Reception & Checkout Counters for Retail Stores | CommercialFixtures",
+      "description": "Learn how custom reception and checkout counters are designed, built and installed for GTA retail stores, including materials, layouts, power planning and durability.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/electronics-and-mobile-phone-store-display-counters-gta/",
+      "url": "https://commercialfixtures.ca/guides/electronics-and-mobile-phone-store-display-counters-gta/",
+      "title": "Electronics & Mobile Phone Display Counters in the GTA | CommercialFixtures",
+      "description": "Compare glass, laminate and security-ready display counters for electronics and phone stores in Toronto and the GTA, with sizing, power, layout and installation guidance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/flooring-and-tile-showroom-sample-display-racks-ontario/",
+      "url": "https://commercialfixtures.ca/guides/flooring-and-tile-showroom-sample-display-racks-ontario/",
+      "title": "Flooring & Tile Showroom Sample Display Racks in Ontario | CommercialFixtures",
+      "description": "How Ontario flooring and tile showrooms use sample display racks to organize SKUs, increase browsing, and streamline installation. Expert guidance from CommercialFixtures.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/flower-shop-display-fixtures-and-refrigerated-cases-surrounds/",
+      "url": "https://commercialfixtures.ca/guides/flower-shop-display-fixtures-and-refrigerated-cases-surrounds/",
+      "title": "Flower Shop Display Fixtures & Refrigerated Case Surrounds | CommercialFixtures",
+      "description": "Plan flower shop display fixtures and refrigerated case surrounds for Ontario retail: waterproof millwork, stepped buckets, tiered shelving, and install sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/gondola-shelving-accessories-hooks-bins-and-dividers-guide/",
+      "url": "https://commercialfixtures.ca/guides/gondola-shelving-accessories-hooks-bins-and-dividers-guide/",
+      "title": "Gondola Shelving Accessories: Hooks, Bins & Dividers Guide | CommercialFixtures",
+      "description": "Learn how to specify hooks, bins and dividers for gondola shelving: compatibility, sizing, merchandising layout, installation sequencing and maintenance in Ontario stores.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/gondola-shelving-end-cap-merchandising-displays-retail-ontario/",
+      "url": "https://commercialfixtures.ca/guides/gondola-shelving-end-cap-merchandising-displays-retail-ontario/",
+      "title": "Gondola End Cap Merchandising Displays for Ontario Retailers | CommercialFixtures",
+      "description": "A practical guide to end cap merchandising displays on retail gondola shelving in Ontario: sizing, shelf steps, fixtures, installation and compliance for busy stores.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/gridwall-panel-displays-for-pop-up-shops-and-markets-toronto/",
+      "url": "https://commercialfixtures.ca/guides/gridwall-panel-displays-for-pop-up-shops-and-markets-toronto/",
+      "title": "Gridwall Panel Displays for Pop Up Shops and Markets | CommercialFixtures",
+      "description": "How to plan gridwall panel displays for pop-up shops and Toronto markets: panel types, sizing, anchoring, merchandising and reuse across events.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/grocery-store-produce-display-shelving-and-bins-gta/",
+      "url": "https://commercialfixtures.ca/guides/grocery-store-produce-display-shelving-and-bins-gta/",
+      "title": "Produce Display Shelving & Bins for GTA Grocery Stores | CommercialFixtures",
+      "description": "Plan grocery produce display shelving and bins for GTA stores: fixture types, wet and dry zones, dimensions, refrigeration fit, installation, and Ontario health compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/hardware-store-pegboard-and-bin-shelving-systems-gta/",
+      "url": "https://commercialfixtures.ca/guides/hardware-store-pegboard-and-bin-shelving-systems-gta/",
+      "title": "Hardware Store Pegboard & Bin Shelving Systems GTA | CommercialFixtures",
+      "description": "Plan pegboard and bin shelving for a GTA hardware store: panel specs, shelf depths, stockroom sequencing, and installation tips for retail fixtures.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/heavy-duty-gondola-racking-for-hardware-and-building-supply-stores/",
+      "url": "https://commercialfixtures.ca/guides/heavy-duty-gondola-racking-for-hardware-and-building-supply-stores/",
+      "title": "Heavy Duty Gondola Racking for Hardware Stores | Ontario | CommercialFixtures",
+      "description": "Heavy-duty gondola racking for hardware and building supply stores in Toronto and the GTA: capacity, bay dimensions, base decks, and layout for lumber and tools.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/kitchen-and-bath-showroom-display-vignettes-millwork-gta/",
+      "url": "https://commercialfixtures.ca/guides/kitchen-and-bath-showroom-display-vignettes-millwork-gta/",
+      "title": "Showroom Display Vignettes for Kitchen & Bath Retailers | CommercialFixtures",
+      "description": "How kitchen and bath retailers in the GTA plan showroom display vignettes: millwork construction, plumbing rough-in coordination, lighting, and fixture installation.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/liquor-and-wine-store-shelving-and-bottle-displays-ontario/",
+      "url": "https://commercialfixtures.ca/guides/liquor-and-wine-store-shelving-and-bottle-displays-ontario/",
+      "title": "Liquor Store Shelving & Bottle Displays in Ontario | CommercialFixtures",
+      "description": "Plan liquor and wine store shelving in Ontario: bottle-friendly gondolas, slatwall displays, cash wraps and installation tips for GTA retail spaces.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/mannequin-platforms-and-window-display-fixtures-toronto/",
+      "url": "https://commercialfixtures.ca/guides/mannequin-platforms-and-window-display-fixtures-toronto/",
+      "title": "Mannequin Platforms & Window Display Fixtures Toronto | CommercialFixtures",
+      "description": "Plan mannequin platforms, risers, backdrop panels, slatwall and lighting for Toronto retail window displays. Specs, layout, installation and permits covered.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/modular-retail-shelving-systems-for-franchise-rollouts-canada/",
+      "url": "https://commercialfixtures.ca/guides/modular-retail-shelving-systems-for-franchise-rollouts-canada/",
+      "title": "Modular Retail Shelving for Franchise Rollouts in Canada | CommercialFixtures",
+      "description": "How modular retail shelving systems simplify multi-store franchise rollouts across Ontario: standardization, lead times, installation sequencing and fixture compatibility.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/pet-supply-store-shelving-and-bulk-bin-displays-ontario/",
+      "url": "https://commercialfixtures.ca/guides/pet-supply-store-shelving-and-bulk-bin-displays-ontario/",
+      "title": "Pet Supply Store Shelving & Bulk Bin Displays Ontario | CommercialFixtures",
+      "description": "Plan pet supply store shelving and bulk bin displays for Ontario retail: gondola runs, bag bays, bulk bin layout, slatwall, durability and installation.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/retail-display-tables-nesting-and-feature-tables-guide/",
+      "url": "https://commercialfixtures.ca/guides/retail-display-tables-nesting-and-feature-tables-guide/",
+      "title": "Retail Display Tables: Nesting & Feature Table Guide | CommercialFixtures",
+      "description": "Specify retail display tables for Ontario stores: nesting versus feature tables, dimensions, finishes, load capacity, placement and fixture installation tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/retail-fixture-anchoring-and-seismic-wall-mounting-safety/",
+      "url": "https://commercialfixtures.ca/guides/retail-fixture-anchoring-and-seismic-wall-mounting-safety/",
+      "title": "Retail Fixture Anchoring & Seismic Wall Mounting Guide | CommercialFixtures",
+      "description": "Learn how to safely anchor retail fixtures and mount gondola shelving, slatwall and cash wraps to walls in Ontario retail spaces, including code and seismic considerations.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/retail-fixture-installation-overnight-and-after-hours-gta/",
+      "url": "https://commercialfixtures.ca/guides/retail-fixture-installation-overnight-and-after-hours-gta/",
+      "title": "Overnight Retail Fixture Installation in the GTA | CommercialFixtures",
+      "description": "How after-hours and overnight retail fixture installation works in Toronto and the GTA: sequencing, protection, clearances, fire code, permits and handover.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/retail-fixture-lead-times-and-supply-chain-planning-ontario/",
+      "url": "https://commercialfixtures.ca/guides/retail-fixture-lead-times-and-supply-chain-planning-ontario/",
+      "title": "Retail Fixture Lead Times and Supply Chain Planning in Ontario | CommercialFixtures",
+      "description": "A practical guide to retail fixture lead times in Ontario: sequencing millwork, gondola shelving and slatwall orders so store openings and renovations stay on schedule.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/retail-fixture-removal-and-decommissioning-store-closures/",
+      "url": "https://commercialfixtures.ca/guides/retail-fixture-removal-and-decommissioning-store-closures/",
+      "title": "Retail Fixture Removal & Decommissioning Guide | CommercialFixtures",
+      "description": "How to plan retail fixture removal during store closures in Ontario: inventory sorting, gondola and slatwall take-down, floor protection, and waste diversion.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/retail-signage-holders-and-shelf-talker-display-systems/",
+      "url": "https://commercialfixtures.ca/guides/retail-signage-holders-and-shelf-talker-display-systems/",
+      "title": "Retail Signage Holders & Shelf Talker Display Systems | CommercialFixtures",
+      "description": "Learn how to specify retail signage holders and shelf talker display systems for gondola shelving, slatwall and cash wraps, with installation and maintenance advice for Ontario stores.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/shoe-store-display-shelving-and-wall-units-gta/",
+      "url": "https://commercialfixtures.ca/guides/shoe-store-display-shelving-and-wall-units-gta/",
+      "title": "Shoe Store Display Shelving & Wall Units in the GTA | CommercialFixtures",
+      "description": "Plan shoe store display shelving and wall units for GTA retail spaces: slatwall systems, gondola shelving, sizing, lighting, installation and fixture sourcing tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/shopping-mall-kiosk-and-inline-store-fixtures-toronto/",
+      "url": "https://commercialfixtures.ca/guides/shopping-mall-kiosk-and-inline-store-fixtures-toronto/",
+      "title": "Mall Kiosk & Inline Store Fixtures in Toronto | CommercialFixtures",
+      "description": "Plan kiosk and inline store fixtures for Toronto malls: dimensions, power routing, safety sightlines, slatwall, cash wraps, and installation around mall hours.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/showroom-display-walls-for-furniture-and-appliance-retailers/",
+      "url": "https://commercialfixtures.ca/guides/showroom-display-walls-for-furniture-and-appliance-retailers/",
+      "title": "Showroom Display Walls for Furniture and Appliance Retailers | CommercialFixtures",
+      "description": "Plan a showroom display wall for furniture and appliance retail: load capacity, power runs, slatwall and millwork systems, sequencing, and Ontario code considerations.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/slatwall-accessories-faceouts-shelves-and-waterfall-arms/",
+      "url": "https://commercialfixtures.ca/guides/slatwall-accessories-faceouts-shelves-and-waterfall-arms/",
+      "title": "Slatwall Accessories: Faceouts, Shelves & Waterfall Arms | CommercialFixtures",
+      "description": "A practical guide to slatwall accessories for retail displays: faceouts, shelves and waterfall arms, including sizing, load limits, installation and merchandise fit.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/slatwall-panel-finishes-melamine-paint-and-aluminum-inserts/",
+      "url": "https://commercialfixtures.ca/guides/slatwall-panel-finishes-melamine-paint-and-aluminum-inserts/",
+      "title": "Slatwall Finishes: Melamine, Paint & Aluminum Inserts | CommercialFixtures",
+      "description": "Compare melamine, paint and aluminum slatwall finishes for retail displays. Learn durability, cost, maintenance and best uses for Toronto and GTA stores.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/smoke-shop-and-vape-store-secured-display-fixtures-ontario/",
+      "url": "https://commercialfixtures.ca/guides/smoke-shop-and-vape-store-secured-display-fixtures-ontario/",
+      "title": "Smoke Shop & Vape Store Secured Display Fixtures | CommercialFixtures",
+      "description": "Secure display fixtures for smoke shops and vape stores in Ontario: locking cases, slatwall, gondola, fixture layout, installation and compliance tips for GTA retailers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/sporting-goods-store-fixtures-and-equipment-displays-ontario/",
+      "url": "https://commercialfixtures.ca/guides/sporting-goods-store-fixtures-and-equipment-displays-ontario/",
+      "title": "Sporting Goods Store Fixtures & Equipment Displays | Ontario | CommercialFixtures",
+      "description": "Plan sporting goods store fixtures and equipment displays for Ontario retail spaces, including gondola layouts, heavy-duty racks and installation sequencing.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/stockroom-shelving-and-back-of-house-storage-retail-ontario/",
+      "url": "https://commercialfixtures.ca/guides/stockroom-shelving-and-back-of-house-storage-retail-ontario/",
+      "title": "Stockroom Shelving & Back of House Storage for Ontario Retail | CommercialFixtures",
+      "description": "Plan stockroom shelving and back-of-house storage for Ontario retail: heights, load ratings, layouts, fire and safety, and how to pair it with sales-floor fixtures.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "commercialfixtures.ca",
+      "path": "/guides/store-fixture-relocation-and-reconfiguration-services-ontario/",
+      "url": "https://commercialfixtures.ca/guides/store-fixture-relocation-and-reconfiguration-services-ontario/",
+      "title": "Store Fixture Relocation & Reconfiguration in Ontario | CommercialFixtures",
+      "description": "How store fixture relocation and reconfiguration works in Ontario: planning, dismantling, transit, reinstalling gondolas, slatwall and millwork with minimal downtime.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-accessible-entrance-ramps-and-step-free-design/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-accessible-entrance-ramps-and-step-free-design/",
+      "title": "Garden Suite Accessible Ramps & Step-Free Design Guide | GardenSuite4You",
+      "description": "Learn how to design an accessible, step-free entrance and ramp for a Toronto or GTA garden suite, including grades, landings, materials and permitting.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-angular-plane-and-privacy-overlook-rules-toronto/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-angular-plane-and-privacy-overlook-rules-toronto/",
+      "title": "Garden Suite Angular Plane & Privacy Rules in Toronto | GardenSuite4You",
+      "description": "How Toronto's angular plane and privacy overlook rules shape garden suite and laneway house massing, setbacks, window placement and committee-of-adjustment strategy.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-basement-or-crawlspace-storage-options/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-basement-or-crawlspace-storage-options/",
+      "title": "Garden Suite Basement or Crawlspace Storage Guide | GardenSuite4You",
+      "description": "Learn how basement and crawlspace storage choices affect garden suite height, drainage, servicing, cost drivers and approvals in Toronto and the GTA.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-building-permit-drawings-checklist-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-building-permit-drawings-checklist-ontario/",
+      "title": "Garden Suite Permit Drawings Checklist for Ontario | GardenSuite4You",
+      "description": "A practical checklist of the drawings and supporting documents Ontario homeowners need for a garden suite or laneway house building permit application.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-construction-cost-drivers-explained-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-construction-cost-drivers-explained-ontario/",
+      "title": "Garden Suite Construction Cost Drivers in Ontario | GardenSuite4You",
+      "description": "Learn the real cost drivers behind a garden suite in Ontario: lot conditions, servicing and trenching, structure type, permits and GTA municipal rules.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-contractor-selection-questions-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-contractor-selection-questions-ontario/",
+      "title": "Garden Suite Contractor Questions for Ontario Homeowners | GardenSuite4You",
+      "description": "Essential questions to ask a garden suite contractor in Ontario, from permitting and servicing to build method, sequencing, warranties and municipal compliance.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-development-charges-and-permit-fees-gta/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-development-charges-and-permit-fees-gta/",
+      "title": "Garden Suite Development Charges & Permit Fees in the GTA | GardenSuite4You",
+      "description": "Understand how development charges, permit fees, and servicing levies affect garden suite and laneway house budgets across Toronto and the GTA, and how to plan for them.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-energy-efficiency-sb-12-requirements-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-energy-efficiency-sb-12-requirements-ontario/",
+      "title": "Garden Suite Energy Efficiency: SB-12 Requirements Ontario | GardenSuite4You",
+      "description": "Learn how Ontario's SB-12 energy efficiency rules apply to garden suites and laneway houses, and what Toronto and GTA homeowners should plan for before building.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-exterior-cladding-options-fibre-cement-and-wood/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-exterior-cladding-options-fibre-cement-and-wood/",
+      "title": "Garden Suite Cladding: Fibre Cement vs Wood | GardenSuite4You",
+      "description": "Compare fibre cement and wood cladding for Ontario garden suites and laneway houses: durability, maintenance, fire and moisture performance, and what to confirm locally.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-fire-route-and-hydrant-distance-requirements/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-fire-route-and-hydrant-distance-requirements/",
+      "title": "Fire Route & Hydrant Distance for Garden Suites | GardenSuite4You",
+      "description": "Learn how fire route access and hydrant distance rules affect garden suite and laneway house approvals across Toronto and the GTA, and what to confirm with local officials.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-for-aging-parents-accessibility-design/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-for-aging-parents-accessibility-design/",
+      "title": "Accessible Garden Suite Design for Aging Parents | GardenSuite4You",
+      "description": "Design a garden suite for aging parents with step-free entries, wider doors, curbless showers and future-proofing. Ontario zoning and permitting tips for the GTA.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-gas-line-extension-and-trenching-coordination/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-gas-line-extension-and-trenching-coordination/",
+      "title": "Garden Suite Gas Line Extension & Trenching Coordination | GardenSuite4You",
+      "description": "Learn how to coordinate natural gas line extension and trenching for a Toronto or GTA garden suite. Covers permits, inspections, shared trenches, and cost drivers.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-heritage-conservation-district-rules-toronto/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-heritage-conservation-district-rules-toronto/",
+      "title": "Garden Suite Rules in Toronto Heritage Conservation Districts | GardenSuite4You",
+      "description": "How heritage conservation districts affect garden suite approvals in Toronto: HCD permits, compatibility, siting, and the steps to plan a laneway house or ADU in an HCD.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-home-office-and-rental-hybrid-layouts/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-home-office-and-rental-hybrid-layouts/",
+      "title": "Garden Suite Home Office and Rental Hybrid Layouts | GardenSuite4You",
+      "description": "How to plan a GTA garden suite that serves as a home office and a rental unit. Layouts, entries, acoustic separation, servicing, and municipal approval basics.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-horizontal-directional-drilling-vs-open-trench/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-horizontal-directional-drilling-vs-open-trench/",
+      "title": "Garden Suite Trenching: Directional Drilling or Open Trench? | GardenSuite4You",
+      "description": "Compare horizontal directional drilling and open trenching for garden suite and laneway house servicing across Toronto and the GTA, including costs, permitting and site impacts.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-hydro-service-options-separate-meter-vs-shared/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-hydro-service-options-separate-meter-vs-shared/",
+      "title": "Garden Suite Hydro: Separate Meter vs Shared Service | GardenSuite4You",
+      "description": "Compare separate-meter and shared hydro service for a Toronto or GTA garden suite, including trenching, ESA permits, meter placement, and rental use.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-insurance-and-landlord-considerations-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-insurance-and-landlord-considerations-ontario/",
+      "title": "Garden Suite Insurance & Landlord Rules in Ontario | GardenSuite4You",
+      "description": "How garden suite insurance, tenancy rules and landlord duties work in Ontario and the GTA, from construction coverage to renting a detached ADU.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-long-term-rental-vs-student-housing-roi/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-long-term-rental-vs-student-housing-roi/",
+      "title": "Long-Term Rental vs Student Housing ROI for Garden Suites | GardenSuite4You",
+      "description": "Compare long-term rental and student housing strategies for a Toronto or GTA garden suite—lease structure, turnover costs, risk, and ROI drivers explained by local ADU builders.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-lot-coverage-and-rear-yard-landscaped-area-rules/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-lot-coverage-and-rear-yard-landscaped-area-rules/",
+      "title": "Garden Suite Lot Coverage & Rear Yard Landscaped Area Rules | GardenSuite4You",
+      "description": "Understand how lot coverage, soft landscaping and rear yard rules affect garden suite approvals across Toronto and the GTA—and what to confirm with your municipality.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-minor-variance-committee-of-adjustment-guide/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-minor-variance-committee-of-adjustment-guide/",
+      "title": "Garden Suite Minor Variance & Committee of Adjustment | GardenSuite4You",
+      "description": "Learn how the Committee of Adjustment process works for garden suites in Toronto and the GTA, when to file a minor variance, and how to avoid common setbacks.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-occupancy-permit-and-final-inspection-checklist/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-occupancy-permit-and-final-inspection-checklist/",
+      "title": "Garden Suite Occupancy Permit & Final Inspection Checklist | GardenSuite4You",
+      "description": "A practical checklist for garden suite and laneway house occupancy and final inspections in Toronto and the GTA, from servicing sign-offs to fire separation.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-parking-requirements-and-exemptions-gta/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-parking-requirements-and-exemptions-gta/",
+      "title": "Garden Suite Parking Rules & Exemptions Across the GTA | GardenSuite4You",
+      "description": "How GTA municipalities treat parking for garden suites and laneway houses: bylaw variations, exemptions, tandem and street options, and what to confirm before you build.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-permits-clarington-and-bowmanville/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-permits-clarington-and-bowmanville/",
+      "title": "Garden Suite Permits in Clarington & Bowmanville | GardenSuite4You",
+      "description": "How garden suite and laneway house approvals work in Clarington and Bowmanville: zoning, minor variance, building permits, servicing, and inspections.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-permits-etobicoke-toronto-west-guide/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-permits-etobicoke-toronto-west-guide/",
+      "title": "Garden Suite Permits in Etobicoke & Toronto West | GardenSuite4You",
+      "description": "A practical, step-by-step look at permitting and zoning for garden suites in Etobicoke and Toronto's west end, from pre-application checks to final inspection.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-permits-london-ontario-guide/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-permits-london-ontario-guide/",
+      "title": "Garden Suite Permits in London, Ontario: What to Know | GardenSuite4You",
+      "description": "A practical guide to garden suite permits in London, Ontario, covering zoning, severance, servicing, and inspection steps for homeowners planning a backyard suite.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-permits-north-york-guide/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-permits-north-york-guide/",
+      "title": "Garden Suite Permits North York: What to Expect | GardenSuite4You",
+      "description": "Understand garden suite permits in North York, from Toronto Zoning Bylaw and Bill 23 rules to building permits, servicing, and inspections for a detached backyard suite.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-permits-scarborough-toronto-east-guide/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-permits-scarborough-toronto-east-guide/",
+      "title": "Garden Suite Permits in Scarborough & Toronto East | GardenSuite4You",
+      "description": "A practical guide to planning and permitting a garden suite or laneway house in Scarborough and Toronto East, from zoning and setbacks to trenching and inspections.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-project-timeline-from-design-to-keys-gta/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-project-timeline-from-design-to-keys-gta/",
+      "title": "Garden Suite Timeline: Design to Keys in the GTA | GardenSuite4You",
+      "description": "A practical stage-by-stage look at how long a garden suite, laneway house, or detached ADU takes in Toronto and the GTA, from feasibility and design to permits and occupancy.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-ravine-and-trca-regulated-area-permits/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-ravine-and-trca-regulated-area-permits/",
+      "title": "Garden Suite Permits in Ravine & TRCA Regulated Areas | GardenSuite4You",
+      "description": "Building a garden suite beside a ravine? Learn how TRCA permits, ravine protection bylaws and municipal zoning interact, and what to plan before you apply.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-rental-income-and-cash-flow-planning-gta/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-rental-income-and-cash-flow-planning-gta/",
+      "title": "Garden Suite Rental Income & Cash Flow Planning in the GTA | GardenSuite4You",
+      "description": "Learn how to model rental income, operating costs, financing, and vacancy for a garden suite or laneway house in Toronto and the GTA, with practical cash-flow planning tips.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-roof-design-flat-vs-pitched-ontario-snow-loads/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-roof-design-flat-vs-pitched-ontario-snow-loads/",
+      "title": "Garden Suite Roof Design: Flat vs Pitched for Ontario Snow | GardenSuite4You",
+      "description": "Flat vs pitched roof for a Toronto garden suite: how Ontario snow loads, drainage, setbacks and cost drive the choice — and what to confirm with your municipality.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-rules-caledon-and-dufferin-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-rules-caledon-and-dufferin-ontario/",
+      "title": "Garden Suite Rules in Caledon and Dufferin County | GardenSuite4You",
+      "description": "Rules for garden suites and detached ADUs in Caledon and Dufferin County: zoning, servicing, septic, environmental overlays and permitting steps to confirm with local planners.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-rules-kitchener-waterloo-and-cambridge/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-rules-kitchener-waterloo-and-cambridge/",
+      "title": "Garden Suite Rules in Kitchener, Waterloo & Cambridge | GardenSuite4You",
+      "description": "Compare garden suite rules across Kitchener, Waterloo and Cambridge: zoning, setbacks, servicing, permitting sequence and what to confirm with local planning departments.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-rules-ottawa-coach-houses/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-rules-ottawa-coach-houses/",
+      "title": "Garden Suite Rules in Ottawa: Coach Houses Explained | GardenSuite4You",
+      "description": "Ottawa garden suite and coach house rules explained: zoning, setbacks, servicing, permits and how they compare with Toronto and GTA ADU approvals.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-sanitary-sewer-connection-and-backwater-valves/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-sanitary-sewer-connection-and-backwater-valves/",
+      "title": "Garden Suite Sewer Connection & Backwater Valves Guide | GardenSuite4You",
+      "description": "How garden suite sanitary sewer connections work in Toronto and the GTA, why backwater valves matter, and what to confirm with your municipality before trenching.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-septic-and-well-servicing-rural-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-septic-and-well-servicing-rural-ontario/",
+      "title": "Garden Suite Septic & Well Servicing in Rural Ontario | GardenSuite4You",
+      "description": "Planning a rural Ontario garden suite? Learn how septic systems, wells, and servicing trenches are assessed, permitted, and sized before you build.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-setback-and-height-rules-explained-ontario/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-setback-and-height-rules-explained-ontario/",
+      "title": "Garden Suite Setback and Height Rules in Ontario | GardenSuite4You",
+      "description": "Understand how garden suite setbacks and height limits work across Toronto and Ontario. Learn what to check and why rules vary by municipality.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-utility-easements-and-locates-before-digging/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-utility-easements-and-locates-before-digging/",
+      "title": "Garden Suite Utility Easements & Locates Before You Dig | GardenSuite4You",
+      "description": "Learn how utility easements, locates, and safe digging requirements affect garden suite and laneway house projects in Toronto and the GTA, and how to plan around them.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-water-service-connection-sizing-and-metering/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-water-service-connection-sizing-and-metering/",
+      "title": "Garden Suite Water Service Connection: Sizing & Metering | GardenSuite4You",
+      "description": "How to size and meter the water service for a Toronto or GTA garden suite: pipe diameter, pressure, trenching, backflow prevention, and municipal requirements.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-zoning-halton-hills-and-georgetown/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-zoning-halton-hills-and-georgetown/",
+      "title": "Garden Suite Zoning in Halton Hills & Georgetown | GardenSuite4You",
+      "description": "How Halton Hills zoning and Town guidelines shape garden suites and laneway houses in Georgetown, from lot eligibility and setbacks to servicing, permits and applications.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-zoning-king-township-and-stouffville/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-zoning-king-township-and-stouffville/",
+      "title": "Garden Suite Zoning in King Township & Stouffville | GardenSuite4You",
+      "description": "Explore garden suite zoning in King Township and Stouffville: municipal rules, Bill 23 changes, servicing, and permitting tips for Ontario homeowners.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/garden-suite-zoning-newmarket-and-east-gwillimbury/",
+      "url": "https://gardensuite4you.ca/guides/garden-suite-zoning-newmarket-and-east-gwillimbury/",
+      "title": "Garden Suite Zoning in Newmarket & East Gwillimbury | GardenSuite4You",
+      "description": "How garden suite zoning works in Newmarket and East Gwillimbury: Bill 23 rules, setbacks, servicing, permits, and what to confirm with local planning.",
+      "lastmod": "2026-12-24"
+    },
+    {
+      "site": "gardensuite4you.ca",
+      "path": "/guides/laneway-house-builders-toronto-planning-questions/",
+      "url": "https://gardensuite4you.ca/guides/laneway-house-builders-toronto-planning-questions/",
+      "title": "Toronto Laneway House Builders: 7 Planning Questions | GardenSuite4You",
+      "description": "Toronto laneway house builders face zoning, servicing, and permitting questions. Get straight answers on approvals, utilities, timelines, and costs before you build.",
       "lastmod": "2026-12-24"
     }
   ]
