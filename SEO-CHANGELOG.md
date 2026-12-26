@@ -41,3 +41,10 @@
 - IndexNow `200 OK` across all 5 hosts (22/22 URLs).
 - MAR-175 (5/5 PASS): `djcustomreno.ca/guides/is-a-custom-plywood-kitchen-worth-it-for-toronto-resale-value/`, `luxwoodkitchen.ca/guides/is-a-butler-pantry-worth-it-in-a-gta-luxury-kitchen/`, `cabinetspray.ca/guides/should-i-spray-or-replace-solid-oak-kitchen-cabinets-in-toronto/`, `refinishdepot.ca/guides/is-kitchen-cabinet-refacing-worth-it-in-ontario-homes/`, `closetnorth.ca/guides/are-custom-built-in-closets-worth-it-in-toronto-condos/`
 - MAR-176 (10/10 PASS, Zero Milton): `djcustomreno.ca` (Newmarket, Barrie), `luxwoodkitchen.ca` (Aurora, Newmarket), `cabinetspray.ca` (Aurora, Whitby), `refinishdepot.ca` (Oshawa, Guelph), `closetnorth.ca` (Newmarket, Whitby)
+
+## 2026-12-26 — MAR-177, MAR-178 & MAR-186 (PC #2): 3 Sitemap URLs + CabinetSpray Header "Free" Scrub + 5 How-To/Cost-Factors AEO + 10 GTA Wave D + 5 Flagship Visual /start/* Funnels (Verified 20/20 HTTP 200 OK + 10/10 Sitemaps + 10/10 IndexNow 200 OK)
+- Commits: `22a8142` + `24dafc0` (`saibuilds/seo-drip-pages`; manifest total `1,201`)
+- CabinetSpray shared header CTA scrubbed in `seo-drip-acc2`: `Get Free Estimate` -> `Request Estimate` (live-verified `hasFree: false`).
+- Live Sitemaps (10/10 additive, 0 missing across all 23 URLs): `djcustomreno.ca` 457 | `luxwoodkitchen.ca` 184 | `cabinetspray.ca` 179 | `refinishdepot.ca` 221 | `closetnorth.ca` 155 | `gardensuite4you.ca` 140 | `commercialbuildouts.ca` 138 | `closetdepot.ca` 135 | `commercialfixtures.ca` 135 | `sathideals.ca` 166
+- IndexNow `200 OK` across all 10/10 hosts (23/23 URLs).
+- MAR-177 (5/5 PASS), MAR-178 (10/10 PASS, Zero Milton), MAR-186 (5/5 PASS visual `/start/*` funnels via existing `pc2-mar46-urgency-acc1`/`acc2` with 0 new Workers on acc1).
