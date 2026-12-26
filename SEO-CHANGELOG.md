@@ -95,3 +95,9 @@
   - `refinishdepot.ca/guides/cabinet-refacing-vs-spraying-vs-full-replacement-gta/`
   - `closetnorth.ca/guides/3-4-inch-custom-closets-vs-wire-shelving-vs-ikea-gta/`
   - `sathideals.ca/guides/ontario-rent-to-own-and-vtb-vs-traditional-bank-mortgage/` (Meta Pixel `2097226820952828` intact)
+
+## 2026-12-26 (18:49 ET) — MAR-201 + MAR-202 + MAR-203: 3 Branching /start/* Funnels (Wave 3) + 19 GTA/Ontario SEO-as-Funnel Pages (22/22 Live PASS)
+- **Commit:** `seo-drip-pages@7b93101` (0 new Workers on ACC1; 9/9 IndexNow HTTP 200 OK)
+- **MAR-201 (3/3 Live PASS — Branching `/start/*` Wave 3):** `fastenerdirect.ca/start/trade-order-router/`, `infobuyerscanada.ca/start/home-option-router/`, `djcustomreno.ca/start/basement-adu-router/`
+- **MAR-202 (10/10 Live PASS — GTA Timeline/Process/Cost-Factors Wave A, Zero Milton):** 2 pages each on `djcustomreno.ca`, `luxwoodkitchen.ca`, `cabinetspray.ca`, `refinishdepot.ca`, `closetnorth.ca`
+- **MAR-203 (9/9 Live PASS — Ontario Real Estate/VTB/Credit Wave, Zero Milton):** 3 pages each on `sathideals.ca` (Meta Pixel `2097226820952828` intact), `infobuyerscanada.ca`, `creditrepairpath.ca`
