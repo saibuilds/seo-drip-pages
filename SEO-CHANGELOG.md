@@ -85,3 +85,13 @@
   - `cabinetspray.ca/guides/unionville-markham-cabinet-spraying-planner/`, `cabinetspray.ca/guides/thornhill-high-park-cabinet-refinishing-planner/`
   - `refinishdepot.ca/guides/port-credit-mississauga-cabinet-refacing-planner/`, `refinishdepot.ca/guides/ancaster-hamilton-cabinet-refinishing-planner/`
   - `closetnorth.ca/guides/yorkville-rosedale-custom-walk-in-closet-planner/`, `closetnorth.ca/guides/woodbridge-vaughan-custom-closet-planner/`
+
+## 2026-12-26 (17:52 ET) — MAR-198: HhoPXKGNB DTC CRO Wave A — 6 Swatch Picker + "See How We Compare" Pages (6/6 Live PASS)
+- **Commit:** `seo-drip-pages@6575d4d` (manifest total: 1,251; 0 new Workers on ACC1)
+- **Live 200 OK URLs:**
+  - `djcustomreno.ca/guides/custom-kitchen-remodel-vs-big-box-cabinets-toronto/`
+  - `luxwoodkitchen.ca/guides/bespoke-custom-millwork-vs-semi-custom-kitchens-gta/`
+  - `cabinetspray.ca/guides/factory-2k-cabinet-spray-vs-brush-roll-vs-replacement-gta/`
+  - `refinishdepot.ca/guides/cabinet-refacing-vs-spraying-vs-full-replacement-gta/`
+  - `closetnorth.ca/guides/3-4-inch-custom-closets-vs-wire-shelving-vs-ikea-gta/`
+  - `sathideals.ca/guides/ontario-rent-to-own-and-vtb-vs-traditional-bank-mortgage/` (Meta Pixel `2097226820952828` intact)
