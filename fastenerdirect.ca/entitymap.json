@@ -1,0 +1,36 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "Store",
+    "@id":  "https://fastenerdirect.ca/#organization",
+    "name":  "FastenerDirect",
+    "url":  "https://fastenerdirect.ca/",
+    "email":  "info@fastenerdirect.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Cabinetry \u0026 Woodworking Fasteners",
+                     "Structural Screws \u0026 Anchors",
+                     "Bulk Contractor Hardware Supply"
+                 ],
+    "sameAs":  [
+                   "https://fastenerdirect.ca/",
+                   "https://fastenerdirect.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26"
+}
