@@ -67,3 +67,10 @@
 - **MAR-191 Wave 2 (9/9 Live PASS — 4-Archetype Rotation across all remaining 9 brands):**
   - `commercialbuildouts.ca/guides/gta-commercial-buildout-scope-and-permit-planner/`, `commercialfixtures.ca/guides/toronto-retail-fixture-and-cash-wrap-planner/`, `closetdepot.ca/guides/gta-custom-closet-storage-and-finish-planner/`, `sathideals.ca/guides/ontario-rent-to-own-and-vtb-qualification-planner/`, `creditrepairpath.ca/guides/ontario-credit-score-rebuild-timeline-planner/`, `creativemarketinginc.ca/guides/gta-contractor-seo-and-ai-visibility-planner/`, `fastenerdirect.ca/guides/ontario-contractor-fastener-and-bulk-pack-planner/`, `torontobuildingsupply.ca/guides/toronto-renovation-material-supply-takeoff-planner/`, `infobuyerscanada.ca/guides/ontario-home-renovation-contractor-comparison-planner/`
 - **Additive Sitemaps & IndexNow:** 15/15 live `sitemap.xml` verified `0 missing`, 15/15 IndexNow `HTTP 200 OK`.
+
+## 2026-12-26 (15:48 ET) — MAR-192: 3 Conditional-Logic Branching /start/* Funnels (3/3 Live PASS)
+- **Commit:** `seo-drip-pages@02e2ff2` (0 new Workers on ACC1; routed via existing `pc2-mar46-urgency-acc1`/`acc2`)
+- **Live 200 OK URLs (dynamic Step 2/3/4 branching + state-preserving Back button + `branch_path` / `lead_tier` OwnCRM payload):**
+  - `https://djcustomreno.ca/start/project-match/` (`(416) 879-7631` + `106 Production Dr`)
+  - `https://luxwoodkitchen.ca/start/custom-kitchen-quiz/` (zero DJ phone, zero refinishing)
+  - `https://sathideals.ca/start/deal-matcher/` (Meta Pixel `2097226820952828` + `/resources/logo-tiger.svg` + `(647) 838-2378`)
