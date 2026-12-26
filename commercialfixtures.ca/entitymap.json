@@ -1,0 +1,36 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "Store",
+    "@id":  "https://commercialfixtures.ca/#organization",
+    "name":  "CommercialFixtures",
+    "url":  "https://commercialfixtures.ca/",
+    "email":  "info@commercialfixtures.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Custom Retail Display Fixtures",
+                     "Cash Wraps \u0026 Reception Desks",
+                     "Commercial Millwork \u0026 Shelving"
+                 ],
+    "sameAs":  [
+                   "https://commercialfixtures.ca/",
+                   "https://commercialfixtures.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26"
+}
