@@ -13,3 +13,12 @@
   - https://refinishdepot.ca/guides/how-long-does-kitchen-cabinet-refacing-take-in-gta-homes/
   - https://closetnorth.ca/guides/how-deep-should-a-custom-walk-in-closet-or-reach-in-be-in-toronto/
   - https://closetnorth.ca/guides/custom-condo-closet-organizers-vs-builder-wire-shelving-toronto/
+
+## 2026-12-26 — MAR-171 (PC #2): 32 Flagship Wave A Legacy SEO City/Service UI Overhauls (Verified 32/32 HTTP 200 OK)
+- Commits: `23f19fa` + `fdf17d0` (`saibuilds/seo-drip-pages`)
+- Exact Cloudflare routes wired cleanly to `seo-drip-acc1` (DJ x14, LuxWood x5, RefinishDepot x4) and `seo-drip-acc2` (CabinetSpray x5, ClosetNorth x4 + `/areas/oakville/`). ZERO edits to frozen `dj-seo-router`, `lead-surge`, `/refinishing/cabinet-refacing/`, or Dec 24 Toronto/Scarborough refinishing cooldown URLs.
+- DJ Custom Reno (14/14 PASS): `/kitchen-renovation-oshawa/`, `/kitchen-renovation-vaughan/`, `/kitchen-renovation-richmond-hill/`, `/kitchen-renovation-markham/`, `/kitchen-renovation-north-york/`, `/kitchen-renovation-etobicoke/`, `/kitchen-renovation-scarborough/`, `/kitchen-renovation-mississauga/`, `/kitchen-renovation-oakville/`, `/kitchen-renovation-brampton/`, `/kitchen-renovation-pickering/`, `/cabinet-refinishing-aurora/`, `/cabinet-refinishing-guelph/`, `/cabinet-refinishing-oakville/`
+- LuxWood Kitchens (5/5 PASS): `/markham-custom-kitchens/`, `/richmond-hill-custom-kitchens/`, `/burlington-custom-kitchens/`, `/oakville-luxury-custom-kitchens/`, `/vaughan-luxury-custom-kitchens/`
+- CabinetSpray.ca (5/5 PASS): `/mississauga-cabinet-painting/`, `/vaughan-cabinet-painting/`, `/oakville-cabinet-painting/`, `/markham-cabinet-painting/`, `/etobicoke-cabinet-painting/`
+- Refinish Depot (4/4 PASS): `/toronto-cabinet-refacing/`, `/brampton-cabinet-refacing/`, `/scarborough-cabinet-refacing/`, `/peeling-kitchen-cabinet-door-replacement-gta/`
+- Closet North Canada (4/4 PASS): `/brampton-custom-closets/`, `/burlington-custom-closets/`, `/oakville-custom-closets/` (and `/areas/oakville/`), `/richmond-hill-custom-closets/`
