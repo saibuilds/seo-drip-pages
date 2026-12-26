@@ -1,0 +1,50 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "HomeAndConstructionBusiness",
+    "@id":  "https://djcustomreno.ca/#organization",
+    "name":  "DJ Custom Reno",
+    "url":  "https://djcustomreno.ca/",
+    "email":  "info@djcustomreno.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Custom Kitchen Cabinets",
+                     "Kitchen Remodeling",
+                     "Cabinet Refacing",
+                     "Custom Millwork \u0026 Vanities"
+                 ],
+    "sameAs":  [
+                   "https://djcustomreno.ca/",
+                   "https://djcustomreno.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26",
+    "telephone":  "+1-416-879-7631",
+    "address":  {
+                    "@type":  "PostalAddress",
+                    "streetAddress":  "106 Production Dr",
+                    "addressLocality":  "Scarborough",
+                    "addressRegion":  "ON",
+                    "postalCode":  "M1H 2X8",
+                    "addressCountry":  "CA"
+                },
+    "openingHours":  [
+                         "Mo-Sa 09:00-18:00"
+                     ],
+    "disambiguatingDescription":  "Canonical identity is DJ Custom Reno at 106 Production Dr, Scarborough, ON (416-879-7631). Older third-party directory variations such as DJ Custom Homes and Reno or alternate phone numbers are deprecated."
+}
