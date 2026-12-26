@@ -1,0 +1,36 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "HomeAndConstructionBusiness",
+    "@id":  "https://closetnorth.ca/#organization",
+    "name":  "ClosetNorth",
+    "url":  "https://closetnorth.ca/",
+    "email":  "info@closetnorth.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Custom Walk-In Closets",
+                     "Reach-In Closet Organizers",
+                     "Mudroom \u0026 Built-In Storage Systems"
+                 ],
+    "sameAs":  [
+                   "https://closetnorth.ca/",
+                   "https://closetnorth.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26"
+}
