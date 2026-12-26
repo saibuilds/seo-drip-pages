@@ -48,3 +48,11 @@
 - Live Sitemaps (10/10 additive, 0 missing across all 23 URLs): `djcustomreno.ca` 457 | `luxwoodkitchen.ca` 184 | `cabinetspray.ca` 179 | `refinishdepot.ca` 221 | `closetnorth.ca` 155 | `gardensuite4you.ca` 140 | `commercialbuildouts.ca` 138 | `closetdepot.ca` 135 | `commercialfixtures.ca` 135 | `sathideals.ca` 166
 - IndexNow `200 OK` across all 10/10 hosts (23/23 URLs).
 - MAR-177 (5/5 PASS), MAR-178 (10/10 PASS, Zero Milton), MAR-186 (5/5 PASS visual `/start/*` funnels via existing `pc2-mar46-urgency-acc1`/`acc2` with 0 new Workers on acc1).
+
+## 2026-12-26 (14:48 ET) — MAR-188: Flagship Visual /start/* Funnels Wave 2 (4/4 Live PASS)
+- **Commit:** `seo-drip-pages@3f03029` (manifest total: 1,205; 0 new Workers on ACC1; routed via existing `pc2-mar46-urgency-acc1`/`acc2`)
+- **Live 200 OK URLs:**
+  - `https://creditrepairpath.ca/start/credit-roadmap/` (sitemap 134 locs, 0 missing, IndexNow 200 OK; phone `(647) 838-2378` isolated here only)
+  - `https://fastenerdirect.ca/start/bulk-order-builder/` (sitemap 134 locs, 0 missing, IndexNow 200 OK)
+  - `https://torontobuildingsupply.ca/start/material-takeoff/` (sitemap 135 locs, 0 missing, IndexNow 200 OK)
+  - `https://infobuyerscanada.ca/start/guide-finder/` (sitemap 134 locs, 0 missing, IndexNow 200 OK)
