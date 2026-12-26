@@ -101,3 +101,13 @@
 - **MAR-201 (3/3 Live PASS — Branching `/start/*` Wave 3):** `fastenerdirect.ca/start/trade-order-router/`, `infobuyerscanada.ca/start/home-option-router/`, `djcustomreno.ca/start/basement-adu-router/`
 - **MAR-202 (10/10 Live PASS — GTA Timeline/Process/Cost-Factors Wave A, Zero Milton):** 2 pages each on `djcustomreno.ca`, `luxwoodkitchen.ca`, `cabinetspray.ca`, `refinishdepot.ca`, `closetnorth.ca`
 - **MAR-203 (9/9 Live PASS — Ontario Real Estate/VTB/Credit Wave, Zero Milton):** 3 pages each on `sathideals.ca` (Meta Pixel `2097226820952828` intact), `infobuyerscanada.ca`, `creditrepairpath.ca`
+
+## 2026-12-26 (18:55 ET) — MAR-206: 6 Pillar Topical Hub Pages (Information-Gain Stacking & Internal Link Weaving — 6/6 Live PASS)
+- **Commit:** `seo-drip-pages@200b978` (manifest total: 1,279; 6/6 IndexNow HTTP 200 OK)
+- **Live 200 OK Pillar Hubs (`BreadcrumbList` + `FAQPage` + Information-Gain Checklists + Failure Modes + "See How We Compare" + Contextual Spoke Weaving + OwnCRM):**
+  - `djcustomreno.ca/guides/toronto-gta-kitchen-and-basement-renovation-pillar-hub/`
+  - `luxwoodkitchen.ca/guides/gta-custom-luxury-kitchen-millwork-pillar-hub/`
+  - `cabinetspray.ca/guides/gta-kitchen-cabinet-spraying-and-2k-refinishing-pillar-hub/`
+  - `refinishdepot.ca/guides/toronto-gta-cabinet-refacing-and-spraying-pillar-hub/`
+  - `closetnorth.ca/guides/toronto-gta-custom-closets-and-storage-pillar-hub/`
+  - `sathideals.ca/guides/ontario-seller-vtb-and-rent-to-own-homeownership-pillar-hub/` (Meta Pixel `2097226820952828` intact)
