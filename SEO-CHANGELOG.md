@@ -56,3 +56,14 @@
   - `https://fastenerdirect.ca/start/bulk-order-builder/` (sitemap 134 locs, 0 missing, IndexNow 200 OK)
   - `https://torontobuildingsupply.ca/start/material-takeoff/` (sitemap 135 locs, 0 missing, IndexNow 200 OK)
   - `https://infobuyerscanada.ca/start/guide-finder/` (sitemap 134 locs, 0 missing, IndexNow 200 OK)
+
+## 2026-12-26 (14:56 ET) — MAR-189 + MAR-190 + MAR-191: 15-Site Legacy Audit + Top 6 Rebuilds + 15 Hybrid "SEO-as-Funnel" Money Pages (21/21 Live PASS)
+- **Commits:** `seo-drip-pages@99c97dc` (manifest total: 1,226; 0 new Workers on ACC1), `bot-knowledge-base@7f49b00` (`agent/pc2`: `memory/audits/20261226-legacy-grok-funnels-seo-audit.md` — 216 live URLs audited across all 15 active domains)
+- **MAR-189 Part 2 (6/6 Live PASS):**
+  - 3 Flagship `/start/*` replacements (0 edits to live `/go/` or `/get/` URLs): `closetdepot.ca/start/finish-and-layout-picker/`, `closetnorth.ca/start/quick-closet-match/`, `cabinetspray.ca/start/cabinet-quote-builder/`
+  - 3 In-place flagship SEO UI upgrades: `refinishdepot.ca/2000s-thermofoil-delamination-replacement-gta/`, `djcustomreno.ca/kitchen-renovation-hamilton/`, `creditrepairpath.ca/guides/equifax-vs-transunion-canada-credit-dispute-guide/`
+- **MAR-190 Wave 1 (6/6 Live PASS — 4-Archetype Rotation: RPF, FloorLaunch, Klever, Connect2Reno):**
+  - `djcustomreno.ca/guides/toronto-kitchen-remodel-scope-and-timeline-planner/`, `luxwoodkitchen.ca/guides/vaughan-oakville-custom-kitchen-layout-planner/`, `cabinetspray.ca/guides/gta-kitchen-cabinet-colour-and-finish-planner/`, `refinishdepot.ca/guides/toronto-cabinet-refacing-vs-spraying-selector/`, `closetnorth.ca/guides/gta-walk-in-closet-layout-and-storage-planner/`, `gardensuite4you.ca/guides/toronto-backyard-garden-suite-lot-and-layout-planner/`
+- **MAR-191 Wave 2 (9/9 Live PASS — 4-Archetype Rotation across all remaining 9 brands):**
+  - `commercialbuildouts.ca/guides/gta-commercial-buildout-scope-and-permit-planner/`, `commercialfixtures.ca/guides/toronto-retail-fixture-and-cash-wrap-planner/`, `closetdepot.ca/guides/gta-custom-closet-storage-and-finish-planner/`, `sathideals.ca/guides/ontario-rent-to-own-and-vtb-qualification-planner/`, `creditrepairpath.ca/guides/ontario-credit-score-rebuild-timeline-planner/`, `creativemarketinginc.ca/guides/gta-contractor-seo-and-ai-visibility-planner/`, `fastenerdirect.ca/guides/ontario-contractor-fastener-and-bulk-pack-planner/`, `torontobuildingsupply.ca/guides/toronto-renovation-material-supply-takeoff-planner/`, `infobuyerscanada.ca/guides/ontario-home-renovation-contractor-comparison-planner/`
+- **Additive Sitemaps & IndexNow:** 15/15 live `sitemap.xml` verified `0 missing`, 15/15 IndexNow `HTTP 200 OK`.
