@@ -1,0 +1,36 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "ProfessionalService",
+    "@id":  "https://creativemarketinginc.ca/#organization",
+    "name":  "Creative Marketing Inc.",
+    "url":  "https://creativemarketinginc.ca/",
+    "email":  "hello@creativemarketinginc.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Contractor SEO \u0026 Local Search",
+                     "AI Search / AEO Visibility Audits",
+                     "Lead Generation Funnels for Ontario Trades"
+                 ],
+    "sameAs":  [
+                   "https://creativemarketinginc.ca/",
+                   "https://creativemarketinginc.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26"
+}
