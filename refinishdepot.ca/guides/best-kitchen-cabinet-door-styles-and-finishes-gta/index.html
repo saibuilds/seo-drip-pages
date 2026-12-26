@@ -145,6 +145,7 @@ tbody th{background:var(--soft);font-weight:700;width:24%}
 
   <aside class="side" id="consult">
     <span class="tag">Step-1 Project Desk</span>
+    <form id="owncrm-quote-form" class="owncrm-form" action="https://portfolio-lead-intake.saieashh.workers.dev/api/lead" method="post" novalidate>
     <div class="st on" data-s="1">
       <h3>Which cabinet upgrade fits your GTA kitchen?</h3>
       <button type="button" class="qopt" data-v="New Shaker or Slim-Shaker Doors + Box Refacing"><span>A</span><strong>New Shaker / Slim-Shaker Doors + Refacing</strong></button>
@@ -154,22 +155,23 @@ tbody th{background:var(--soft);font-weight:700;width:24%}
     </div>
     <div class="st" data-s="2">
       <h3>Where Should Our GTA Team Follow Up?</h3>
-      <div class="fld"><label for="qn">Full Name</label><input id="qn" placeholder="Your full name"></div>
-      <div class="fld"><label for="qp">Phone Number</label><input id="qp" type="tel" placeholder="Your phone number"></div>
-      <div class="fld"><label for="qe">Email Address</label><input id="qe" type="email" placeholder="you@example.com"></div>
+      <div class="fld"><label for="qn">Full Name</label><input id="qn" name="name" required placeholder="Your full name"></div>
+      <div class="fld"><label for="qp">Phone Number</label><input id="qp" name="phone" required type="tel" placeholder="Your phone number"></div>
+      <div class="fld"><label for="qe">Email Address</label><input id="qe" name="email" type="email" placeholder="you@example.com"></div>
       <button type="button" class="btn" id="qnext">Continue to Step 3</button>
     </div>
     <div class="st" data-s="3">
       <h3>Choose Consultation Format</h3>
-      <div class="fld"><label for="qm">Preferred Format</label><select id="qm"><option>Virtual Photo Consultation</option><option>In-Home Measurement Visit</option></select></div>
-      <div class="fld"><label for="qa">GTA City</label><input id="qa" placeholder="Toronto / Mississauga / Vaughan"></div>
-      <div class="fld"><label for="qs">How did you hear about us? (Optional)</label><select id="qs"><option value="">Select an option</option><option>Google Search</option><option>ChatGPT</option><option>Gemini / Google AI</option><option>Perplexity</option><option>Instagram / TikTok</option><option>Yelp / Directory</option><option>Referral / Other</option></select></div>
-      <button type="button" class="btn" id="qgo">Request Consultation Callback</button>
+      <div class="fld"><label for="qm">Preferred Format</label><select id="qm" name="mode"><option>Virtual Photo Consultation</option><option>In-Home Measurement Visit</option></select></div>
+      <div class="fld"><label for="qa">GTA City</label><input id="qa" name="city" placeholder="Toronto / Mississauga / Vaughan"></div>
+      <div class="fld"><label for="qs">How did you hear about us? (Optional)</label><select id="qs" name="lead_source_detail"><option value="">Select an option</option><option>Google Search</option><option>ChatGPT</option><option>Gemini / Google AI</option><option>Perplexity</option><option>Instagram / TikTok</option><option>Yelp / Directory</option><option>Referral / Other</option></select></div>
+      <button type="submit" class="btn" id="qgo">Request Consultation Callback</button>
     </div>
     <div class="st" data-s="4">
       <h3>Inquiry Received</h3>
       <p style="font-size:14.5px;color:#334155;margin:0">Thank you. Our RefinishDepot GTA desk has received your cabinet door details and will follow up promptly to schedule a consultation or site visit.</p>
     </div>
+    </form>
   </aside>
 </main>
 
@@ -190,7 +192,7 @@ tbody th{background:var(--soft);font-weight:700;width:24%}
     sendLead('q2_contact');
     show(3);
   });
-  document.getElementById('qgo').addEventListener('click',function(){
+  document.getElementById('owncrm-quote-form').addEventListener('submit',function(ev){ev.preventDefault();
     d.mode=document.getElementById('qm').value;
     d.addr=(document.getElementById('qa').value||'').trim();
     d.lead_source_detail=document.getElementById('qs').value||'';
