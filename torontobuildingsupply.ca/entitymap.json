@@ -1,0 +1,36 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "HardwareStore",
+    "@id":  "https://torontobuildingsupply.ca/#organization",
+    "name":  "Toronto Building Supply",
+    "url":  "https://torontobuildingsupply.ca/",
+    "email":  "info@torontobuildingsupply.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Plywood, MDF \u0026 Cabinet Sheet Goods",
+                     "Renovation Building Materials",
+                     "GTA Contractor Material Supply"
+                 ],
+    "sameAs":  [
+                   "https://torontobuildingsupply.ca/",
+                   "https://torontobuildingsupply.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26"
+}
