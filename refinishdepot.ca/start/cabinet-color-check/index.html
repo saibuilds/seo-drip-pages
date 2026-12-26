@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <title>Instant Cabinet Door Style & Colour Visualizer | Refinish Depot</title>
+  <meta name="description" content="Preview brand-new slim shaker, slab, and raised-panel refacing door styles and factory finishes on your kitchen in seconds across Toronto and Ontario.">
+  <link rel="canonical" href="https://refinishdepot.ca/start/cabinet-color-check/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://refinishdepot.ca/"},{"@type":"ListItem","position":2,"name":"Instant Cabinet Door Style & Factory Colour Visualizer","item":"https://refinishdepot.ca/start/cabinet-color-check/"}]}</script>
+  <style>
+    :root{--bg:#fafaf9;--ink:#1c1917;--mut:#57534e;--acc:#b45309;--btn:#1c1917;--btnfg:#ffffff;--line:#e7e5e4}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+    header.f-hdr{background:#ffffff;border-bottom:1px solid var(--line);padding:16px 20px;text-align:center}
+    .f-hdr-in{max-width:1060px;margin:0 auto;display:flex;align-items:center;justify-content:center}
+    .f-brand{display:inline-flex;align-items:center;gap:12px;user-select:none}
+    main.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 56px}
+    .hero{text-align:center;max-width:760px;margin:0 auto 24px}
+    .badge{display:inline-block;padding:5px 12px;border-radius:99px;background:rgba(0,0,0,.05);color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+    h1{font-family:'Plus Jakarta Sans',system-ui,sans-serif;margin:0 0 10px;font-size:clamp(26px,4vw,40px);line-height:1.14;letter-spacing:-.02em}
+    .hero p{margin:0;color:var(--mut);font-size:15.5px}
+    .meta-upd{font-size:12px;color:var(--mut);margin-top:8px;font-weight:600}
+    .steps-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 24px}
+    .st-pill{padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:700;color:var(--mut);text-align:center}
+    .st-pill.on{border-color:var(--acc);color:var(--ink)}
+    .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+    .stage-card,.ctrl-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 14px 32px -24px rgba(15,23,42,.2)}
+    .preview-box{position:relative;width:100%;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#e5e7eb}
+    .preview-box canvas{width:100%;height:100%;display:block}
+    .slider-row{margin-top:12px;display:flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;color:var(--mut)}
+    .slider-row input[type=range]{flex:1;accent-color:var(--acc)}
+    .upload-zone{margin-top:14px;border:1.5px dashed var(--line);border-radius:10px;padding:14px;text-align:center;background:rgba(0,0,0,.015);cursor:pointer;display:block}
+    .upload-zone:hover{border-color:var(--acc)}
+    .upload-zone input{display:none}
+    .upload-zone strong{display:block;font-size:14px;color:var(--ink)}
+    .upload-zone span{font-size:12.5px;color:var(--mut)}
+    .samples{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .smp-btn{flex:1;min-width:110px;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
+    .smp-btn.on{border-color:var(--acc);background:rgba(0,0,0,.04)}
+    .sec-lbl{font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--mut);margin:0 0 8px}
+    .swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:16px}
+    .sw{display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+    .sw.on{border-color:var(--acc);box-shadow:0 0 0 2px rgba(0,0,0,.05)}
+    .dot{width:22px;height:22px;border-radius:6px;border:1px solid rgba(0,0,0,.18);flex-shrink:0}
+    .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+    .ch{padding:7px 11px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
+    .ch.on{background:var(--btn);color:var(--btnfg);border-color:var(--btn)}
+    .fld{margin-bottom:10px}
+    .fld label{display:block;font-size:12.5px;font-weight:700;margin-bottom:4px}
+    .fld input,.fld select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+    .btn-go{width:100%;padding:13px 16px;border:0;border-radius:9px;background:var(--btn);color:var(--btnfg);font:inherit;font-size:15px;font-weight:800;cursor:pointer;margin-top:4px}
+    .msg-ok{padding:16px;border-radius:10px;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;font-size:14.5px;font-weight:600}
+    .msg-err{color:#b91c1c;font-size:13px;margin:6px 0 0}
+    footer.f-ftr{background:#1c1917;color:#d6d3d1;padding:28px 20px 38px;font-size:13.5px;text-align:center}
+    @media(max-width:860px){.grid{grid-template-columns:1fr}.steps-bar{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header class="f-hdr"><div class="f-hdr-in"><div class="f-brand"><img src="/assets/refinishdepot-logo.webp" alt="Refinish Depot" style="height:56px;width:auto;display:block"></div></div></header>
+  <main class="wrap">
+    <div class="hero">
+      <span class="badge">No-Obligation Cabinet Refacing Preview &middot; Ontario</span>
+      <h1>Instant Cabinet Door Style & Factory Colour Visualizer</h1>
+      <p>Upload a kitchen photo or pick a sample Ontario layout to preview new refacing door profiles, factory-finish colours, and hardware options before requesting an estimate.</p>
+      <p class="meta-upd">Last updated: December 2026</p>
+    </div>
+    <div class="steps-bar" aria-label="Visualizer steps">
+      <div class="st-pill on">1. Photo or Layout</div>
+      <div class="st-pill on">2. Finish &amp; Style</div>
+      <div class="st-pill on">3. Before / After Slider</div>
+      <div class="st-pill">4. Request Project Estimate</div>
+    </div>
+    <div class="grid">
+      <section class="stage-card" aria-label="Interactive visual preview">
+        <div class="preview-box"><canvas id="vizCanvas" width="960" height="600"></canvas></div>
+        <div class="slider-row">
+          <span>Before</span>
+          <input id="splitRange" type="range" min="0" max="100" value="58" aria-label="Before and after split slider">
+          <span id="activeColorLbl">Crisp Cloud White</span>
+        </div>
+        <label class="upload-zone" for="photoInput">
+          <input id="photoInput" type="file" accept="image/*">
+          <strong>Upload Your Own Kitchen Photo (Optional)</strong>
+          <span>JPG, PNG, or WEBP &mdash; preview renders instantly right in your browser</span>
+        </label>
+        <div class="samples" id="sampleBtns">
+          <button type="button" class="smp-btn on" data-idx="0">L-Shaped GTA Kitchen</button><button type="button" class="smp-btn" data-idx="1">Kitchen + Contrasting Island</button><button type="button" class="smp-btn" data-idx="2">Condo Galley Kitchen</button>
+        </div>
+      </section>
+      <aside class="ctrl-card" aria-label="Swatch picker and estimate form">
+        <p class="sec-lbl">1. Choose Finish Colour</p>
+        <div class="swatches" id="swatchGrid">
+          <button type="button" class="sw on" data-name="Crisp Cloud White" data-hex="#f4f3ee"><span class="dot" style="background:#f4f3ee"></span><span>Crisp Cloud White</span></button><button type="button" class="sw" data-name="Warm Alabaster" data-hex="#e9e2d5"><span class="dot" style="background:#e9e2d5"></span><span>Warm Alabaster</span></button><button type="button" class="sw" data-name="Soft Greige" data-hex="#bfb7ab"><span class="dot" style="background:#bfb7ab"></span><span>Soft Greige</span></button><button type="button" class="sw" data-name="Sage Mist" data-hex="#8f9d8c"><span class="dot" style="background:#8f9d8c"></span><span>Sage Mist</span></button><button type="button" class="sw" data-name="Heritage Navy" data-hex="#243447"><span class="dot" style="background:#243447"></span><span>Heritage Navy</span></button><button type="button" class="sw" data-name="Warm Rift Oak" data-hex="#b79168"><span class="dot" style="background:#b79168"></span><span>Warm Rift Oak</span></button>
+        </div>
+        <p class="sec-lbl">2. New Refacing Door Profile</p>
+        <div class="chips" id="chipGrid">
+          <button type="button" class="ch on" data-val="Slim Shaker">Slim Shaker</button><button type="button" class="ch" data-val="Classic Shaker">Classic Shaker</button><button type="button" class="ch" data-val="Modern Flat Slab">Modern Flat Slab</button><button type="button" class="ch" data-val="Transitional Raised">Transitional Raised</button>
+        </div>
+        <p class="sec-lbl">3. Send Your Preview for a GTA Estimate</p>
+        <form id="ownCrmForm" novalidate>
+          <div class="fld"><label for="qScope">Refacing Project Scope</label><select id="qScope" name="project_type"><option>Replace Peeling Thermofoil Doors</option><option>Full Kitchen Refacing (20–35 Fronts)</option><option>Large Kitchen + Island (35+ Fronts)</option><option>Refacing + New Dovetail Drawers</option></select></div>
+          <div class="fld"><label for="fName">Your Name</label><input id="fName" name="name" required placeholder="Full name"></div>
+          <div class="fld"><label for="fPhone">Phone Number</label><input id="fPhone" name="phone" type="tel" required placeholder="(416) 555-0199"></div>
+          <div class="fld"><label for="fCity">GTA / Ontario City</label><input id="fCity" name="city" required placeholder="e.g. Toronto, Oakville, Vaughan"></div>
+          <div class="fld"><label for="fSrc">How did you hear about us?</label><select id="fSrc" name="lead_source_detail"><option value="Google Search">Google Search</option><option value="ChatGPT">ChatGPT</option><option value="Gemini">Gemini</option><option value="Perplexity">Perplexity</option><option value="Social Media">Social Media</option><option value="Referral">Referral</option></select></div>
+          <button class="btn-go" type="submit">Request Estimate With My Selections</button>
+          <p id="fErr" class="msg-err" hidden></p>
+        </form>
+        <div id="fOk" class="msg-ok" hidden>Thank you. Your visual selections and project details have been sent to Refinish Depot and our team will follow up directly.</div>
+      </aside>
+    </div>
+  </main>
+  <footer class="f-ftr"><div style="max-width:1060px;margin:0 auto"><strong style="color:#fff">Refinish Depot</strong> &middot; Custom Kitchen Cabinet Refacing &amp; New Doors Across Toronto, GTA &amp; Ontario</div></footer>
+  <script>(function(){
+    var cv=document.getElementById('vizCanvas'),ctx=cv.getContext('2d'),rng=document.getElementById('splitRange'),lbl=document.getElementById('activeColorLbl');
+    var state={hex:'#f4f3ee',colorName:'Crisp Cloud White',chip:'Slim Shaker',sample:0,img:null,split:58};
+    function drawScene(isAfter){
+      var w=cv.width,h=cv.height;
+      ctx.fillStyle=isAfter?'#f8fafc':'#edeae4';ctx.fillRect(0,0,w,h);
+      if(state.img){
+        ctx.drawImage(state.img,0,0,w,h);
+        if(isAfter){ctx.globalCompositeOperation='color';ctx.fillStyle=state.hex;ctx.globalAlpha=0.58;ctx.fillRect(0,0,w,h);ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1;}
+        return;
+      }
+      if('kitchen'==='closet'){
+        ctx.fillStyle='#e2ded5';ctx.fillRect(0,480,w,120);
+        if(!isAfter){
+          ctx.strokeStyle='#94a3b8';ctx.lineWidth=4;
+          ctx.beginPath();ctx.moveTo(90,170);ctx.lineTo(870,170);ctx.moveTo(90,195);ctx.lineTo(870,195);ctx.stroke();
+          for(var x=110;x<860;x+=48){ctx.fillStyle='#cbd5e1';ctx.fillRect(x,200,26,185);}
+          ctx.fillStyle='#64748b';ctx.font='700 22px sans-serif';ctx.fillText('BEFORE: Builder Wire Rack',36,44);
+        } else {
+          ctx.fillStyle=state.hex;ctx.strokeStyle='rgba(15,23,42,.22)';ctx.lineWidth=3;
+          ctx.fillRect(70,60,250,420);ctx.strokeRect(70,60,250,420);
+          ctx.fillRect(340,60,280,420);ctx.strokeRect(340,60,280,420);
+          ctx.fillRect(640,60,250,420);ctx.strokeRect(640,60,250,420);
+          for(var y=130;y<=410;y+=70){ctx.strokeRect(352,y,256,60);ctx.fillStyle=state.chip.includes('Brass')?'#b8893b':'#1e293b';ctx.fillRect(452,y+25,56,6);}
+          ctx.fillStyle=state.chip.includes('Brass')?'#b8893b':'#334155';
+          ctx.fillRect(84,150,222,7);ctx.fillRect(84,320,222,7);ctx.fillRect(654,150,222,7);ctx.fillRect(654,320,222,7);
+          ctx.fillStyle='#0f172a';ctx.font='700 22px sans-serif';ctx.fillText('AFTER: '+state.colorName+' ('+state.chip+')',36,44);
+        }
+      } else {
+        ctx.fillStyle='#e5e0d8';ctx.fillRect(0,470,w,130);
+        ctx.fillStyle='#d6d3d1';ctx.fillRect(60,265,840,22);
+        var cabFill=isAfter?state.hex:'#8b5e34';
+        ctx.fillStyle=cabFill;ctx.strokeStyle='rgba(15,23,42,.24)';ctx.lineWidth=3;
+        for(var i=0;i<5;i++){
+          var bx=70+i*166;
+          ctx.fillRect(bx,75,156,175);ctx.strokeRect(bx,75,156,175);
+          if(isAfter&&state.chip!=='Modern Flat Slab'){ctx.strokeRect(bx+14,89,128,147);}
+          ctx.fillRect(bx,290,156,180);ctx.strokeRect(bx,290,156,180);
+          if(isAfter&&state.chip!=='Modern Flat Slab'){ctx.strokeRect(bx+14,304,128,152);}
+          ctx.fillStyle='#1f2937';ctx.fillRect(bx+132,188,6,34);ctx.fillRect(bx+132,312,6,34);ctx.fillStyle=cabFill;
+        }
+        ctx.fillStyle='#1c1917';ctx.font='700 22px sans-serif';
+        ctx.fillText(isAfter?('AFTER: '+state.colorName+' · '+state.chip):'BEFORE: Dated / Peeling Builder Doors',36,44);
+      }
+    }
+    function render(){
+      var cut=Math.round(cv.width*(state.split/100));
+      drawScene(false);
+      ctx.save();ctx.beginPath();ctx.rect(cut,0,cv.width-cut,cv.height);ctx.clip();drawScene(true);ctx.restore();
+      ctx.fillStyle='#ffffff';ctx.fillRect(cut-2,0,4,cv.height);
+    }
+    render();
+    rng.addEventListener('input',function(){state.split=+rng.value;render();});
+    document.getElementById('swatchGrid').addEventListener('click',function(e){var b=e.target.closest('.sw');if(!b)return;document.querySelectorAll('#swatchGrid .sw').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.hex=b.dataset.hex;state.colorName=b.dataset.name;lbl.textContent=state.colorName;render();});
+    document.getElementById('chipGrid').addEventListener('click',function(e){var b=e.target.closest('.ch');if(!b)return;document.querySelectorAll('#chipGrid .ch').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.chip=b.dataset.val;render();});
+    document.getElementById('sampleBtns').addEventListener('click',function(e){var b=e.target.closest('.smp-btn');if(!b)return;document.querySelectorAll('#sampleBtns .smp-btn').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.img=null;state.sample=+b.dataset.idx;render();});
+    document.getElementById('photoInput').addEventListener('change',function(e){var fl=e.target.files&&e.target.files[0];if(!fl)return;var u=URL.createObjectURL(fl),im=new Image();im.onload=function(){state.img=im;render();};im.src=u;});
+    var fm=document.getElementById('ownCrmForm'),err=document.getElementById('fErr'),ok=document.getElementById('fOk');
+    fm.addEventListener('submit',async function(e){e.preventDefault();var nm=document.getElementById('fName').value.trim(),ph=document.getElementById('fPhone').value.replace(/\D/g,''),ct=document.getElementById('fCity').value.trim();if(nm.length<2||ph.length<10||ct.length<2){err.textContent='Please enter your name, a 10-digit phone number, and your GTA city.';err.hidden=false;return;}err.hidden=true;try{await fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({brand:'refinishdepot.ca',source:'start/cabinet-color-check',funnel_slug:'start/cabinet-color-check',project_type:document.getElementById('qScope').value,notes:'Finish: '+state.colorName+' | Option: '+state.chip,name:nm,phone:ph,city:ct,lead_source_detail:document.getElementById('fSrc').value,page_url:location.href,consent_confirmed:true})});}catch(ex){}fm.hidden=true;ok.hidden=false;});
+  })();</script>
+</body>
+</html>
