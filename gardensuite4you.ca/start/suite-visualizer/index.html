@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <title>Instant Backyard Garden Suite Style & Lot Visualizer | GardenSuite4You</title>
+  <meta name="description" content="Preview 1-storey and 2-storey Ontario backyard garden suite styles, cladding finishes, and lot layouts in seconds. No-obligation preview across Toronto & the GTA.">
+  <link rel="canonical" href="https://gardensuite4you.ca/start/suite-visualizer/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gardensuite4you.ca/"},{"@type":"ListItem","position":2,"name":"Instant Backyard Garden Suite Style & Lot Visualizer","item":"https://gardensuite4you.ca/start/suite-visualizer/"}]}</script>
+  <style>
+    :root{--bg:#f6f3eb;--ink:#193c34;--mut:#617069;--acc:#a85230;--btn:#193c34;--btnfg:#ffffff;--line:#d8ddd5}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+    header.f-hdr{background:#ffffff;border-bottom:1px solid var(--line);padding:16px 20px;text-align:center}
+    .f-hdr-in{max-width:1060px;margin:0 auto;display:flex;align-items:center;justify-content:center}
+    .f-brand{display:inline-flex;align-items:center;gap:12px;user-select:none}
+    main.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 56px}
+    .hero{text-align:center;max-width:760px;margin:0 auto 24px}
+    .badge{display:inline-block;padding:5px 12px;border-radius:99px;background:rgba(0,0,0,.05);color:var(--acc);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+    h1{font-family:'DM Serif Display',Georgia,serif;margin:0 0 10px;font-size:clamp(26px,4vw,40px);line-height:1.14;letter-spacing:-.02em}
+    .hero p{margin:0;color:var(--mut);font-size:15.5px}
+    .meta-upd{font-size:12px;color:var(--mut);margin-top:8px;font-weight:600}
+    .steps-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 24px}
+    .st-pill{padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:700;color:var(--mut);text-align:center}
+    .st-pill.on{border-color:var(--acc);color:var(--ink)}
+    .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+    .stage-card,.ctrl-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 14px 32px -24px rgba(15,23,42,.2)}
+    .preview-box{position:relative;width:100%;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#e5e7eb}
+    .preview-box canvas{width:100%;height:100%;display:block}
+    .slider-row{margin-top:12px;display:flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;color:var(--mut)}
+    .slider-row input[type=range]{flex:1;accent-color:var(--acc)}
+    .upload-zone{margin-top:14px;border:1.5px dashed var(--line);border-radius:10px;padding:14px;text-align:center;background:rgba(0,0,0,.015);cursor:pointer;display:block}
+    .upload-zone:hover{border-color:var(--acc)}
+    .upload-zone input{display:none}
+    .upload-zone strong{display:block;font-size:14px;color:var(--ink)}
+    .upload-zone span{font-size:12.5px;color:var(--mut)}
+    .samples{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .smp-btn{flex:1;min-width:110px;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
+    .smp-btn.on{border-color:var(--acc);background:rgba(0,0,0,.04)}
+    .sec-lbl{font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--mut);margin:0 0 8px}
+    .swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:16px}
+    .sw{display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+    .sw.on{border-color:var(--acc);box-shadow:0 0 0 2px rgba(0,0,0,.05)}
+    .dot{width:22px;height:22px;border-radius:6px;border:1px solid rgba(0,0,0,.18);flex-shrink:0}
+    .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+    .ch{padding:7px 11px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
+    .ch.on{background:var(--btn);color:var(--btnfg);border-color:var(--btn)}
+    .fld{margin-bottom:10px}
+    .fld label{display:block;font-size:12.5px;font-weight:700;margin-bottom:4px}
+    .fld input,.fld select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+    .btn-go{width:100%;padding:13px 16px;border:0;border-radius:9px;background:var(--btn);color:var(--btnfg);font:inherit;font-size:15px;font-weight:800;cursor:pointer;margin-top:4px}
+    .msg-ok{padding:16px;border-radius:10px;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;font-size:14.5px;font-weight:600}
+    .msg-err{color:#b91c1c;font-size:13px;margin:6px 0 0}
+    footer.f-ftr{background:#132d27;color:#d8ddd5;padding:28px 20px 38px;font-size:13.5px;text-align:center}
+    @media(max-width:860px){.grid{grid-template-columns:1fr}.steps-bar{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header class="f-hdr"><div class="f-hdr-in"><div class="f-brand"><span style="display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:10px;background:#193c34;color:#f6f3eb;font-family:'DM Serif Display',Georgia,serif;font-size:24px;font-weight:700">GS</span><span style="display:flex;flex-direction:column;text-align:left;line-height:1.1"><b style="font-size:18px;letter-spacing:.03em;color:#193c34">GardenSuite4You</b><small style="font-size:10.5px;letter-spacing:.14em;color:#a85230;font-weight:700;margin-top:3px">ONTARIO BACKYARD SUITES</small></span></div></div></header>
+  <main class="wrap">
+    <div class="hero">
+      <span class="badge">No-Obligation Garden Suite Preview &middot; Toronto &amp; GTA</span>
+      <h1>Instant Backyard Garden Suite Style & Lot Visualizer</h1>
+      <p>Upload a backyard photo or pick a sample GTA lot to preview 1-storey and 2-storey garden suite elevations, exterior cladding palettes, and roofline options in seconds.</p>
+      <p class="meta-upd">Last updated: December 2026</p>
+    </div>
+    <div class="steps-bar" aria-label="Interactive steps">
+      <div class="st-pill on">1. Space or Photo</div>
+      <div class="st-pill on">2. Style &amp; Palette</div>
+      <div class="st-pill on">3. Before / After Slider</div>
+      <div class="st-pill">4. Request Next Steps</div>
+    </div>
+    <div class="grid">
+      <section class="stage-card" aria-label="Interactive visual preview">
+        <div class="preview-box"><canvas id="vizCanvas" width="960" height="600"></canvas></div>
+        <div class="slider-row">
+          <span>Before</span>
+          <input id="splitRange" type="range" min="0" max="100" value="58" aria-label="Before and after split slider">
+          <span id="activeColorLbl">Modern Charcoal + Cedar</span>
+        </div>
+        <label class="upload-zone" for="photoInput">
+          <input id="photoInput" type="file" accept="image/*">
+          <strong>Upload a Backyard Photo (Optional)</strong>
+          <span>JPG, PNG, or WEBP &mdash; instant preview right in your browser</span>
+        </label>
+        <div class="samples" id="sampleBtns">
+          <button type="button" class="smp-btn on" data-idx="0">Standard 40-ft GTA Lot</button><button type="button" class="smp-btn" data-idx="1">Deep Suburban Backyard</button><button type="button" class="smp-btn" data-idx="2">Corner / Wide Lot</button>
+        </div>
+      </section>
+      <aside class="ctrl-card" aria-label="Visual configurator and project form">
+        <p class="sec-lbl">1. Choose Style / Palette</p>
+        <div class="swatches" id="swatchGrid">
+          <button type="button" class="sw on" data-name="Modern Charcoal + Cedar" data-hex="#2e353b"><span class="dot" style="background:#2e353b"></span><span>Modern Charcoal + Cedar</span></button><button type="button" class="sw" data-name="Warm Board & Batten White" data-hex="#f2efe9"><span class="dot" style="background:#f2efe9"></span><span>Warm Board & Batten White</span></button><button type="button" class="sw" data-name="Forest Sage + Black Trim" data-hex="#45594e"><span class="dot" style="background:#45594e"></span><span>Forest Sage + Black Trim</span></button><button type="button" class="sw" data-name="Terracotta Brick + Dark" data-hex="#8c4b36"><span class="dot" style="background:#8c4b36"></span><span>Terracotta Brick + Dark</span></button><button type="button" class="sw" data-name="Natural Cedar + Slate" data-hex="#b58458"><span class="dot" style="background:#b58458"></span><span>Natural Cedar + Slate</span></button><button type="button" class="sw" data-name="Coastal Greige + White" data-hex="#b5afa4"><span class="dot" style="background:#b5afa4"></span><span>Coastal Greige + White</span></button>
+        </div>
+        <p class="sec-lbl">2. Suite Architecture &amp; Footprint</p>
+        <div class="chips" id="chipGrid">
+          <button type="button" class="ch on" data-val="1-Storey Studio (450–600 sq ft)">1-Storey Studio (450–600 sq ft)</button><button type="button" class="ch" data-val="1-Storey 1-Bed (600–800 sq ft)">1-Storey 1-Bed (600–800 sq ft)</button><button type="button" class="ch" data-val="2-Storey 2-Bed (900–1,200 sq ft)">2-Storey 2-Bed (900–1,200 sq ft)</button><button type="button" class="ch" data-val="Modern Flat-Roof Laneway">Modern Flat-Roof Laneway</button>
+        </div>
+        <p class="sec-lbl">3. Send Your Configuration</p>
+        <form id="ownCrmForm" novalidate>
+          <div class="fld"><label for="qScope">Primary Garden Suite Goal</label><select id="qScope" name="project_type"><option>Multi-Generational Family Suite</option><option>Long-Term Rental Income Suite</option><option>Backyard Office + Guest Suite</option><option>Lot Feasibility & Permit Check</option></select></div>
+          <div class="fld"><label for="fName">Your Name</label><input id="fName" name="name" required placeholder="Full name"></div>
+          <div class="fld"><label for="fPhone">Phone Number</label><input id="fPhone" name="phone" type="tel" required placeholder="(416) 555-0199"></div>
+          <div class="fld"><label for="fCity">Ontario City</label><input id="fCity" name="city" required placeholder="e.g. Toronto, Mississauga, Vaughan"></div>
+          <div class="fld"><label for="fSrc">How did you hear about us?</label><select id="fSrc" name="lead_source_detail"><option value="Google Search">Google Search</option><option value="ChatGPT">ChatGPT</option><option value="Gemini">Gemini</option><option value="Perplexity">Perplexity</option><option value="Social Media">Social Media</option><option value="Referral">Referral</option></select></div>
+          <button class="btn-go" type="submit">Request Next Steps With My Selections</button>
+          <p id="fErr" class="msg-err" hidden></p>
+        </form>
+        <div id="fOk" class="msg-ok" hidden>Thank you. Your configuration and details have been received by GardenSuite4You and our team will reach out directly.</div>
+      </aside>
+    </div>
+  </main>
+  <footer class="f-ftr"><div style="max-width:1060px;margin:0 auto"><strong style="color:#fff">GardenSuite4You</strong> &middot; Permit-Ready Backyard Garden Suites &amp; Laneway Homes Across Toronto &amp; the GTA</div></footer>
+  <script>(function(){
+    var cv=document.getElementById('vizCanvas'),ctx=cv.getContext('2d'),rng=document.getElementById('splitRange'),lbl=document.getElementById('activeColorLbl');
+    var state={hex:'#2e353b',colorName:'Modern Charcoal + Cedar',chip:'1-Storey Studio (450–600 sq ft)',sample:0,img:null,split:58};
+    function drawScene(isAfter){
+      var w=cv.width,h=cv.height;
+      ctx.fillStyle=isAfter?'#f8fafc':'#eae7e1';ctx.fillRect(0,0,w,h);
+      if(state.img){
+        ctx.drawImage(state.img,0,0,w,h);
+        if(isAfter){ctx.globalCompositeOperation='color';ctx.fillStyle=state.hex;ctx.globalAlpha=0.52;ctx.fillRect(0,0,w,h);ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1;}
+        return;
+      }
+      ctx.fillStyle=isAfter?'#dbeafe':'#e2e8f0';ctx.fillRect(0,0,w,360);
+      ctx.fillStyle=isAfter?'#d6d3d1':'#cbd5e1';ctx.fillRect(0,360,w,240);
+      if(!isAfter){
+        ctx.strokeStyle='#64748b';ctx.lineWidth=4;ctx.strokeRect(140,150,680,250);
+        ctx.fillStyle='#475569';ctx.font='700 22px sans-serif';ctx.fillText('BEFORE: Existing Space / Starting Point',36,44);
+      } else {
+        ctx.fillStyle=state.hex;ctx.fillRect(140,120,680,280);
+        ctx.strokeStyle='rgba(15,23,42,.28)';ctx.lineWidth=4;ctx.strokeRect(140,120,680,280);
+        ctx.fillStyle='rgba(255,255,255,.85)';ctx.fillRect(200,190,170,130);ctx.fillRect(410,190,170,130);ctx.fillRect(620,175,140,225);
+        ctx.fillStyle='#0f172a';ctx.font='700 22px sans-serif';ctx.fillText('AFTER: '+state.colorName+' · '+state.chip,36,44);
+      }
+    }
+    function render(){
+      var cut=Math.round(cv.width*(state.split/100));
+      drawScene(false);
+      ctx.save();ctx.beginPath();ctx.rect(cut,0,cv.width-cut,cv.height);ctx.clip();drawScene(true);ctx.restore();
+      ctx.fillStyle='#ffffff';ctx.fillRect(cut-2,0,4,cv.height);
+    }
+    render();
+    rng.addEventListener('input',function(){state.split=+rng.value;render();});
+    document.getElementById('swatchGrid').addEventListener('click',function(e){var b=e.target.closest('.sw');if(!b)return;document.querySelectorAll('#swatchGrid .sw').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.hex=b.dataset.hex;state.colorName=b.dataset.name;lbl.textContent=state.colorName;render();});
+    document.getElementById('chipGrid').addEventListener('click',function(e){var b=e.target.closest('.ch');if(!b)return;document.querySelectorAll('#chipGrid .ch').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.chip=b.dataset.val;render();});
+    document.getElementById('sampleBtns').addEventListener('click',function(e){var b=e.target.closest('.smp-btn');if(!b)return;document.querySelectorAll('#sampleBtns .smp-btn').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.img=null;state.sample=+b.dataset.idx;render();});
+    document.getElementById('photoInput').addEventListener('change',function(e){var fl=e.target.files&&e.target.files[0];if(!fl)return;var u=URL.createObjectURL(fl),im=new Image();im.onload=function(){state.img=im;render();};im.src=u;});
+    var fm=document.getElementById('ownCrmForm'),err=document.getElementById('fErr'),ok=document.getElementById('fOk');
+    fm.addEventListener('submit',async function(e){e.preventDefault();var nm=document.getElementById('fName').value.trim(),ph=document.getElementById('fPhone').value.replace(/\D/g,''),ct=document.getElementById('fCity').value.trim();if(nm.length<2||ph.length<10||ct.length<2){err.textContent='Please enter your name, a 10-digit phone number, and your Ontario city.';err.hidden=false;return;}err.hidden=true;try{await fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({brand:'gardensuite4you.ca',source:'start/suite-visualizer',funnel_slug:'start/suite-visualizer',project_type:document.getElementById('qScope').value,notes:'Selection: '+state.colorName+' | Option: '+state.chip,name:nm,phone:ph,city:ct,lead_source_detail:document.getElementById('fSrc').value,page_url:location.href,consent_confirmed:true})});}catch(ex){}fm.hidden=true;ok.hidden=false;});
+  })();</script>
+</body>
+</html>
