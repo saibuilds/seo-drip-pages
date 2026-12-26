@@ -22,3 +22,15 @@
 - CabinetSpray.ca (5/5 PASS): `/mississauga-cabinet-painting/`, `/vaughan-cabinet-painting/`, `/oakville-cabinet-painting/`, `/markham-cabinet-painting/`, `/etobicoke-cabinet-painting/`
 - Refinish Depot (4/4 PASS): `/toronto-cabinet-refacing/`, `/brampton-cabinet-refacing/`, `/scarborough-cabinet-refacing/`, `/peeling-kitchen-cabinet-door-replacement-gta/`
 - Closet North Canada (4/4 PASS): `/brampton-custom-closets/`, `/burlington-custom-closets/`, `/oakville-custom-closets/` (and `/areas/oakville/`), `/richmond-hill-custom-closets/`
+
+## 2026-12-26 — MAR-174 & MAR-173 (PC #2): 2 Interactive Visual-Picker /start/ Funnels + 5 Flagship AEO Comparison/Best-For Spokes (Verified 7/7 HTTP 200 OK)
+- Commit: `224e586` (`saibuilds/seo-drip-pages`; manifest total `1,163`)
+- MAR-174 Visual Funnels (2/2 PASS, served via existing `pc2-mar46-urgency-acc1`/`acc2` with 0 new Workers on acc1 and 0 edits to frozen `seo-drip-acc1`/`acc2`/`clean-funnel-urls`):
+  - https://closetnorth.ca/start/closet-visualizer/
+  - https://refinishdepot.ca/start/cabinet-color-check/
+- MAR-173 AEO Comparison & Best-For Spokes (5/5 PASS, exact routes on `seo-drip-acc1`/`seo-drip-acc2`):
+  - https://djcustomreno.ca/guides/best-kitchen-cabinet-material-for-toronto-humidity-plywood-vs-mdf/
+  - https://luxwoodkitchen.ca/guides/best-luxury-kitchen-wood-species-toronto-white-oak-vs-walnut/
+  - https://cabinetspray.ca/guides/cabinet-spraying-vs-cabinet-refacing-vs-full-replacement-gta/
+  - https://refinishdepot.ca/guides/best-cabinet-refacing-door-material-ontario-mdf-vs-solid-wood-vs-thermofoil/
+  - https://closetnorth.ca/guides/best-custom-closet-system-for-toronto-homes-melamine-vs-plywood-vs-wire/
