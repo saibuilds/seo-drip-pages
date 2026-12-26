@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Ontario Garden Suite Lot &amp; Feasibility Check | GardenSuite4You</title>
+<meta name="description" content="Interactive Ontario backyard garden suite lot feasibility checker for Toronto, Mississauga, Oakville, Vaughan, Markham, and GTA properties under Bill 23 ARU rules.">
+<link rel="canonical" href="https://gardensuite4you.ca/start/garden-suite-lot-check/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://gardensuite4you.ca/#business","name":"GardenSuite4You","url":"https://gardensuite4you.ca/","areaServed":[{"@type":"City","name":"Toronto"},{"@type":"City","name":"Mississauga"},{"@type":"City","name":"Oakville"},{"@type":"City","name":"Burlington"},{"@type":"City","name":"Vaughan"},{"@type":"City","name":"Markham"},{"@type":"City","name":"Richmond Hill"},{"@type":"City","name":"Brampton"},{"@type":"City","name":"Pickering"},{"@type":"City","name":"Ajax"},{"@type":"City","name":"Whitby"},{"@type":"City","name":"Oshawa"}]},{"@type":"Service","@id":"https://gardensuite4you.ca/start/garden-suite-lot-check/#service","name":"Ontario Garden Suite Lot & Feasibility Assessment","serviceType":"Backyard garden suite zoning, ARU feasibility & turnkey build","provider":{"@id":"https://gardensuite4you.ca/#business"},"areaServed":[{"@type":"AdministrativeArea","name":"Greater Toronto Area"},{"@type":"AdministrativeArea","name":"Ontario"}],"url":"https://gardensuite4you.ca/start/garden-suite-lot-check/"},{"@type":"BreadcrumbList","@id":"https://gardensuite4you.ca/start/garden-suite-lot-check/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"GardenSuite4You","item":"https://gardensuite4you.ca/"},{"@type":"ListItem","position":2,"name":"Start","item":"https://gardensuite4you.ca/start/garden-suite-lot-check/"},{"@type":"ListItem","position":3,"name":"Garden Suite Lot & Feasibility Check","item":"https://gardensuite4you.ca/start/garden-suite-lot-check/"}]}]}</script>
+<style>
+:root{--bg:#f6f9f7;--ink:#11211b;--acc:#15803d;--acc-dk:#166534;--soft:rgba(21,128,61,.11);--line:#d5e4da;--muted:#3f5247;--card:#ffffff}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.58;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sheen{0%{transform:translateX(-150%) skewX(-20deg)}60%,100%{transform:translateX(350%) skewX(-20deg)}}
+
+/* Focused brand header (logo resets funnel to Step 1) */
+#s-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1.5px solid var(--line);box-shadow:0 4px 16px rgba(17,33,27,.05)}
+.hdr-in{max-width:1120px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo-btn{display:inline-flex;align-items:center;gap:11px;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.brand-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(145deg,var(--acc),var(--acc-dk));color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:.02em;box-shadow:0 6px 14px rgba(21,128,61,.26)}
+.brand-txt b{display:block;font-size:18px;font-weight:800;color:var(--ink);line-height:1.05}
+.brand-txt small{display:block;font-size:10.5px;font-weight:700;color:var(--acc);letter-spacing:.11em;text-transform:uppercase;margin-top:2px}
+.hdr-pill{display:inline-flex;align-items:center;gap:6px;background:var(--soft);border:1px solid var(--line);color:var(--ink);padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800}
+
+/* Split-Hero Above-the-Fold Layout */
+.hero{max-width:1120px;margin:0 auto;padding:28px 18px 72px;display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:start}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:18px 14px 88px;gap:22px}}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px;margin-bottom:14px}
+h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,44px);line-height:1.12;letter-spacing:-.015em;margin:0 0 14px;color:var(--ink)}
+.lead{font-size:16px;color:var(--muted);margin:0 0 20px;max-width:520px}
+.checks{display:grid;gap:11px;margin:0 0 22px}
+.chk{display:flex;align-items:flex-start;gap:11px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px 14px}
+.chk svg{flex:0 0 20px;color:var(--acc);margin-top:2px}
+.chk b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:2px}
+.chk span{display:block;font-size:13.5px;color:var(--muted)}
+.stamp{font-size:12px;font-weight:700;color:var(--muted)}
+
+/* Right-hand Interactive Funnel Card */
+.card{background:var(--card);border:2px solid var(--acc);border-radius:22px;padding:24px 20px 22px;box-shadow:0 18px 42px rgba(17,33,27,.1);position:relative;animation:rise .35s ease}
+.prog-row{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.back-btn{background:none;border:0;color:var(--muted);font-weight:700;font-size:13px;cursor:pointer;padding:6px 4px;min-height:36px}
+.track{height:10px;background:#e3eee7;border-radius:999px;overflow:hidden;margin-bottom:16px}
+.fill{height:100%;background:linear-gradient(90deg,var(--ink),var(--acc));border-radius:999px;transition:width .28s ease}
+.reward{display:none;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:9px 12px;font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:14px}
+.reward.on{display:flex}
+.step{display:none;animation:rise .22s ease}.step.on{display:block}
+.step h2{margin:0 0 6px;font-size:clamp(19px,3vw,23px);line-height:1.22;font-weight:800;color:var(--ink)}
+.step-sub{margin:0 0 15px;font-size:13.5px;color:var(--muted)}
+
+/* Visual Tap Tiles (>=48px tap targets) */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:480px){.tiles{grid-template-columns:1fr}}
+.tile{display:flex;align-items:flex-start;gap:11px;width:100%;min-height:66px;padding:13px 13px;background:#fff;border:1.8px solid var(--line);border-radius:14px;text-align:left;cursor:pointer;transition:all .15s ease;color:var(--ink)}
+.tile:hover{border-color:var(--acc);background:var(--soft);transform:translateY(-1px)}
+.tile svg{flex:0 0 22px;color:var(--acc);margin-top:2px}
+.tile strong{display:block;font-size:14.5px;line-height:1.25}
+.tile span{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.35}
+.cities{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.city-btn{min-height:50px;padding:11px 12px;background:#fff;border:1.8px solid var(--line);border-radius:12px;font-size:14px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left;display:flex;align-items:center;justify-content:space-between;transition:all .15s ease}
+.city-btn:hover{border-color:var(--acc);background:var(--soft)}
+
+/* Instant Tailored Checklist Takeaway (BEFORE Contact Info) */
+.takeaway{background:#f2f8f4;border:1.5px solid var(--acc);border-radius:14px;padding:15px 16px;margin-bottom:16px}
+.takeaway-k{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.takeaway h3{margin:0 0 8px;font-size:16.5px;color:var(--ink)}
+.takeaway ul{margin:0;padding-left:18px;font-size:13.5px;color:#1e3529}
+.takeaway li{margin-bottom:5px}
+
+/* Semantic Form Fields */
+.fld{margin-bottom:11px}
+.fld label{display:block;font-size:12.5px;font-weight:800;color:var(--ink);margin-bottom:4px}
+.fld input,.fld select{width:100%;min-height:48px;padding:11px 13px;border:1.8px solid #bdd2c5;border-radius:11px;font-size:16px;background:#fbfdfb;color:var(--ink)}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--acc);background:#fff}
+.cta{position:relative;overflow:hidden;width:100%;min-height:54px;padding:14px 18px;border:0;border-radius:13px;background:linear-gradient(135deg,var(--acc),var(--acc-dk));color:#fff;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 10px 22px rgba(21,128,61,.25)}
+.cta::before{content:"";position:absolute;top:0;bottom:0;left:0;width:36%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);animation:sheen 3.6s ease-in-out infinite;pointer-events:none}
+.pipeda{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.45}
+.err{color:#b91c1c;font-size:13px;font-weight:700;margin:0 0 10px;display:none}
+
+/* Sticky Mobile CTA */
+.mob-bar{display:none}
+@media(max-width:900px){
+  .mob-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1.5px solid var(--line);padding:10px 14px;box-shadow:0 -6px 20px rgba(17,33,27,.08)}
+  .mob-bar a{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;font-size:15px;border-radius:12px}
+}
+.ft{text-align:center;padding:22px 16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);background:#fff}
+</style>
+</head>
+<body>
+<header id="s-header">
+  <div class="hdr-in">
+    <button type="button" class="logo-btn" id="logoReset" aria-label="GardenSuite4You — Restart Lot Check">
+      <span class="brand-mark" aria-hidden="true">GS</span>
+      <span class="brand-txt"><b>GardenSuite4You</b><small>Ontario Backyard Suites &amp; ARUs</small></span>
+    </button>
+    <span class="hdr-pill">Ontario Bill 23 ARU Specialists</span>
+  </div>
+</header>
+
+<main class="hero">
+  <section>
+    <span class="eyebrow">60-Second Lot Feasibility Check</span>
+    <h1>Check If Your Ontario Backyard Qualifies for a Permitted Garden Suite</h1>
+    <p class="lead">Tap through four quick property questions to get a tailored municipal setback, servicing, and Bill 23 feasibility checklist for your lot—with zero typing required to start.</p>
+
+    <div class="checks">
+      <div class="chk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        <div><b>Municipal Zoning &amp; Setback Alignment</b><span>Tailored to City of Toronto, Mississauga (Peel), Oakville (Halton), Vaughan, Markham, and GTA by-laws.</span></div>
+      </div>
+      <div class="chk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        <div><b>Fire Access, Tree Protection &amp; Servicing Check</b><span>Covers 1.0 m emergency access paths, 1-inch water upsizing, 200A hydro tie-ins, and helical-pile vs. frost-wall foundations.</span></div>
+      </div>
+      <div class="chk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        <div><b>Instant On-Screen Feasibility Checklist First</b><span>Review your lot-specific Ontario permitting roadmap immediately before deciding whether to request a specialist callback.</span></div>
+      </div>
+    </div>
+    <div class="stamp">Last updated: December 2026 &middot; Serving Toronto, Mississauga, Oakville, York &amp; Durham Region</div>
+  </section>
+
+  <section class="card" id="funnelCard" aria-label="Garden Suite Lot Feasibility Funnel">
+    <div class="prog-row">
+      <button type="button" class="back-btn" id="backBtn" style="visibility:hidden">&larr; Back</button>
+      <span id="stepText">Step 1 of 4</span>
+    </div>
+    <div class="track"><div class="fill" id="progFill" style="width:25%"></div></div>
+    <div class="reward" id="rewardBanner"></div>
+
+    <form id="owncrm-quote-form" action="https://portfolio-lead-intake.saieashh.workers.dev/api/lead" method="post" novalidate>
+      <input type="hidden" name="property_type" id="hProp">
+      <input type="hidden" name="city" id="hCity">
+      <input type="hidden" name="suite_goal" id="hGoal">
+      <input type="hidden" name="timeline" id="hTime">
+
+      <!-- STEP 1: Property Type (Tap Tiles) -->
+      <div class="step on" data-step="1">
+        <h2>What type of residential property do you own?</h2>
+        <p class="step-sub">Tap your lot type to begin your Ontario ARU check.</p>
+        <div class="tiles">
+          <button type="button" class="tile" data-prop="Detached Home (Standard Suburban Lot)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+            <div><strong>Detached Home</strong><span>Standard or deep residential backyard</span></div>
+          </button>
+          <button type="button" class="tile" data-prop="Wide / Corner Detached Lot">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M10 10v10"/></svg>
+            <div><strong>Wide or Corner Lot</strong><span>Generous side-yard access &amp; frontage</span></div>
+          </button>
+          <button type="button" class="tile" data-prop="Semi-Detached or Urban Narrow Lot">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M12 3v18"/></svg>
+            <div><strong>Semi-Detached / Urban</strong><span>Compact Toronto or inner-GTA lot</span></div>
+          </button>
+          <button type="button" class="tile" data-prop="Detached Garage Conversion / Laneway">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
+            <div><strong>Rear Garage / Laneway</strong><span>Existing rear structure or laneway access</span></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2: GTA City -->
+      <div class="step" data-step="2">
+        <h2>Which GTA or Ontario city is the property in?</h2>
+        <p class="step-sub">Municipal zoning, setbacks, and regional servicing rules vary by city.</p>
+        <div class="cities">
+          <button type="button" class="city-btn" data-city="Toronto (City / Etobicoke / North York / Scarborough)"><span>Toronto / GTA Core</span><span>&rsaquo;</span></button>
+          <button type="button" class="city-btn" data-city="Mississauga"><span>Mississauga</span><span>&rsaquo;</span></button>
+          <button type="button" class="city-btn" data-city="Oakville / Burlington"><span>Oakville / Burlington</span><span>&rsaquo;</span></button>
+          <button type="button" class="city-btn" data-city="Vaughan / Richmond Hill"><span>Vaughan / Richmond Hill</span><span>&rsaquo;</span></button>
+          <button type="button" class="city-btn" data-city="Markham"><span>Markham</span><span>&rsaquo;</span></button>
+          <button type="button" class="city-btn" data-city="Brampton"><span>Brampton</span><span>&rsaquo;</span></button>
+          <button type="button" class="city-btn" data-city="Pickering / Ajax / Whitby / Oshawa"><span>Durham Region</span><span>&rsaquo;</span></button>
+          <button type="button" class="city-btn" data-city="Other Ontario Municipality"><span>Other Ontario City</span><span>&rsaquo;</span></button>
+        </div>
+      </div>
+
+      <!-- STEP 3: Suite Size / Goal & Timeline -->
+      <div class="step" data-step="3">
+        <h2>Which suite layout and goal fit your plans?</h2>
+        <p class="step-sub">Select your target footprint to generate your tailored Ontario checklist.</p>
+        <div class="tiles">
+          <button type="button" class="tile" data-goal="1-Bed Single-Storey Accessible In-Law Suite (600-750 sq ft)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>
+            <div><strong>1-Bed Accessible In-Law</strong><span>Single-storey, zero-step entry</span></div>
+          </button>
+          <button type="button" class="tile" data-goal="2-Bed Two-Storey Rental / Family Suite (800-1050 sq ft)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 12h16"/></svg>
+            <div><strong>2-Bed Two-Storey Suite</strong><span>Compact footprint, rental income</span></div>
+          </button>
+          <button type="button" class="tile" data-goal="Compact Studio / Work-Live Backyard Loft (400-550 sq ft)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg>
+            <div><strong>Studio / Work-Live Loft</strong><span>Efficient urban rear-yard layout</span></div>
+          </button>
+          <button type="button" class="tile" data-goal="Undecided — Maximize Legal Footprint on Lot">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/></svg>
+            <div><strong>Maximize Lot Potential</strong><span>Let zoning envelope guide size</span></div>
+          </button>
+        </div>
+        <div class="fld" style="margin-top:14px">
+          <label for="timeSel">Target Permitting / Build Window</label>
+          <select id="timeSel" name="timeline_select">
+            <option value="Within 3 months (Start Survey &amp; Permits)">Within 3 months — Start Survey &amp; Permits</option>
+            <option value="3 to 6 months (2027 Spring/Summer Build)">3 to 6 months — Spring / Summer Build</option>
+            <option value="6 to 12 months (Planning Ahead)">6 to 12 months — Early Planning</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- STEP 4: Instant Tailored Feasibility Checklist + Short 3-Field OwnCRM Form -->
+      <div class="step" data-step="4">
+        <div class="takeaway" id="takeawayBox">
+          <div class="takeaway-k">Your Tailored Ontario Lot Feasibility Checklist</div>
+          <h3 id="tkTitle">Ontario ARU Feasibility Roadmap</h3>
+          <ul id="tkList"></ul>
+        </div>
+        <h2>Request Your Lot &amp; Zoning Consultation</h2>
+        <p class="step-sub">Leave your details for a direct GardenSuite4You specialist callback on your exact address.</p>
+        <div class="err" id="formErr">Please enter your full name and phone number.</div>
+        <div class="fld"><label for="fn">Full Name</label><input id="fn" name="name" required autocomplete="name" placeholder="Your full name"></div>
+        <div class="fld"><label for="fp">Phone Number</label><input id="fp" name="phone" type="tel" required autocomplete="tel" placeholder="Your phone number"></div>
+        <div class="fld"><label for="fe">Email Address</label><input id="fe" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+        <div class="fld">
+          <label for="fs">How did you hear about us? (Optional)</label>
+          <select id="fs" name="lead_source_detail">
+            <option value="">Select an option</option>
+            <option>Google Search</option>
+            <option>ChatGPT</option>
+            <option>Gemini / Google AI</option>
+            <option>Perplexity</option>
+            <option>Instagram / TikTok</option>
+            <option>Referral / Other</option>
+          </select>
+        </div>
+        <button type="submit" class="cta" id="submitBtn">Schedule Lot Feasibility Callback &rarr;</button>
+        <p class="pipeda">PIPEDA Privacy Notice: Your contact details are used solely by GardenSuite4You to follow up on your Ontario backyard suite inquiry and are never sold to third-party lead brokers.</p>
+      </div>
+
+      <!-- STEP 5: Confirmed -->
+      <div class="step" data-step="5">
+        <h2>Feasibility Request Logged</h2>
+        <p class="step-sub" style="margin-bottom:0">Thank you. Our GardenSuite4You Ontario team has received your property profile and will reach out promptly to walk through setbacks, servicing, and next steps for your lot.</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<div class="mob-bar"><a href="#funnelCard">Start 60-Second Lot Check &rarr;</a></div>
+<footer class="ft">&copy; 2026 GardenSuite4You &middot; Ontario Backyard Garden Suites &amp; Laneway Homes</footer>
+
+<script>
+(function(){
+  var EP='https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+  var qs=new URLSearchParams(window.location.search);
+  var cur=1;
+  var d={
+    site:'gardensuite4you.ca',
+    slug:'start/garden-suite-lot-check',
+    variant_id:'mar143-gs-lot-check-v1',
+    funnel_archetype:'nextgen-split-hero-tap-tile',
+    utm_source:qs.get('utm_source')||'',
+    utm_campaign:qs.get('utm_campaign')||'',
+    utm_content:qs.get('utm_content')||'',
+    property_type:'',city:'',suite_goal:'',timeline:'Within 3 months (Start Survey & Permits)',steps_completed:0
+  };
+  function dispatch(stage){
+    d.stage=stage;
+    var body=JSON.stringify(d);
+    try{
+      fetch(EP,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){});
+    }catch(e){
+      try{navigator.sendBeacon(EP,new Blob([body],{type:'application/json'}));}catch(err){}
+    }
+  }
+  function buildTakeaway(){
+    document.getElementById('tkTitle').textContent=d.city+' — '+d.property_type;
+    var isPeelHalton=/Mississauga|Oakville|Burlington|Brampton/i.test(d.city);
+    var items=[
+      '<strong>Provincial ARU Eligibility:</strong> Ontario Bill 23 permits qualifying backyard suites as-of-right without municipal development charges.',
+      isPeelHalton
+        ? '<strong>Peel / Halton Servicing &amp; Grading:</strong> Confirm Region of Peel or Halton 1-inch water upsizing, civil lot-grading swales, and local residential zone height caps.'
+        : '<strong>City Separation &amp; Softscape:</strong> Verify 5.0 m (1-storey) or 7.5 m (2-storey) main-house separation, 50% rear-yard soft landscaping, and private tree protection zones.',
+      '<strong>Mandatory Emergency Access:</strong> Confirm an unobstructed 1.0-metre side-yard fire path from the street curb to the suite entrance.',
+      '<strong>Target Suite Match ('+d.suite_goal+'):</strong> Prepare an OLS topographical survey and 200A main-panel check before architectural permit drawings.'
+    ];
+    document.getElementById('tkList').innerHTML=items.map(function(i){return '<li>'+i+'</li>';}).join('');
+  }
+  function go(n,msg){
+    cur=n;
+    d.steps_completed=Math.max(d.steps_completed,n-1);
+    document.querySelectorAll('.step').forEach(function(el){el.classList.toggle('on',Number(el.getAttribute('data-step'))===n);});
+    document.getElementById('progFill').style.width=(n<=4?n*25:100)+'%';
+    document.getElementById('stepText').textContent=n<=4?('Step '+n+' of 4'):'Complete';
+    document.getElementById('backBtn').style.visibility=(n>1&&n<=4)?'visible':'hidden';
+    var rb=document.getElementById('rewardBanner');
+    if(msg){rb.textContent=msg;rb.classList.add('on');}else if(n===1){rb.classList.remove('on');}
+  }
+  document.getElementById('logoReset').addEventListener('click',function(){go(1,'');});
+  document.getElementById('backBtn').addEventListener('click',function(){if(cur>1&&cur<=4)go(cur-1,'');});
+  document.querySelectorAll('[data-prop]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      d.property_type=btn.getAttribute('data-prop');
+      d.step1_branch=d.property_type;
+      document.getElementById('hProp').value=d.property_type;
+      go(2,'Lot type saved: '+d.property_type);
+    });
+  });
+  document.querySelectorAll('[data-city]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      d.city=btn.getAttribute('data-city');
+      document.getElementById('hCity').value=d.city;
+      go(3,'Municipal profile loaded: '+d.city);
+    });
+  });
+  document.querySelectorAll('[data-goal]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      d.suite_goal=btn.getAttribute('data-goal');
+      d.timeline=document.getElementById('timeSel').value;
+      document.getElementById('hGoal').value=d.suite_goal;
+      document.getElementById('hTime').value=d.timeline;
+      buildTakeaway();
+      go(4,'Tailored Ontario feasibility checklist ready below.');
+    });
+  });
+  document.getElementById('owncrm-quote-form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    d.name=(document.getElementById('fn').value||'').trim();
+    d.phone=(document.getElementById('fp').value||'').trim();
+    d.email=(document.getElementById('fe').value||'').trim();
+    d.lead_source_detail=document.getElementById('fs').value||'';
+    d.timeline=document.getElementById('timeSel').value;
+    var err=document.getElementById('formErr');
+    if(!d.name||!d.phone){err.style.display='block';return;}
+    err.style.display='none';
+    dispatch('q3_booked');
+    go(5,'');
+  });
+})();
+</script>
+</body>
+</html>
