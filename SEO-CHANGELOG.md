@@ -34,3 +34,10 @@
   - https://cabinetspray.ca/guides/cabinet-spraying-vs-cabinet-refacing-vs-full-replacement-gta/
   - https://refinishdepot.ca/guides/best-cabinet-refacing-door-material-ontario-mdf-vs-solid-wood-vs-thermofoil/
   - https://closetnorth.ca/guides/best-custom-closet-system-for-toronto-homes-melamine-vs-plywood-vs-wire/
+
+## 2026-12-26 — MAR-175 & MAR-176 (PC #2): Rule 10 Sitemap Sync (5/5 Additive) + IndexNow (22 URLs, 200 OK) + 5 Worth-It AEO Spokes + 10 Outer-GTA Wave C City Spokes (Verified 15/15 HTTP 200 OK)
+- Commit: `1298c94` (`saibuilds/seo-drip-pages`; manifest total `1,178`; backfilled `site` + `lastmod` keys on 49 manifest rows so `pc2-mar48-sitemap-merge-acc1`/`acc2` merges additively)
+- Live Sitemap Counts Verified (0 shrinkage, 0 missing across all 22 MAR-173/174/175/176 URLs): `djcustomreno.ca` 446->452 | `luxwoodkitchen.ca` 172->180 | `cabinetspray.ca` 170->176 | `refinishdepot.ca` 211->218 | `closetnorth.ca` 145->152
+- IndexNow `200 OK` across all 5 hosts (22/22 URLs).
+- MAR-175 (5/5 PASS): `djcustomreno.ca/guides/is-a-custom-plywood-kitchen-worth-it-for-toronto-resale-value/`, `luxwoodkitchen.ca/guides/is-a-butler-pantry-worth-it-in-a-gta-luxury-kitchen/`, `cabinetspray.ca/guides/should-i-spray-or-replace-solid-oak-kitchen-cabinets-in-toronto/`, `refinishdepot.ca/guides/is-kitchen-cabinet-refacing-worth-it-in-ontario-homes/`, `closetnorth.ca/guides/are-custom-built-in-closets-worth-it-in-toronto-condos/`
+- MAR-176 (10/10 PASS, Zero Milton): `djcustomreno.ca` (Newmarket, Barrie), `luxwoodkitchen.ca` (Aurora, Newmarket), `cabinetspray.ca` (Aurora, Whitby), `refinishdepot.ca` (Oshawa, Guelph), `closetnorth.ca` (Newmarket, Whitby)
