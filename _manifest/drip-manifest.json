@@ -10029,6 +10029,36 @@
       "wave": "mar189-top6-rebuilds",
       "added": "2026-12-26",
       "lastmod": "2026-12-26"
+    },
+    {
+      "url": "https://djcustomreno.ca/start/project-match/",
+      "site": "djcustomreno.ca",
+      "domain": "djcustomreno.ca",
+      "path": "/start/project-match/",
+      "file": "djcustomreno.ca/start/project-match/index.html",
+      "wave": "mar192-branching-funnels",
+      "added": "2026-12-26",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "url": "https://luxwoodkitchen.ca/start/custom-kitchen-quiz/",
+      "site": "luxwoodkitchen.ca",
+      "domain": "luxwoodkitchen.ca",
+      "path": "/start/custom-kitchen-quiz/",
+      "file": "luxwoodkitchen.ca/start/custom-kitchen-quiz/index.html",
+      "wave": "mar192-branching-funnels",
+      "added": "2026-12-26",
+      "lastmod": "2026-12-26"
+    },
+    {
+      "url": "https://sathideals.ca/start/deal-matcher/",
+      "site": "sathideals.ca",
+      "domain": "sathideals.ca",
+      "path": "/start/deal-matcher/",
+      "file": "sathideals.ca/start/deal-matcher/index.html",
+      "wave": "mar192-branching-funnels",
+      "added": "2026-12-26",
+      "lastmod": "2026-12-26"
     }
   ]
 }
