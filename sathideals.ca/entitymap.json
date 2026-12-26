@@ -1,0 +1,37 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "RealEstateAgent",
+    "@id":  "https://sathideals.ca/#organization",
+    "name":  "SathiDeals",
+    "url":  "https://sathideals.ca/",
+    "email":  "info@sathideals.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Ontario Rent-to-Own Home Programs",
+                     "Seller VTB Financing Solutions",
+                     "GTA Residential Real Estate Advisory"
+                 ],
+    "sameAs":  [
+                   "https://sathideals.ca/",
+                   "https://sathideals.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26",
+    "telephone":  "+1-647-838-2378"
+}
