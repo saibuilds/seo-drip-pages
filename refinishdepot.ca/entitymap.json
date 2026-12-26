@@ -1,0 +1,36 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "HomeAndConstructionBusiness",
+    "@id":  "https://refinishdepot.ca/#organization",
+    "name":  "Refinish Depot",
+    "url":  "https://refinishdepot.ca/",
+    "email":  "info@refinishdepot.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Kitchen Cabinet Refinishing",
+                     "Cabinet Door Replacement \u0026 Refacing",
+                     "Commercial \u0026 Residential Refinishing"
+                 ],
+    "sameAs":  [
+                   "https://refinishdepot.ca/",
+                   "https://refinishdepot.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26"
+}
