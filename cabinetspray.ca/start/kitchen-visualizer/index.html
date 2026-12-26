@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <title>Instant Kitchen Cabinet Colour Visualizer | CabinetSpray.ca</title>
+  <meta name="description" content="Upload a photo of your kitchen cabinets to preview factory-finish catalyzed spray colours and hardware upgrades in seconds across Toronto and the GTA.">
+  <link rel="canonical" href="https://cabinetspray.ca/start/kitchen-visualizer/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Instant Kitchen Cabinet Colour Visualizer | CabinetSpray.ca">
+  <meta property="og:description" content="Upload a photo of your kitchen cabinets to preview factory-finish catalyzed spray colours and hardware upgrades in seconds across Toronto and the GTA.">
+  <meta property="og:url" content="https://cabinetspray.ca/start/kitchen-visualizer/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cabinetspray.ca/"},{"@type":"ListItem","position":2,"name":"Instant Kitchen Visualizer","item":"https://cabinetspray.ca/start/kitchen-visualizer/"}]}</script>
+  <style>
+    :root{--bg:#ffffff;--ink:#0f172a;--mut:#33474e;--acc:#009877;--btn:#009877;--btnfg:#ffffff;--line:#e2e8f0}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+    header.f-hdr{background:#ffffff;border-bottom:1px solid var(--line);padding:16px 20px;text-align:center}
+    .f-hdr-in{max-width:1060px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:14px}
+    .f-brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-weight:800;line-height:1.15;user-select:none}
+    .f-btxt{display:flex;flex-direction:column;text-align:left;line-height:1.1}
+    .f-btxt b{font-size:17px;letter-spacing:.05em;color:var(--ink)}
+    .f-btxt small{font-size:10.5px;letter-spacing:.14em;color:var(--mut);font-weight:600;margin-top:3px}
+    main.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 56px}
+    .hero{text-align:center;max-width:760px;margin:0 auto 24px}
+    .badge{display:inline-block;padding:5px 12px;border-radius:99px;background:rgba(0,0,0,.05);color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+    h1{font-family:'Plus Jakarta Sans',system-ui,sans-serif;margin:0 0 10px;font-size:clamp(26px,4vw,40px);line-height:1.14;letter-spacing:-.02em}
+    .hero p{margin:0;color:var(--mut);font-size:15.5px}
+    .meta-upd{font-size:12px;color:var(--mut);margin-top:8px;font-weight:600}
+    .steps-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 24px}
+    .st-pill{padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:700;color:var(--mut);text-align:center}
+    .st-pill.on{border-color:var(--acc);color:var(--ink);box-shadow:0 0 0 2px rgba(0,0,0,.04)}
+    .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+    .stage-card,.ctrl-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 14px 32px -24px rgba(15,23,42,.2)}
+    .preview-box{position:relative;width:100%;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#e5e7eb}
+    .preview-box canvas{width:100%;height:100%;display:block}
+    .slider-row{margin-top:12px;display:flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;color:var(--mut)}
+    .slider-row input[type=range]{flex:1;accent-color:var(--acc)}
+    .upload-zone{margin-top:14px;border:1.5px dashed var(--line);border-radius:10px;padding:14px;text-align:center;background:rgba(0,0,0,.015);cursor:pointer}
+    .upload-zone:hover{border-color:var(--acc)}
+    .upload-zone input{display:none}
+    .upload-zone strong{display:block;font-size:14px;color:var(--ink)}
+    .upload-zone span{font-size:12.5px;color:var(--mut)}
+    .samples{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .smp-btn{flex:1;min-width:110px;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
+    .smp-btn.on{border-color:var(--acc);background:rgba(0,0,0,.04)}
+    .sec-lbl{font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--mut);margin:0 0 8px}
+    .swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:16px}
+    .sw{display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+    .sw.on{border-color:var(--acc);box-shadow:0 0 0 2px rgba(0,0,0,.05)}
+    .dot{width:22px;height:22px;border-radius:6px;border:1px solid rgba(0,0,0,.18);flex-shrink:0}
+    .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+    .ch{padding:7px 11px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
+    .ch.on{background:var(--btn);color:var(--btnfg);border-color:var(--btn)}
+    .fld{margin-bottom:10px}
+    .fld label{display:block;font-size:12.5px;font-weight:700;margin-bottom:4px}
+    .fld input,.fld select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+    .btn-go{width:100%;padding:13px 16px;border:0;border-radius:9px;background:var(--btn);color:var(--btnfg);font:inherit;font-size:15px;font-weight:800;cursor:pointer;margin-top:4px}
+    .msg-ok{padding:16px;border-radius:10px;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;font-size:14.5px;font-weight:600}
+    .msg-err{color:#b91c1c;font-size:13px;margin:6px 0 0}
+    footer.f-ftr{background:#08243f;color:#cbd5e1;padding:28px 20px 38px;font-size:13.5px;text-align:center}
+    @media(max-width:860px){.grid{grid-template-columns:1fr}.steps-bar{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header class="f-hdr"><div class="f-hdr-in"><div class="f-brand"><img src="/assets/cabinetspray-logo.webp" alt="CabinetSpray.ca" style="height:56px;width:auto;display:block"></div></div></header>
+  <main class="wrap">
+    <div class="hero">
+      <span class="badge">No-Obligation Kitchen Preview &middot; Toronto &amp; GTA</span>
+      <h1>Instant Kitchen Cabinet Colour & Finish Visualizer</h1>
+      <p>Upload your kitchen photo or choose a sample layout to preview factory-finish sprayed cabinet colours and hardware options before requesting an estimate.</p>
+      <p class="meta-upd">Last updated: December 2026</p>
+    </div>
+    <div class="steps-bar" aria-label="Visualizer steps">
+      <div class="st-pill on" id="sp1">1. Photo or Layout</div>
+      <div class="st-pill on" id="sp2">2. Colour &amp; Hardware</div>
+      <div class="st-pill on" id="sp3">3. Before / After Slider</div>
+      <div class="st-pill" id="sp4">4. Request Project Estimate</div>
+    </div>
+    <div class="grid">
+      <section class="stage-card" aria-label="Interactive kitchen preview">
+        <div class="preview-box"><canvas id="vizCanvas" width="960" height="600"></canvas></div>
+        <div class="slider-row">
+          <span>Before</span>
+          <input id="splitRange" type="range" min="0" max="100" value="55" aria-label="Before and after split slider">
+          <span id="activeColorLbl">Modern White Shaker</span>
+        </div>
+        <label class="upload-zone" for="photoInput">
+          <input id="photoInput" type="file" accept="image/*">
+          <strong>Upload Your Own Kitchen Photo (Optional)</strong>
+          <span>Tap to pick a kitchen photo from your phone or computer — stays private in your browser</span>
+        </label>
+        <div class="samples" role="group" aria-label="Sample kitchen layouts">
+          <button type="button" class="smp-btn on" data-layout="island">Island Kitchen</button>
+          <button type="button" class="smp-btn" data-layout="lshape">L-Shaped Kitchen</button>
+          <button type="button" class="smp-btn" data-layout="galley">Galley Kitchen</button>
+        </div>
+      </section>
+      <section class="ctrl-card" aria-label="Style selector and estimate request">
+        <p class="sec-lbl">Step 2 &mdash; Pick Cabinet Colour Swatch</p>
+        <div class="swatches" id="swatchGrid">
+          <button type="button" class="sw on" data-name="Modern White Shaker" data-hex="#F4F2EC" data-island="#F4F2EC"><span class="dot" style="background:#F4F2EC"></span>Modern White Shaker</button>
+          <button type="button" class="sw" data-name="Warm Greige" data-hex="#CFC7BC" data-island="#CFC7BC"><span class="dot" style="background:#CFC7BC"></span>Warm Greige</button>
+          <button type="button" class="sw" data-name="Deep Navy Two-Tone" data-hex="#F4F2EC" data-island="#1D3557"><span class="dot" style="background:#1D3557"></span>Deep Navy Two-Tone</button>
+          <button type="button" class="sw" data-name="Sage Green" data-hex="#8F9E8B" data-island="#6E7F6B"><span class="dot" style="background:#8F9E8B"></span>Sage Green</button>
+          <button type="button" class="sw" data-name="Matte Black" data-hex="#272A2E" data-island="#1B1D20"><span class="dot" style="background:#272A2E"></span>Matte Black</button>
+          <button type="button" class="sw" data-name="Natural Rift White Oak" data-hex="#C8A986" data-island="#B6946E"><span class="dot" style="background:#C8A986"></span>Rift White Oak</button>
+          <button type="button" class="sw" data-name="Classic Cream" data-hex="#EDE5D5" data-island="#DDD2BD"><span class="dot" style="background:#EDE5D5"></span>Classic Cream</button>
+        </div>
+        <p class="sec-lbl">Hardware Finish</p>
+        <div class="chips" id="hwChips">
+          <button type="button" class="ch on" data-hw="Brushed Brass" data-hhex="#C59B43">Brushed Brass</button>
+          <button type="button" class="ch" data-hw="Matte Black" data-hhex="#1E2022">Matte Black</button>
+          <button type="button" class="ch" data-hw="Satin Nickel" data-hhex="#A8B0B8">Satin Nickel</button>
+          <button type="button" class="ch" data-hw="Champagne Bronze" data-hhex="#B69668">Champagne Bronze</button>
+        </div>
+        <p class="sec-lbl">Cabinet Count</p>
+        <div class="chips" id="scopeChips">
+          <button type="button" class="ch on" data-sc="Under 20 Doors & Drawers">Under 20 Doors & Drawers</button><button type="button" class="ch" data-sc="20 to 35 Doors & Drawers">20 to 35 Doors & Drawers</button><button type="button" class="ch" data-sc="35+ Doors & Drawers">35+ Doors & Drawers</button><button type="button" class="ch" data-sc="Kitchen + Island Two-Tone">Kitchen + Island Two-Tone</button>
+        </div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+        <p class="sec-lbl">Step 4 &mdash; Save Preview &amp; Request Estimate</p>
+        <form id="vizForm" novalidate>
+          <div class="fld"><label for="vName">Full Name</label><input id="vName" name="name" required autocomplete="name" placeholder="Your name"></div>
+          <div class="fld"><label for="vPhone">Phone Number</label><input id="vPhone" name="phone" type="tel" required autocomplete="tel" placeholder="(416) 555-0199"></div>
+          <div class="fld"><label for="vEmail">Email Address</label><input id="vEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+          <div class="fld"><label for="vCity">GTA / Ontario City</label><select id="vCity" name="city" required><option value="">Select your city...</option><option>Toronto</option><option>Scarborough</option><option>North York</option><option>Etobicoke</option><option>Mississauga</option><option>Brampton</option><option>Vaughan</option><option>Markham</option><option>Richmond Hill</option><option>Oakville</option><option>Burlington</option><option>Hamilton</option><option>Pickering</option><option>Ajax</option><option>Whitby</option><option>Oshawa</option><option>Newmarket</option><option>Aurora</option><option>Barrie</option><option>Other Ontario City</option></select></div>
+          <div class="fld"><label for="vSrc">How did you hear about us?</label><select id="vSrc" name="lead_source_detail"><option value="Google">Google</option><option value="ChatGPT">ChatGPT</option><option value="Gemini">Gemini</option><option value="Perplexity">Perplexity</option><option value="Instagram">Instagram</option><option value="Facebook">Facebook</option><option value="Referral">Referral</option></select></div>
+          <button class="btn-go" type="submit">Request My Kitchen Estimate</button>
+          <p id="vErr" class="msg-err" hidden></p>
+        </form>
+        <div id="vOk" class="msg-ok" hidden>Thank you. Your kitchen visualizer selections have been sent to our CabinetSpray.ca team and we will follow up directly.</div>
+      </section>
+    </div>
+  </main>
+  <footer class="f-ftr"><div style="max-width:1060px;margin:0 auto;line-height:1.65"><strong style="color:#fff">CabinetSpray.ca</strong> &middot; Off-Site Booth Factory-Finish Cabinet Spraying Across Toronto, GTA, Hamilton, Durham &amp; Simcoe</div></footer>
+  <script>
+  (function(){
+    var cvs = document.getElementById('vizCanvas'), ctx = cvs.getContext('2d');
+    var state = { layout:'island', colorName:'Modern White Shaker', upperHex:'#F4F2EC', islandHex:'#F4F2EC', hw:'Brushed Brass', hwHex:'#C59B43', scope:'Under 20 Doors & Drawers', split:55, userImg:null };
+
+    function drawKitchen(isAfter) {
+      var w = cvs.width, h = cvs.height;
+      if (state.userImg) {
+        ctx.drawImage(state.userImg, 0, 0, w, h);
+        if (isAfter) {
+          ctx.save();
+          ctx.globalCompositeOperation = 'color';
+          ctx.fillStyle = state.upperHex;
+          ctx.globalAlpha = 0.42;
+          ctx.fillRect(0, h*0.18, w, h*0.64);
+          ctx.restore();
+        }
+        return;
+      }
+      var cab = isAfter ? state.upperHex : '#9A6338';
+      var isl = isAfter ? state.islandHex : '#8B562E';
+      var hw = isAfter ? state.hwHex : '#5A4634';
+      // Wall & floor
+      ctx.fillStyle = '#F3F1EC'; ctx.fillRect(0, 0, w, h*0.72);
+      ctx.fillStyle = '#D7C5AE'; ctx.fillRect(0, h*0.72, w, h*0.28);
+      // Backsplash
+      ctx.fillStyle = '#E6E2DA'; ctx.fillRect(70, h*0.37, w-140, h*0.14);
+      // Upper cabinets
+      ctx.fillStyle = cab; ctx.strokeStyle = 'rgba(0,0,0,0.18)'; ctx.lineWidth = 2;
+      var uCount = state.layout === 'galley' ? 6 : 5;
+      var uW = (w - 160) / uCount;
+      for (var i=0; i<uCount; i++) {
+        var x = 80 + i*uW;
+        ctx.fillRect(x+3, 55, uW-6, 165); ctx.strokeRect(x+3, 55, uW-6, 165);
+        ctx.strokeRect(x+15, 68, uW-30, 139);
+        ctx.fillStyle = hw; ctx.fillRect(x+uW-20, 175, 4, 24); ctx.fillStyle = cab;
+      }
+      // Countertop
+      ctx.fillStyle = '#F9F8F5'; ctx.fillRect(70, h*0.51, w-140, 18); ctx.strokeRect(70, h*0.51, w-140, 18);
+      // Base cabinets
+      for (var j=0; j<uCount; j++) {
+        var bx = 80 + j*uW;
+        ctx.fillStyle = cab; ctx.fillRect(bx+3, h*0.54, uW-6, 140); ctx.strokeRect(bx+3, h*0.54, uW-6, 140);
+        ctx.strokeRect(bx+15, h*0.56, uW-30, 110);
+        ctx.fillStyle = hw; ctx.fillRect(bx+uW/2-14, h*0.58, 28, 4);
+      }
+      // Centre Island for island layout
+      if (state.layout === 'island') {
+        ctx.fillStyle = isl; ctx.fillRect(220, h*0.64, w-440, 165); ctx.strokeRect(220, h*0.64, w-440, 165);
+        ctx.fillStyle = '#FAF9F6'; ctx.fillRect(205, h*0.61, w-410, 22); ctx.strokeRect(205, h*0.61, w-410, 22);
+        for (var k=0; k<3; k++) {
+          var ix = 235 + k*((w-470)/3);
+          ctx.strokeStyle = 'rgba(0,0,0,0.22)'; ctx.strokeRect(ix+4, h*0.67, (w-470)/3-8, 125);
+          ctx.fillStyle = hw; ctx.fillRect(ix + ((w-470)/6) - 16, h*0.70, 32, 4);
+        }
+      }
+    }
+
+    function render() {
+      var w = cvs.width, h = cvs.height, cut = Math.round(w * (state.split / 100));
+      ctx.clearRect(0, 0, w, h);
+      drawKitchen(false);
+      ctx.save();
+      ctx.beginPath(); ctx.rect(w - cut, 0, cut, h); ctx.clip();
+      drawKitchen(true);
+      ctx.restore();
+      ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(w - cut, 0); ctx.lineTo(w - cut, h); ctx.stroke();
+      ctx.fillStyle = 'rgba(15,23,42,0.72)'; ctx.fillRect(14, 14, 78, 26); ctx.fillRect(w-170, 14, 156, 26);
+      ctx.fillStyle = '#ffffff'; ctx.font = 'bold 12px sans-serif';
+      ctx.fillText('BEFORE', 28, 31); ctx.fillText('PREVIEW: ' + state.colorName.slice(0,14).toUpperCase(), w-160, 31);
+    }
+
+    document.getElementById('splitRange').addEventListener('input', function(e){ state.split = Number(e.target.value); render(); });
+    document.getElementById('photoInput').addEventListener('change', function(e){
+      var file = e.target.files && e.target.files[0]; if (!file) return;
+      var img = new Image(); img.onload = function(){ state.userImg = img; render(); };
+      img.src = URL.createObjectURL(file);
+    });
+    document.querySelectorAll('.smp-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('.smp-btn').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on'); state.userImg = null; state.layout = btn.dataset.layout; render();
+      });
+    });
+    document.querySelectorAll('#swatchGrid .sw').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('#swatchGrid .sw').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on'); state.colorName = btn.dataset.name; state.upperHex = btn.dataset.hex; state.islandHex = btn.dataset.island;
+        document.getElementById('activeColorLbl').textContent = state.colorName; render();
+      });
+    });
+    document.querySelectorAll('#hwChips .ch').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('#hwChips .ch').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on'); state.hw = btn.dataset.hw; state.hwHex = btn.dataset.hhex; render();
+      });
+    });
+    document.querySelectorAll('#scopeChips .ch').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('#scopeChips .ch').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on'); state.scope = btn.dataset.sc;
+      });
+    });
+
+    var form = document.getElementById('vizForm'), err = document.getElementById('vErr'), ok = document.getElementById('vOk');
+    form.addEventListener('submit', async function(e){
+      e.preventDefault();
+      var nm = document.getElementById('vName').value.trim();
+      var ph = document.getElementById('vPhone').value.replace(/\D/g,'');
+      var em = document.getElementById('vEmail').value.trim();
+      var ct = document.getElementById('vCity').value;
+      var sr = document.getElementById('vSrc').value;
+      if (nm.length < 2 || ph.length < 10 || !em.includes('@') || !ct) {
+        err.textContent = 'Please complete your name, 10-digit phone number, valid email, and GTA city.';
+        err.hidden = false; return;
+      }
+      err.hidden = true;
+      document.getElementById('sp4').classList.add('on');
+      var payload = {
+        brand: 'cabinetspray.ca',
+        source: 'start/kitchen-visualizer',
+        funnel_slug: 'start/kitchen-visualizer',
+        name: nm, phone: ph, email: em, city: ct,
+        lead_source_detail: sr,
+        project_type: state.scope,
+        notes: 'Visualizer selection: ' + state.colorName + ' | Hardware: ' + state.hw + ' | Layout: ' + state.layout,
+        page_url: location.href,
+        consent_confirmed: true
+      };
+      try {
+        await fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload) });
+      } catch(ex){}
+      form.hidden = true; ok.hidden = false;
+    });
+    render();
+  })();
+  </script>
+</body>
+</html>
