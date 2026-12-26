@@ -74,3 +74,14 @@
   - `https://djcustomreno.ca/start/project-match/` (`(416) 879-7631` + `106 Production Dr`)
   - `https://luxwoodkitchen.ca/start/custom-kitchen-quiz/` (zero DJ phone, zero refinishing)
   - `https://sathideals.ca/start/deal-matcher/` (Meta Pixel `2097226820952828` + `/resources/logo-tiger.svg` + `(647) 838-2378`)
+
+## 2026-12-26 (17:48 ET) — MAR-194 + MAR-195: 3 Branching /start/* Funnels + 10 Affluent GTA Neighbourhood Hybrid Pages (13/13 Live PASS)
+- **Commit:** `seo-drip-pages@c17c9f1` (manifest total: 1,245; 0 new Workers on ACC1)
+- **MAR-194 (3/3 Live PASS — Conditional-Logic Branching `/start/*`):**
+  - `cabinetspray.ca/start/finish-router/`, `refinishdepot.ca/start/door-router/`, `closetnorth.ca/start/space-router/`
+- **MAR-195 (10/10 Live PASS — Hyper-Local Affluent GTA Neighbourhood Hybrid "SEO-as-Funnel", Zero Milton):**
+  - `djcustomreno.ca/guides/leaside-toronto-kitchen-renovation-planner/`, `djcustomreno.ca/guides/lorne-park-port-credit-kitchen-remodel-planner/`
+  - `luxwoodkitchen.ca/guides/kleinburg-custom-luxury-kitchen-planner/`, `luxwoodkitchen.ca/guides/forest-hill-toronto-bespoke-kitchen-planner/`
+  - `cabinetspray.ca/guides/unionville-markham-cabinet-spraying-planner/`, `cabinetspray.ca/guides/thornhill-high-park-cabinet-refinishing-planner/`
+  - `refinishdepot.ca/guides/port-credit-mississauga-cabinet-refacing-planner/`, `refinishdepot.ca/guides/ancaster-hamilton-cabinet-refinishing-planner/`
+  - `closetnorth.ca/guides/yorkville-rosedale-custom-walk-in-closet-planner/`, `closetnorth.ca/guides/woodbridge-vaughan-custom-closet-planner/`
