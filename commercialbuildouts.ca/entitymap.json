@@ -1,0 +1,36 @@
+{
+    "@context":  "https://schema.org",
+    "@type":  "GeneralContractor",
+    "@id":  "https://commercialbuildouts.ca/#organization",
+    "name":  "CommercialBuildouts",
+    "url":  "https://commercialbuildouts.ca/",
+    "email":  "info@commercialbuildouts.ca",
+    "areaServed":  [
+                       "Toronto",
+                       "Scarborough",
+                       "North York",
+                       "Etobicoke",
+                       "East York",
+                       "Markham",
+                       "Vaughan",
+                       "Richmond Hill",
+                       "Pickering",
+                       "Ajax",
+                       "Whitby",
+                       "Oshawa",
+                       "Mississauga",
+                       "Brampton",
+                       "Oakville",
+                       "Burlington"
+                   ],
+    "services":  [
+                     "Commercial Tenant Improvements",
+                     "Medical \u0026 Dental Clinic Buildouts",
+                     "Retail \u0026 Office Construction"
+                 ],
+    "sameAs":  [
+                   "https://commercialbuildouts.ca/",
+                   "https://commercialbuildouts.ca/about/"
+               ],
+    "lastUpdated":  "2026-12-26"
+}
