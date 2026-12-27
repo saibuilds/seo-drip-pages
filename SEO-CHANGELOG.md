@@ -166,3 +166,12 @@
   - `https://sathideals.ca/go/ontario-residential-leasing/`
   - `https://sathideals.ca/go/ontario-buy-and-sell/`
   - `https://sathideals.ca/go/sell-at-08-percent/`
+
+## 2026-12-27 (18:55 ET — PC #2 Lease Window: 6 SathiDeals Real Estate & Mortgage RemodelPro Q2 Funnels)
+- **6 New SathiDeals Real Estate & Mortgage Q2 Funnels (6/6 Live 200 OK PASS, 12 CF Routes Bound on `pc2-sathideals-rpf-funnels-acc2`, Mandatory Q2 Name+Phone + Meta Pixel `2097226820952828` + `data-antispam-guard="v1"`):**
+  - `https://sathideals.ca/go/mortgage-renewal-switch/`
+  - `https://sathideals.ca/go/home-equity-refinance/`
+  - `https://sathideals.ca/go/self-employed-mortgage-ontario/`
+  - `https://sathideals.ca/go/first-time-home-buyer-ontario/`
+  - `https://sathideals.ca/go/private-second-mortgage-ontario/`
+  - `https://sathideals.ca/go/pre-construction-assignment-deals/`
