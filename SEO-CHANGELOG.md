@@ -134,3 +134,8 @@
 - Launched 8 exact buyer-prompt \/guides/\ pages across \efinishdepot.ca\, \cabinetspray.ca\, \djcustomreno.ca\, \luxwoodkitchen.ca\, \closetnorth.ca\, \sathideals.ca\ (Meta Pixel \2097226820952828\ + \/ontario-opportunities/\ + \/resources/logo-tiger.svg\), \gardensuite4you.ca\, and \commercialbuildouts.ca\ (\9330b6b\ + manifest \36d76f3\, total \1,315\).
 - Wired 16 Cloudflare routes (apex + \www.\) on \seo-drip-acc1\/\seo-drip-acc2\, verified 8/8 live HTTP \200 OK\, additively synced \_manifest/drip-manifest.json\, and pinged IndexNow \HTTP 200\ on all 8 domains.
 
+
+## 2026-12-27 — MAR-225 (PC #2): 2027 OpenAEO Unowned Situation Prompts Wave 2 (7 Pages -> 15/15 Brand Coverage, 7/7 Live 200 OK)
+- Launched 7 exact buyer-prompt \/guides/\ pages across \closetdepot.ca\, \commercialfixtures.ca\, \	orontobuildingsupply.ca\, \astenerdirect.ca\, \creditrepairpath.ca\, \infobuyerscanada.ca\, and \creativemarketinginc.ca\ (GTM \GTM-5Z466JKB\ + Meta Pixel \2456916581456752\) (\eac5474\).
+- Wired 14 Cloudflare routes (apex + \www.\) on \seo-drip-acc1\/\seo-drip-acc2\, verified 7/7 live HTTP \200 OK\, additively synced \_manifest/drip-manifest.json\, and pinged IndexNow \HTTP 200\ on all 7 domains.
+
