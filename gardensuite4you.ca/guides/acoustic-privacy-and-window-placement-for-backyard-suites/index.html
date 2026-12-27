@@ -109,7 +109,7 @@ th{background:var(--soft);font-weight:700;width:27%}
       <h3>Request Confirmed</h3>
       <p style="font-size:14px;color:#475569;margin:0">Thank you. Our Ontario specialist desk has received your details and will follow up promptly.</p>
     </div>
-    </form>
+    <!-- Anti-spam honeypot fields (invisible to human buyers) --><div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;"><label for="hp_website_url">Website</label><input type="text" id="hp_website_url" name="website_url" value="" tabindex="-1" autocomplete="off"><label for="hp_company_fax">Fax</label><input type="text" id="hp_company_fax" name="company_fax" value="" tabindex="-1" autocomplete="off"></div></form>
   </aside>
 </main>
 <footer class="ft">&copy; 2026 GardenSuite4You &middot; Serving Toronto &amp; Ontario</footer>
@@ -132,5 +132,6 @@ th{background:var(--soft);font-weight:700;width:27%}
   });
 })();
 </script>
+<script data-antispam-guard="v1">(function(){var t0=Date.now();document.addEventListener('submit',function(e){var f=e.target;if(!f||f.tagName!=='FORM')return;var hp1=f.querySelector('input[name="website_url"]');var hp2=f.querySelector('input[name="company_fax"]');var elapsed=Date.now()-t0;if((hp1&&hp1.value.trim()!=='')||(hp2&&hp2.value.trim()!=='')||elapsed<3000){e.preventDefault();e.stopImmediatePropagation();var msg=f.querySelector('[data-antispam-ack]');if(!msg){msg=document.createElement('p');msg.setAttribute('data-antispam-ack','1');msg.style.cssText='margin-top:0.75rem;font-size:0.9rem;color:#15803d;font-weight:600;';f.appendChild(msg);}msg.textContent='Thank you. Your inquiry has been received.';return false;}},true);})();</script>
 </body>
 </html>
