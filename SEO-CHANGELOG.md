@@ -118,3 +118,9 @@
 
 ## 2026-12-26 (19:53 ET) — PC #2 Deploy: MAR-213 (6/6 Live 200 OK PASS, commit 69150a0)
 - **MAR-213 (6 Residential Flagship Process & Spec Pages):** Launched 1 step-by-step Process + Material/Qualification Spec page per core brand (`djcustomreno.ca`, `luxwoodkitchen.ca`, `cabinetspray.ca`, `refinishdepot.ca`, `closetnorth.ca`, `sathideals.ca`) with Koriderm comparison matrices, MellowSleep swatch pickers, Honest-Fit blocks, OwnCRM forms, and `/start/*` links. Manifest total: 1,298. IndexNow 6/6 HTTP 200 OK.
+
+## 2026-12-26 (UTC 01:11) — MAR-218 (PC #3): Wave B Aesthetic & Psychological Funnel Polish Sweep (38 Live Pages Across All 9 Wave B Brands)
+- **Commits:** saibuilds/seo-drip-pages@880bd37 (38 files) + saibuilds/garden-suite-site@be9ccbe (5 files)
+- **Brands Covered (9/9):** commercialbuildouts.ca, commercialfixtures.ca, gardensuite4you.ca, closetdepot.ca, 	orontobuildingsupply.ca, astenerdirect.ca, creditrepairpath.ca, infobuyerscanada.ca, creativemarketinginc.ca
+- **Scope:** 20 live /start/* interactive routers/visualizers + 6 MAR-211 flagship process/spec guides (fixed empty <title> and <meta name="description">) + 6 MAR-199 Koriderm comparison guides + 6 flagship guides across creditrepairpath.ca, infobuyerscanada.ca, and creativemarketinginc.ca.
+- **Upgrades Applied:** Crisp mar218-polish-css (line-height: 1.65, bigger 40px+ crisp logos, 44px+ mobile tap targets, :focus-visible states), visible Last updated: December 26, 2026 pill, brand-specific **Honest-Fit** trust blocks above the native OwnCRM <form>, and BreadcrumbList JSON-LD on every page (38/38 QA PASS,   hard-rule violations, 38/38 live HTTP 200).
