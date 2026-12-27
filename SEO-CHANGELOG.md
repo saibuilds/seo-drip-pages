@@ -139,3 +139,8 @@
 - Launched 7 exact buyer-prompt \/guides/\ pages across \closetdepot.ca\, \commercialfixtures.ca\, \	orontobuildingsupply.ca\, \astenerdirect.ca\, \creditrepairpath.ca\, \infobuyerscanada.ca\, and \creativemarketinginc.ca\ (GTM \GTM-5Z466JKB\ + Meta Pixel \2456916581456752\) (\eac5474\).
 - Wired 14 Cloudflare routes (apex + \www.\) on \seo-drip-acc1\/\seo-drip-acc2\, verified 7/7 live HTTP \200 OK\, additively synced \_manifest/drip-manifest.json\, and pinged IndexNow \HTTP 200\ on all 7 domains.
 
+
+## 2026-12-27 — MAR-227 (PC #2): #1 Google Rank-Lift Wave — 10 Broken Links Verified 200 OK + 166 High-Impression GSC Pages Schema Polish
+- Replaced soft-404 SPA fallback at \https://luxwoodkitchen.ca/quote/\ with a dedicated high-craft custom kitchen quote page (\HomeAndConstructionBusiness\ + \BreadcrumbList\ + \FAQPage\ JSON-LD, CRM form, zero refinishing), wired \luxwoodkitchen.ca/quote*\ + \www.\ on \seo-drip-acc1\, and verified 10/10 flagged internal links return HTTP \200 OK\ (both trailing-slash and non-slash).
+- Injected missing \LocalBusiness\/\HomeAndConstructionBusiness\/\RealEstateAgent\ (+126) and \BreadcrumbList\ (+44) JSON-LD across 166 high-impression GSC \/guides/\ pages (\2721fc0\), additively synced \_manifest/drip-manifest.json\ (total \1,323\), and pinged IndexNow \HTTP 200\.
+
