@@ -111,3 +111,7 @@
   - `refinishdepot.ca/guides/toronto-gta-cabinet-refacing-and-spraying-pillar-hub/`
   - `closetnorth.ca/guides/toronto-gta-custom-closets-and-storage-pillar-hub/`
   - `sathideals.ca/guides/ontario-seller-vtb-and-rent-to-own-homeownership-pillar-hub/` (Meta Pixel `2097226820952828` intact)
+
+## 2026-12-26 (19:50 ET) — PC #2 Deploy: MAR-207 + MAR-209 (19/19 Live 200 OK PASS, commit b98fca5)
+- **MAR-207 (11 pages on djcustomreno.ca):** Upgraded 6 striking-distance city pages (`/kitchen-renovation-vaughan/`, `/kitchen-renovation-richmond-hill/`, `/kitchen-renovation-markham/`, `/kitchen-renovation-north-york/`, `/kitchen-renovation-etobicoke/`, `/cabinet-refinishing-oakville/`) + launched 5 Page-1 AI Overview AEO spokes under `/guides/` (floor-to-ceiling Richmond Hill, standard cabinet height/clearance, DIY vs factory finish, thermofoil pros/cons, cabinet refacing quote checklist). Zero touch to Dec 24 Toronto/Scarborough cooldown URLs.
+- **MAR-209 (8 pages across 6 brands):** Launched 8 Live Google Autocomplete GTA SEO-as-Funnel pages across `djcustomreno.ca` (x2), `luxwoodkitchen.ca` (x1), `cabinetspray.ca` (x2), `refinishdepot.ca` (x1), `closetnorth.ca` (x1), `sathideals.ca` (x1). All 19 URLs verified HTTP 200 OK, compliance-gated (0 errors), added to `_manifest/drip-manifest.json`, and pinged via IndexNow.
