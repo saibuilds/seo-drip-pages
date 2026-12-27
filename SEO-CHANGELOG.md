@@ -159,3 +159,10 @@
 ## 2026-12-27 (17:45 ET — PC #2 Lease Window: MAR-236 & MAR-237)
 - **MAR-236 (Additive 15-Site Sitemap Sync + 1,338 Phone Placeholder Scrub, commit `313dadb`):** Fixed `"site"` schema key on all 10 `MAR-234` manifest entries + additively synced `+63` verified live `200 OK` missing URLs (`_manifest/drip-manifest.json` `1,333 -> 1,396`, zero shrink across all 15 live `/sitemap.xml` files: `+73` net `<loc>` URLs added live, `11/11` `MAR-234` + `gardensuite4you` `MAR-229` URLs confirmed in live sitemaps, `12/12` IndexNow hosts `HTTP 200`). Scrubbed `placeholder="(416) 555-0199"` -> `placeholder="Your phone number"` across `1,338` HTML files (live spot-check `PASS`).
 - **MAR-237 (15-Site Technical Indexing Blocker Fixes, commit `bd077e3`):** Verified `15/15` `robots.txt` (`200 OK`, zero blocks), `0` missing/mismatched canonicals, `0` accidental `noindex`. Enriched all `12` thin `/start/*` router pages (`129–174` words -> `291–348` words + Ontario buyer FAQs) to prevent GSC `Soft 404` / `Not Indexed` flags, and bound `creativemarketinginc.ca/start/seo-ai-audit*` + `www.` on `seo-drip-acc1` (`404 -> 200 OK`).
+
+## 2026-12-27 (18:48 ET — PC #2 Lease Window: 4 New SathiDeals RemodelPro Funnels)
+- **SathiDeals 4 New RemodelPro Funnels (4/4 Live 200 OK PASS, 8 CF Routes Bound on `seo-drip-acc2`, Q2 Name+Phone + Meta Pixel `2097226820952828` + `data-antispam-guard="v1"`):**
+  - `https://sathideals.ca/go/ontario-commercial-leasing/`
+  - `https://sathideals.ca/go/ontario-residential-leasing/`
+  - `https://sathideals.ca/go/ontario-buy-and-sell/`
+  - `https://sathideals.ca/go/sell-at-08-percent/`
