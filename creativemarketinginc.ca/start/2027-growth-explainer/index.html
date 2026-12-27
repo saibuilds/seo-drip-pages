@@ -97,6 +97,24 @@
     @media(max-width:940px){.hero-wrap,.below-wrap{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr 1fr}.pipe-3,.split-2{grid-template-columns:1fr}}
     @media(max-width:560px){.opt-grid{grid-template-columns:1fr}.grid-canvas{padding:18px 14px}}
   </style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5Z466JKB');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2456916581456752');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2456916581456752&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
   <header class="c-hdr">
@@ -263,7 +281,7 @@
       <h3>Who This 2027 System Is Built For</h3>
       <ul>
         <li>GTA home-service contractors, commercial B2B suppliers, real-estate teams, and local businesses ready to replace referral guesswork with structured funnels and Google + AI search visibility.</li>
-        <li>Owners who want clean OwnCRM lead tracking and fast, mobile-first conversion architecture.</li>
+        <li>Owners who want clean CRM lead tracking and fast, mobile-first conversion architecture.</li>
       </ul>
     </div>
     <div class="info-card">
@@ -359,7 +377,7 @@
       });
     });
 
-    // OwnCRM Qualifier
+    // CRM Qualifier
     var g=document.getElementById('optGrid'),q1=document.getElementById('q1Val'),sum=document.getElementById('selSum'),s1=document.getElementById('step1'),s2=document.getElementById('step2'),pb=document.getElementById('progBar'),sl=document.getElementById('stepLbl'),f=document.getElementById('ownCrmForm'),err=document.getElementById('fErr'),ok=document.getElementById('fOk');
     g.addEventListener('click',function(e){var x=e.target.closest('.opt-card');if(!x)return;g.querySelectorAll('.opt-card').forEach(function(n){n.classList.remove('active')});x.classList.add('active');q1.value=x.getAttribute('data-val');sum.innerHTML='Selected: <strong>'+q1.value+'</strong>';});
     document.getElementById('nextBtn').addEventListener('click',function(){s1.hidden=true;s2.hidden=false;pb.style.width='100%';sl.innerHTML='Step 2 of 2 &middot; Contact Details';});
