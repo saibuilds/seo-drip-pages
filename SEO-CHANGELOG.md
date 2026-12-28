@@ -188,3 +188,6 @@
 - **MAR-258 (2/2 Live 200 OK PASS):** `https://cabinetspray.ca/start/painter-partner/` (Trial Painter + Q2 + 1-Tap Slot) + `https://cabinetspray.ca/guides/gta-cabinet-painter-subcontractor-partner-program/`.
 - **MAR-259 (5/5 Live 200 OK PASS):** Ultra-fast 3-tap `/start/join-our-crew/` funnels across `djcustomreno.ca`, `luxwoodkitchen.ca`, `cabinetspray.ca`, `commercialbuildouts.ca`, and `gardensuite4you.ca`.
 - Manifest synced (+7, total=1435).
+
+## 2026-12-28 (11:46 ET — PC #2 Lease Window: MAR-249 15-Site OpenSEO + OpenAEO Sweep)
+- **MAR-249 (15/15 Live 200 OK PASS + 15/15 IndexNow HTTP 200):** Upgraded 1 flagship 2026–2027 guide per active domain with `aeo-h2-answer` AI-Overview blocks, `BreadcrumbList` JSON-LD, and 2-click `mar249-funnel-bridge` cards wired directly into each brand's new Klever Q2 `/start/*` combo funnel (zero DJ Dec 24 cooldown violations).
