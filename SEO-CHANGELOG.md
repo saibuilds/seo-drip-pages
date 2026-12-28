@@ -183,3 +183,8 @@
   - 9 Priority-1 `MAR-242` Rebuilds + 1 `MAR-255` (`creativemarketinginc.ca/start/reno-growth-funnel/`)
   - 14 Sister-Brand Conditional-Logic Combos across all 15/15 active domains
   - Manifest synced (+22, total=1428).
+
+## 2026-12-28 (10:46 ET — PC #2 Lease Window: MAR-258 & MAR-259)
+- **MAR-258 (2/2 Live 200 OK PASS):** `https://cabinetspray.ca/start/painter-partner/` (Trial Painter + Q2 + 1-Tap Slot) + `https://cabinetspray.ca/guides/gta-cabinet-painter-subcontractor-partner-program/`.
+- **MAR-259 (5/5 Live 200 OK PASS):** Ultra-fast 3-tap `/start/join-our-crew/` funnels across `djcustomreno.ca`, `luxwoodkitchen.ca`, `cabinetspray.ca`, `commercialbuildouts.ca`, and `gardensuite4you.ca`.
+- Manifest synced (+7, total=1435).
