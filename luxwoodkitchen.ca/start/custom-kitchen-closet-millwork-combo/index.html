@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Kitchen + Walk-In Closet + Millwork Combo | LuxWoodKitchen.ca</title>
+  <meta name="description" content="Pair your custom-built kitchen cabinetry with matching walk-in closets, vanity millwork, or feature walls crafted in one finish palette.">
+  <link rel="canonical" href="https://luxwoodkitchen.ca/start/custom-kitchen-closet-millwork-combo/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg: #f9f7f4;
+      --surface: #ffffff;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --accent: #7c5a3c;
+      --accent-soft: #f2e8de;
+      --dark: #1f1b18;
+      --border: #e6dfd5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    #brandLoader {
+      position: fixed; inset: 0; z-index: 9999;
+      background: rgba(255,255,255,0.92); backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: center;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+    #brandLoader.done { opacity: 0; visibility: hidden; pointer-events: none; }
+    .loader-ring {
+      width: 84px; height: 84px; border-radius: 50%;
+      border: 3px solid var(--accent-soft); border-top-color: var(--accent);
+      animation: spin 0.9s linear infinite;
+    }
+    .loader-logo {
+      position: absolute; width: 48px; height: 48px; object-fit: contain;
+      background: #fff; border-radius: 10px; padding: 5px;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    header { background: #ffffff; border-bottom: 1px solid var(--border); padding: 0.9rem 1.25rem; }
+    .header-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand-lockup { display: flex; align-items: center; gap: 0.75rem; user-select: none; cursor: default; }
+    .logo-badge {
+      width: 52px; height: 52px; background: #ffffff;
+      border: 1.5px solid var(--accent); border-radius: 13px;
+      display: flex; align-items: center; justify-content: center; padding: 6px;
+      box-shadow: 0 4px 14px rgba(17,24,39,0.08);
+    }
+    .logo-badge img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .brand-name { font-weight: 800; font-size: 1.12rem; letter-spacing: -0.02em; color: var(--ink); line-height: 1.1; }
+    .brand-sub { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; color: var(--accent); text-transform: uppercase; margin-top: 2px; }
+    .pill {
+      font-size: 0.75rem; font-weight: 700; color: var(--dark);
+      background: var(--accent-soft); border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem; border-radius: 999px; white-space: nowrap;
+    }
+    main { max-width: 700px; margin: 0 auto; padding: 2rem 1.15rem 3rem; }
+    .hero-head { text-align: center; margin-bottom: 1.5rem; }
+    h1 {
+      font-family: 'DM Serif Display', Georgia, serif; font-weight: 400;
+      font-size: clamp(1.75rem, 4vw, 2.38rem); line-height: 1.18;
+      margin: 0 0 0.65rem; color: var(--dark);
+    }
+    .subhead { font-size: 1rem; color: var(--muted); max-width: 590px; margin: 0 auto; }
+    .callout-bar {
+      background: var(--dark); color: #ffffff;
+      border-radius: 14px 14px 0 0; padding: 1.05rem 1.35rem;
+      text-align: center; border-bottom: 3px solid var(--accent);
+    }
+    .banner-eyebrow { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; opacity: 0.85; text-transform: uppercase; margin-bottom: 0.2rem; }
+    .banner-title { font-size: 1.12rem; font-weight: 700; line-height: 1.3; }
+    .quiz-card {
+      background: var(--surface); border: 1px solid var(--border); border-top: none;
+      border-radius: 0 0 16px 16px; padding: 1.6rem 1.5rem 1.75rem;
+      box-shadow: 0 14px 36px rgba(17,24,39,0.06);
+    }
+    .progress-meta {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.8rem; font-weight: 700; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.45rem;
+    }
+    .progress-track { height: 7px; background: #ece8df; border-radius: 999px; overflow: hidden; margin-bottom: 1.35rem; }
+    .progress-fill { height: 100%; width: 20%; background: var(--accent); border-radius: 999px; transition: width 0.3s ease; }
+    .step-pane { display: none; }
+    .step-pane.active { display: block; animation: fadeIn 0.24s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .branch-chip {
+      display: inline-block; font-size: 0.75rem; font-weight: 700;
+      color: var(--dark); background: var(--accent-soft);
+      padding: 0.28rem 0.65rem; border-radius: 999px; margin-bottom: 0.7rem;
+    }
+    .step-q { font-size: 1.2rem; font-weight: 800; color: var(--ink); margin: 0 0 1rem; line-height: 1.32; }
+    .opt-list { display: grid; gap: 0.65rem; }
+    .opt-btn {
+      width: 100%; text-align: left; background: #ffffff;
+      border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 0.95rem 1.05rem; font-family: inherit;
+      font-size: 0.96rem; font-weight: 600; color: var(--ink);
+      display: flex; align-items: center; gap: 0.75rem;
+      cursor: pointer; transition: border-color 0.15s, background 0.15s, transform 0.12s;
+    }
+    .opt-btn:hover { border-color: var(--accent); background: var(--bg); transform: translateY(-1px); }
+    .opt-dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #c5bfb2; flex-shrink: 0; }
+    .opt-btn:hover .opt-dot { border-color: var(--accent); background: var(--accent-soft); }
+    .field-stack { display: grid; gap: 0.85rem; margin-bottom: 1rem; }
+    .field-label { display: block; font-size: 0.84rem; font-weight: 700; color: var(--ink); margin-bottom: 0.3rem; }
+    input[type="text"], input[type="tel"], input[type="email"] {
+      width: 100%; padding: 0.82rem 0.95rem; font-family: inherit; font-size: 0.96rem;
+      border: 1.5px solid #d5cfc3; border-radius: 10px; background: #fff; color: var(--ink);
+    }
+    input:focus { outline: none; border-color: var(--accent); }
+    .summary-box {
+      background: var(--bg); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+      border-radius: 10px; padding: 0.85rem 1rem; margin-bottom: 1rem;
+      font-size: 0.88rem; color: var(--dark);
+    }
+    .btn-primary {
+      width: 100%; padding: 0.98rem 1.2rem; border: none; border-radius: 11px;
+      background: var(--accent); color: #ffffff; font-family: inherit;
+      font-size: 1rem; font-weight: 800; cursor: pointer; transition: filter 0.15s;
+    }
+    .btn-primary:hover { filter: brightness(0.94); }
+    .btn-back { margin-top: 0.75rem; background: none; border: none; color: var(--muted); font-family: inherit; font-size: 0.86rem; font-weight: 600; cursor: pointer; padding: 0.25rem 0; }
+    .err-msg { color: #b91c1c; font-size: 0.86rem; font-weight: 600; min-height: 1.2rem; margin-bottom: 0.5rem; }
+    .trust-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.75rem; margin-top: 1.35rem; }
+    .trust-item {
+      background: #ffffff; border: 1px solid var(--border); border-radius: 11px;
+      padding: 0.75rem 0.9rem; font-size: 0.83rem; font-weight: 600; color: var(--dark);
+      display: flex; align-items: center; gap: 0.55rem;
+    }
+    .trust-item svg { color: var(--accent); flex-shrink: 0; }
+    footer { text-align: center; padding: 1.25rem 1rem 2rem; font-size: 0.8rem; color: var(--muted); border-top: 1px solid var(--border); background: #ffffff; }
+    @media (max-width: 560px) { .pill { display: none; } .quiz-card { padding: 1.25rem 1.1rem 1.45rem; } }
+  </style>
+</head>
+<body>
+  <div id="brandLoader" aria-hidden="true">
+    <div style="position:relative;display:flex;align-items:center;justify-content:center;">
+      <div class="loader-ring"></div>
+      <img class="loader-logo" src="/logo.svg" alt="LuxWood Kitchens">
+    </div>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand-lockup">
+        <div class="logo-badge"><img src="/logo.svg" alt="LuxWood Kitchens"></div>
+        <div>
+          <div class="brand-name">LuxWood Kitchens</div>
+          <div class="brand-sub">CUSTOM KITCHEN &amp; MILLWORK COMBO</div>
+        </div>
+      </div>
+      <div class="pill">Custom Architectural Millwork</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero-head">
+      <h1>Craft Your Custom Kitchen &amp; Matching Architectural Millwork Together</h1>
+      <p class="subhead">Ensure identical wood grain, stain, and hardware across your kitchen, pantry, closets, and built-ins. Built new from scratch.</p>
+    </div>
+
+    <div class="callout-bar">
+      <div class="banner-eyebrow">ARCHITECTURAL MILLWORK COMBO</div>
+      <div class="banner-title">Design Your Custom Cabinetry &amp; Millwork Suite In 30 Seconds</div>
+    </div>
+
+    <section class="quiz-card" id="funnelCard">
+      <div class="progress-meta">
+        <span id="stepLabel">Question 1 of 5</span>
+        <span id="stepPct">20% Complete</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+      <form id="comboFunnelForm" data-antispam-guard="v1" data-conditional-logic="v1" novalidate>
+        <input type="hidden" name="brand" value="luxwoodkitchen">
+        <input type="hidden" name="crm_tag" value="luxwood-combo-kitchen-millwork">
+        <input type="hidden" name="branch_key" id="branchKey" value="">
+        <input type="hidden" name="q1_answer" id="q1Val" value="">
+        <input type="hidden" name="q3_answer" id="q3Val" value="">
+        <input type="hidden" name="q4_answer" id="q4Val" value="">
+
+        <!-- Step 1: Conditional Branch Selector -->
+        <div class="step-pane active" data-pane="1">
+          <p class="step-q">Which custom cabinetry bundle are you commissioning?</p>
+          <div class="opt-list">
+            <button type="button" class="opt-btn" data-branch="kitchen_pantry_island" data-val="Custom Kitchen + Butler's Pantry + Waterfall Island"><span class="opt-dot"></span><span>Custom Kitchen + Butler's Pantry + Waterfall Island</span></button>
+            <button type="button" class="opt-btn" data-branch="kitchen_closet_suite" data-val="Custom Kitchen + Primary Walk-In Dressing Room"><span class="opt-dot"></span><span>Custom Kitchen + Primary Walk-In Dressing Room</span></button>
+            <button type="button" class="opt-btn" data-branch="kitchen_vanities_media" data-val="Custom Kitchen + Bathroom Vanities + Media Wall"><span class="opt-dot"></span><span>Custom Kitchen + Bathroom Vanities + Media Wall</span></button>
+            <button type="button" class="opt-btn" data-branch="new_build_package" data-val="Custom Home / Builder Whole-House Millwork Package"><span class="opt-dot"></span><span>Custom Home / Builder Whole-House Millwork Package</span></button>
+          </div>
+        </div>
+
+        <!-- Step 2: Mandatory Q2 Name + Phone Capture -->
+        <div class="step-pane" data-pane="2">
+          <div class="branch-chip" id="q2BranchChip">Selected Combo</div>
+          <p class="step-q">Where should we send your tailored Ontario combo plan?</p>
+          <div class="field-stack">
+            <div>
+              <label class="field-label" for="leadName">Your Full Name</label>
+              <input type="text" id="leadName" name="name" placeholder="Your full name" required>
+            </div>
+            <div>
+              <label class="field-label" for="leadPhone">Mobile Phone Number (Ontario)</label>
+              <input type="tel" id="leadPhone" name="phone" placeholder="Your phone number" required>
+            </div>
+            <div>
+              <label class="field-label" for="leadEmail">Email Address</label>
+              <input type="email" id="leadEmail" name="email" placeholder="you@example.com">
+            </div>
+          </div>
+          <div class="err-msg" id="step2Err"></div>
+          <button type="button" class="btn-primary" id="step2Next">Continue to Tailored Question 3 &rarr;</button>
+          <button type="button" class="btn-back" data-back="1">&larr; Change Combo</button>
+        </div>
+
+        <!-- Step 3: Dynamic Conditional Question -->
+        <div class="step-pane" data-pane="3">
+          <div class="branch-chip" id="q3BranchChip">Tailored Step</div>
+          <p class="step-q" id="q3Title"></p>
+          <div class="opt-list" id="q3Opts"></div>
+          <button type="button" class="btn-back" data-back="2">&larr; Back</button>
+        </div>
+
+        <!-- Step 4: Dynamic Conditional Question -->
+        <div class="step-pane" data-pane="4">
+          <div class="branch-chip" id="q4BranchChip">Tailored Step</div>
+          <p class="step-q" id="q4Title"></p>
+          <div class="opt-list" id="q4Opts"></div>
+          <button type="button" class="btn-back" data-back="3">&larr; Back</button>
+        </div>
+
+        <!-- Step 5: Dynamic Plan Summary + City / Address + Submit -->
+        <div class="step-pane" data-pane="5">
+          <div class="summary-box" id="dynamicSummary"></div>
+          <p class="step-q">Confirm your Ontario city & preferred review option</p>
+          <div class="field-stack">
+            <div>
+              <label class="field-label" for="leadCity">Ontario City / Neighbourhood</label>
+              <input type="text" id="leadCity" name="city" placeholder="e.g., Toronto, Mississauga, Vaughan, Brampton, Oshawa" required>
+            </div>
+            <div>
+              <label class="field-label" for="leadAddress">Property Street Address (Optional)</label>
+              <input type="text" id="leadAddress" name="address" placeholder="Street address for exact local review">
+            </div>
+            <div>
+              <label class="field-label" for="leadCallTime">Preferred Walkthrough / Call Time</label>
+              <input type="text" id="leadCallTime" name="call_preference" placeholder="e.g., Virtual review tomorrow morning, In-home visit, Text first">
+            </div>
+          </div>
+          <div class="err-msg" id="step5Err"></div>
+          <button type="submit" class="btn-primary">Request My Custom Millwork Proposal</button>
+          <button type="button" class="btn-back" data-back="4">&larr; Back</button>
+        </div>
+
+        <!-- Step 6: Personalized Confirmation -->
+        <div class="step-pane" data-pane="6" style="text-align:center;padding:1rem 0;">
+          <div style="width:58px;height:58px;margin:0 auto 0.85rem;border-radius:50%;background:#dcfce7;display:flex;align-items:center;justify-content:center;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h2 style="margin:0 0 0.5rem;font-size:1.35rem;">Your Custom Combo Plan Is Queued</h2>
+          <p id="confirmDetail" style="margin:0 0 0.9rem;color:var(--muted);font-size:0.96rem;">Our Ontario specialist team has received your selections and will follow up shortly.</p>
+        </div>
+
+        <!-- Anti-spam honeypot -->
+        <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;">
+          <label for="hp_website_url">Website</label>
+          <input type="text" id="hp_website_url" name="website_url" value="" tabindex="-1" autocomplete="off">
+          <label for="hp_company_fax">Fax</label>
+          <input type="text" id="hp_company_fax" name="company_fax" value="" tabindex="-1" autocomplete="off">
+        </div>
+      </form>
+    </section>
+
+    <div class="trust-row">
+      <div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>100% Custom New-Build Cabinetry</span></div>
+      <div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Unified Stain, Veneer &amp; Hardware</span></div>
+      <div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>3D Shop Drawings &amp; Precision Install</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026&ndash;2027 LuxWoodKitchen.ca &middot; Custom Kitchens &amp; Architectural Millwork Across Ontario &middot; Last updated: December 27, 2026</p>
+  </footer>
+
+  <script>
+    (function(){
+      var BRANCHES = {"kitchen_pantry_island":{"label":"Custom Kitchen + Butler's Pantry + Waterfall Island","q3Title":"Which architectural cabinetry style fits your home?","q3Opts":["Rift-Cut White Oak / Warm Minimalist","Slim Shaker in Custom Lacquer Finish","European Flat-Panel Matte & Fluted Wood","Transitional Inset Cabinetry"],"q4Title":"What stage is your kitchen project in?","q4Opts":["Have Architectural Drawings Ready","Renovating Existing Space — Need 3D Layout","Custom New Build / Addition","Exploring Materials & Lead Times"],"resultSummary":"Bespoke Custom Kitchen + Matching Butler's Pantry Crafted in One Continuous Millwork Run."},"kitchen_closet_suite":{"label":"Custom Kitchen + Primary Walk-In Dressing Room","q3Title":"What bespoke features do you want in your dressing room?","q3Opts":["Glass-Front Wardrobe Doors + Integrated LED","Centre Jewellery Island + Velvet Drawers","Floor-to-Ceiling Walnut / Oak Built-Ins","Full Primary Suite + His & Hers Zones"],"q4Title":"When is your target installation window?","q4Opts":["Next 2 – 3 Months","3 – 6 Months","6+ Months (New Build)","Booking Design Consultation First"],"resultSummary":"Unified Finish Palette Across Custom Kitchen Cabinetry & Luxury Walk-In Dressing Room."},"kitchen_vanities_media":{"label":"Custom Kitchen + Bathroom Vanities + Media Wall","q3Title":"How many custom bathroom vanities or built-ins are included?","q3Opts":["1 Primary Double Vanity + Media Wall","2 – 3 Custom Vanities + Mudroom Lockers","Full-Home Architectural Built-Ins Package","Kitchen + Fireplace Feature Wall"],"q4Title":"Which GTA / Ontario area is the residence in?","q4Opts":["Toronto / Etobicoke / North York","Oakville / Burlington / Mississauga","Vaughan / Richmond Hill / Markham / Aurora","Durham / Other Ontario"],"resultSummary":"Coordinated Whole-Home Custom Millwork Fabrication & Precision Installation."},"new_build_package":{"label":"Custom Home / Builder Whole-House Millwork Package","q3Title":"Are you a homeowner or custom home builder / designer?","q3Opts":["Homeowner Building a Custom Residence","Custom Home Builder / General Contractor","Interior Designer / Architect","Multi-Unit Luxury Developer"],"q4Title":"When do you need shop drawings and site measurements?","q4Opts":["Immediately (Framing Complete)","Within 30 – 60 Days","2 – 4 Months Out","Early Budgeting Stage"],"resultSummary":"Dedicated Shop Drawings, Finish Samples & Full-Home Custom Cabinetry Fabrication."}};
+      var loadTs = Date.now();
+      var activeBranch = null;
+      window.addEventListener('load', function(){
+        setTimeout(function(){ var el = document.getElementById('brandLoader'); if (el) el.classList.add('done'); }, 300);
+      });
+      var panes = document.querySelectorAll('.step-pane');
+      var stepLabel = document.getElementById('stepLabel');
+      var stepPct = document.getElementById('stepPct');
+      var progressFill = document.getElementById('progressFill');
+      var pctMap = { 1: 20, 2: 40, 3: 60, 4: 80, 5: 95, 6: 100 };
+
+      function showStep(n) {
+        panes.forEach(function(p){ p.classList.toggle('active', Number(p.dataset.pane) === n); });
+        stepLabel.textContent = n <= 5 ? ('Question ' + n + ' of 5') : 'Complete';
+        stepPct.textContent = pctMap[n] + '% Complete';
+        progressFill.style.width = pctMap[n] + '%';
+      }
+
+      function renderBranch(key) {
+        activeBranch = BRANCHES[key];
+        if (!activeBranch) return;
+        document.getElementById('branchKey').value = key;
+        document.getElementById('q1Val').value = activeBranch.label;
+        document.getElementById('q2BranchChip').textContent = activeBranch.label;
+        document.getElementById('q3BranchChip').textContent = activeBranch.label;
+        document.getElementById('q4BranchChip').textContent = activeBranch.label;
+        document.getElementById('q3Title').textContent = activeBranch.q3Title;
+        document.getElementById('q4Title').textContent = activeBranch.q4Title;
+
+        var q3Wrap = document.getElementById('q3Opts');
+        q3Wrap.innerHTML = '';
+        activeBranch.q3Opts.forEach(function(opt){
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'opt-btn';
+          b.innerHTML = '<span class="opt-dot"></span><span></span>';
+          b.querySelector('span:last-child').textContent = opt;
+          b.addEventListener('click', function(){
+            document.getElementById('q3Val').value = opt;
+            showStep(4);
+          });
+          q3Wrap.appendChild(b);
+        });
+
+        var q4Wrap = document.getElementById('q4Opts');
+        q4Wrap.innerHTML = '';
+        activeBranch.q4Opts.forEach(function(opt){
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'opt-btn';
+          b.innerHTML = '<span class="opt-dot"></span><span></span>';
+          b.querySelector('span:last-child').textContent = opt;
+          b.addEventListener('click', function(){
+            document.getElementById('q4Val').value = opt;
+            document.getElementById('dynamicSummary').innerHTML =
+              '<strong>Matched Bundle:</strong> ' + activeBranch.resultSummary;
+            showStep(5);
+          });
+          q4Wrap.appendChild(b);
+        });
+      }
+
+      document.querySelectorAll('[data-branch]').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          renderBranch(btn.dataset.branch);
+          showStep(2);
+        });
+      });
+
+      document.querySelectorAll('.btn-back').forEach(function(btn){
+        btn.addEventListener('click', function(){ showStep(Number(btn.dataset.back)); });
+      });
+
+      document.getElementById('step2Next').addEventListener('click', function(){
+        var name = document.getElementById('leadName').value.trim();
+        var phone = document.getElementById('leadPhone').value.trim();
+        var err = document.getElementById('step2Err');
+        if (name.length < 2 || phone.replace(/\D/g, '').length < 10) {
+          err.textContent = 'Please enter your name and a valid 10-digit Ontario phone number.';
+          return;
+        }
+        err.textContent = '';
+        if (typeof fbq === 'function') { try { fbq('track', 'Contact'); } catch(e){} }
+        showStep(3);
+      });
+
+      document.getElementById('comboFunnelForm').addEventListener('submit', function(e){
+        e.preventDefault();
+        if (document.getElementById('hp_website_url').value || document.getElementById('hp_company_fax').value || (Date.now() - loadTs) < 3000) {
+          showStep(6); return;
+        }
+        var city = document.getElementById('leadCity').value.trim();
+        var err = document.getElementById('step5Err');
+        if (city.length < 2) { err.textContent = 'Please enter your Ontario city or neighbourhood.'; return; }
+        err.textContent = '';
+        var payload = {
+          brand: 'luxwoodkitchen',
+          source: 'luxwood-combo-kitchen-millwork',
+          crm_tag: 'luxwood-combo-kitchen-millwork',
+          branch_key: document.getElementById('branchKey').value,
+          name: document.getElementById('leadName').value.trim(),
+          phone: document.getElementById('leadPhone').value.trim(),
+          email: document.getElementById('leadEmail').value.trim(),
+          city: city,
+          address: document.getElementById('leadAddress').value.trim(),
+          call_preference: document.getElementById('leadCallTime').value.trim(),
+          q1: document.getElementById('q1Val').value,
+          q3: document.getElementById('q3Val').value,
+          q4: document.getElementById('q4Val').value,
+          page_url: window.location.href
+        };
+        fetch('https://owncrm-lead-ingest.saieashh.workers.dev/api/leads', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        }).catch(function(){});
+        if (typeof fbq === 'function') { try { fbq('track', 'Lead', { content_name: 'luxwood-combo-kitchen-millwork' }); } catch(e){} }
+        showStep(6);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,588 +1,217 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Commercial Buildout Project Router | Commercial Buildouts Canada</title>
-  <meta name="description" content="Route your Toronto or GTA restaurant, medical/dental clinic, or retail/office commercial buildout for permit, MEP, and timeline readiness.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ontario Commercial Buildout &amp; Leasehold Project Router | CommercialBuildouts.ca</title>
+  <meta name="description" content="Plan your medical clinic, restaurant, retail store, or office leasehold buildout in Toronto &amp; the GTA. Tailored 30-second commercial scope router.">
   <link rel="canonical" href="https://commercialbuildouts.ca/start/project-router/">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Commercial Buildout Project Router | Commercial Buildouts Canada">
-  <meta property="og:description" content="Route your Toronto or GTA restaurant, medical/dental clinic, or retail/office commercial buildout for permit, MEP, and timeline readiness.">
-  <meta property="og:url" content="https://commercialbuildouts.ca/start/project-router/">
-  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Commercial Buildouts Canada", "item": "https://commercialbuildouts.ca/" },
-      { "@type": "ListItem", "position": 2, "name": "Commercial Project Router", "item": "https://commercialbuildouts.ca/start/project-router/" }
-    ]
-  }
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CommercialBuildouts.ca","item":"https://commercialbuildouts.ca/"},{"@type":"ListItem","position":2,"name":"COMMERCIAL PROJECT ROUTER","item":"https://commercialbuildouts.ca/start/project-router/"}]}
   </script>
   <style>
-    :root {
-      --bg: #ffffff;
-      --header-bg: #ffffff;
-      --border: #e2e8f0;
-      --ink: #0f172a;
-      --muted: #33474e;
-      --accent: #b45309;
-      --cta-bg: #b45309;
-      --cta-text: #ffffff;
-      --footer-bg: #111827;
-      --surface: #ffffff;
-      --radius: 14px;
-      --font-head: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); line-height: 1.55; -webkit-font-smoothing: antialiased; }
-    /* Focused bigger-logo-only header */
-    .funnel-header {
-      position: sticky; top: 0; z-index: 40;
-      background: var(--header-bg);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(8px);
-      padding: 16px 24px;
-    }
-    .header-inner {
-      max-width: 920px; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    }
-    .brand-lockup {
-      display: inline-flex; align-items: center; gap: 14px;
-      user-select: none; cursor: default;
-    }
-    .brand-lockup img { height: 52px; width: auto; display: block; object-fit: contain; }
-    .brand-mark-svg { width: 48px; height: 48px; flex-shrink: 0; display: block; }
-    .brand-wordmark {
-      font-family: var(--font-head);
-      font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink);
-      line-height: 1.1;
-    }
-    .brand-sub { display: block; font-family: var(--font-body); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-top: 2px; }
-    .header-pill {
-      font-size: 0.8rem; font-weight: 600; color: var(--ink);
-      background: rgba(0,0,0,0.04); border: 1px solid var(--border);
-      padding: 6px 12px; border-radius: 999px; white-space: nowrap;
-    }
-    main { max-width: 820px; margin: 0 auto; padding: 36px 20px 64px; }
-    .hero-intro { text-align: center; margin-bottom: 28px; }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em;
-      color: var(--accent); margin-bottom: 10px;
-    }
-    h1 {
-      font-family: var(--font-head); font-size: clamp(1.85rem, 4vw, 2.65rem);
-      line-height: 1.15; margin: 0 0 12px; color: var(--ink); letter-spacing: -0.02em;
-    }
-    .hero-sub { font-size: 1.04rem; color: var(--muted); max-width: 640px; margin: 0 auto; }
-    .progress-wrap {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 16px 20px; margin-bottom: 22px; box-shadow: 0 4px 20px rgba(0,0,0,0.03);
-    }
-    .progress-meta {
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 0.84rem; font-weight: 600; color: var(--ink); margin-bottom: 10px;
-    }
-    .progress-track { width: 100%; height: 8px; background: rgba(0,0,0,0.08); border-radius: 999px; overflow: hidden; }
-    .progress-fill { height: 100%; width: 25%; background: var(--accent); border-radius: 999px; transition: width 260ms cubic-bezier(.2,.8,.2,1); }
-    .branch-trail {
-      display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; min-height: 22px;
-    }
-    .trail-chip {
-      font-size: 0.75rem; font-weight: 600; color: var(--ink);
-      background: rgba(0,0,0,0.045); border: 1px solid var(--border);
-      padding: 2px 10px; border-radius: 999px;
-    }
-    .funnel-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
-      padding: clamp(22px, 4vw, 36px); box-shadow: 0 12px 36px rgba(15,23,42,0.06);
-    }
-    .step-pane { display: none; animation: fadeSlide 220ms ease-out; }
-    .step-pane.is-active { display: block; }
-    @keyframes fadeSlide { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-    .step-title { font-family: var(--font-head); font-size: clamp(1.35rem, 2.8vw, 1.75rem); margin: 0 0 8px; color: var(--ink); line-height: 1.25; }
-    .step-help { font-size: 0.95rem; color: var(--muted); margin: 0 0 22px; }
-    .option-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-    @media (min-width: 640px) { .option-grid.cols-3 { grid-template-columns: repeat(3, 1fr); } .option-grid.cols-2 { grid-template-columns: repeat(2, 1fr); } }
-    .opt-btn {
-      appearance: none; text-align: left; width: 100%;
-      background: var(--bg); color: var(--ink);
-      border: 2px solid var(--border); border-radius: 14px;
-      padding: 18px; cursor: pointer; font-family: inherit;
-      transition: border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
-      display: flex; flex-direction: column; gap: 6px;
-    }
-    .opt-btn:hover, .opt-btn:focus-visible {
-      border-color: var(--accent); background: #ffffff;
-      transform: translateY(-1px); box-shadow: 0 6px 18px rgba(0,0,0,0.06); outline: none;
-    }
-    .opt-btn.is-selected {
-      border-color: var(--accent); background: #ffffff;
-      box-shadow: 0 0 0 3px rgba(0,0,0,0.06);
-    }
-    .opt-badge {
-      display: inline-block; width: fit-content;
-      font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
-      color: var(--accent);
-    }
-    .opt-label { font-size: 1.02rem; font-weight: 700; color: var(--ink); line-height: 1.3; }
-    .opt-desc { font-size: 0.86rem; color: var(--muted); line-height: 1.4; }
-    .step-nav {
-      display: flex; justify-content: space-between; align-items: center; gap: 12px;
-      margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border);
-    }
-    .btn-back {
-      appearance: none; background: transparent; color: var(--ink);
-      border: 1px solid var(--border); border-radius: 10px;
-      padding: 10px 18px; font-weight: 600; font-size: 0.92rem; cursor: pointer;
-      font-family: inherit;
-    }
-    .btn-back:hover { background: rgba(0,0,0,0.04); }
-    .btn-back[hidden] { display: none; }
-    .btn-primary {
-      appearance: none; background: var(--cta-bg); color: var(--cta-text);
-      border: none; border-radius: 10px; padding: 14px 24px;
-      font-weight: 700; font-size: 1rem; cursor: pointer; font-family: inherit;
-      transition: opacity 150ms ease, transform 150ms ease;
-    }
-    .btn-primary:hover { opacity: 0.92; transform: translateY(-1px); }
-    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
-    .summary-box {
-      background: var(--bg); border: 1px solid var(--border); border-left: 4px solid var(--accent);
-      border-radius: 12px; padding: 18px 20px; margin-bottom: 22px;
-    }
-    .summary-kicker { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 4px; }
-    .summary-heading { font-family: var(--font-head); font-size: 1.2rem; font-weight: 700; margin: 0 0 8px; color: var(--ink); }
-    .summary-list { margin: 10px 0 0; padding-left: 18px; color: var(--ink); font-size: 0.92rem; }
-    .summary-list li { margin-bottom: 5px; }
-    .form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
-    @media (min-width: 600px) { .form-grid { grid-template-columns: 1fr 1fr; } .form-grid .full { grid-column: 1 / -1; } }
-    label.field-label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--ink); margin-bottom: 5px; }
-    input.field-input, textarea.field-input {
-      width: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px;
-      font-family: inherit; font-size: 0.96rem; color: var(--ink); background: #ffffff;
-    }
-    input.field-input:focus, textarea.field-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
-    .form-status { margin-top: 14px; padding: 14px 16px; border-radius: 10px; font-size: 0.94rem; font-weight: 600; display: none; }
-    .form-status.is-ok { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
-    .form-status.is-err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
-    .honest-fit-block {
-      margin-top: 32px; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 14px; padding: 22px 24px;
-    }
-    .honest-fit-block h2 { font-family: var(--font-head); font-size: 1.2rem; margin: 0 0 10px; color: var(--ink); }
-    .honest-fit-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
-    @media (min-width: 640px) { .honest-fit-grid { grid-template-columns: 1fr 1fr; } }
-    .honest-fit-block h3 { font-size: 0.92rem; margin: 0 0 6px; color: var(--ink); }
-    .honest-fit-block ul { margin: 0; padding-left: 18px; font-size: 0.88rem; color: var(--muted); }
-    .honest-fit-block li { margin-bottom: 4px; }
-    .trust-bar {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
-      margin-top: 22px; font-size: 0.84rem; color: var(--muted); font-weight: 500;
-    }
-    .trust-bar span { display: inline-flex; align-items: center; gap: 6px; }
-    footer.funnel-footer {
-      background: var(--footer-bg); color: rgba(255,255,255,0.86);
-      padding: 28px 20px; text-align: center; font-size: 0.85rem;
-    }
-    footer.funnel-footer p { margin: 4px 0; }
-    .footer-meta { color: rgba(255,255,255,0.62); font-size: 0.78rem; margin-top: 8px; }
+    :root { --bg:#f4f6f9; --surface:#ffffff; --ink:#0f172a; --muted:#475569; --accent:#1d4ed8; --accent-soft:#dbeafe; --dark:#0f1c2e; --border:#d8e0ec; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; -webkit-font-smoothing:antialiased; }
+    #brandLoader { position:fixed; inset:0; z-index:9999; background:rgba(255,255,255,0.92); backdrop-filter:blur(8px); display:flex; align-items:center; justify-content:center; transition:opacity .35s ease, visibility .35s ease; }
+    #brandLoader.done { opacity:0; visibility:hidden; pointer-events:none; }
+    .loader-ring { width:82px; height:82px; border-radius:50%; border:3px solid var(--accent-soft); border-top-color:var(--accent); animation:spin .9s linear infinite; }
+    .loader-logo { position:absolute; width:46px; height:46px; object-fit:contain; background:#fff; border-radius:10px; padding:5px; }
+    @keyframes spin { to { transform:rotate(360deg); } }
+    header { background:#fff; border-bottom:1px solid var(--border); padding:.9rem 1.25rem; }
+    .header-inner { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+    .brand-lockup { display:flex; align-items:center; gap:.75rem; user-select:none; cursor:default; }
+    .logo-badge { width:50px; height:50px; background:#fff; border:1.5px solid var(--accent); border-radius:12px; display:flex; align-items:center; justify-content:center; padding:6px; box-shadow:0 4px 12px rgba(15,23,42,.07); }
+    .logo-badge img { width:100%; height:100%; object-fit:contain; display:block; }
+    .brand-name { font-weight:800; font-size:1.1rem; color:var(--ink); line-height:1.1; }
+    .brand-sub { font-size:.69rem; font-weight:700; letter-spacing:.08em; color:var(--accent); text-transform:uppercase; margin-top:2px; }
+    .pill { font-size:.74rem; font-weight:700; color:var(--dark); background:var(--accent-soft); border:1px solid var(--border); padding:.35rem .75rem; border-radius:999px; white-space:nowrap; }
+    main { max-width:700px; margin:0 auto; padding:2rem 1.15rem 3rem; }
+    .hero-head { text-align:center; margin-bottom:1.5rem; }
+    h1 { font-family:'DM Serif Display',Georgia,serif; font-weight:400; font-size:clamp(1.75rem,4vw,2.38rem); line-height:1.18; margin:0 0 .65rem; color:var(--dark); }
+    .subhead { font-size:1rem; color:var(--muted); max-width:590px; margin:0 auto; }
+    .callout-bar { background:var(--dark); color:#fff; border-radius:14px 14px 0 0; padding:1.05rem 1.35rem; text-align:center; border-bottom:3px solid var(--accent); }
+    .banner-eyebrow { font-size:.72rem; font-weight:800; letter-spacing:.12em; opacity:.85; text-transform:uppercase; margin-bottom:.2rem; }
+    .banner-title { font-size:1.12rem; font-weight:700; line-height:1.3; }
+    .quiz-card { background:var(--surface); border:1px solid var(--border); border-top:none; border-radius:0 0 16px 16px; padding:1.6rem 1.5rem 1.75rem; box-shadow:0 14px 36px rgba(15,23,42,.06); }
+    .progress-meta { display:flex; justify-content:space-between; align-items:center; font-size:.8rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-bottom:.45rem; }
+    .progress-track { height:7px; background:#e8e6e0; border-radius:999px; overflow:hidden; margin-bottom:1.35rem; }
+    .progress-fill { height:100%; width:20%; background:var(--accent); border-radius:999px; transition:width .3s ease; }
+    .step-pane { display:none; }
+    .step-pane.active { display:block; animation:fadeIn .24s ease; }
+    @keyframes fadeIn { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:translateY(0); } }
+    .branch-chip { display:inline-block; font-size:.75rem; font-weight:700; color:var(--dark); background:var(--accent-soft); padding:.28rem .65rem; border-radius:999px; margin-bottom:.7rem; }
+    .step-q { font-size:1.2rem; font-weight:800; color:var(--ink); margin:0 0 1rem; line-height:1.32; }
+    .opt-list { display:grid; gap:.65rem; }
+    .opt-btn { width:100%; min-height:52px; text-align:left; background:#fff; border:1.5px solid var(--border); border-radius:12px; padding:.9rem 1.05rem; font-family:inherit; font-size:.96rem; font-weight:600; color:var(--ink); display:flex; align-items:center; gap:.75rem; cursor:pointer; transition:border-color .15s, background .15s, transform .12s; }
+    .opt-btn:hover { border-color:var(--accent); background:var(--bg); transform:translateY(-1px); }
+    .opt-dot { width:18px; height:18px; border-radius:50%; border:2px solid #cbd5e1; flex-shrink:0; }
+    .opt-btn:hover .opt-dot { border-color:var(--accent); background:var(--accent-soft); }
+    .field-stack { display:grid; gap:.85rem; margin-bottom:1rem; }
+    .field-label { display:block; font-size:.84rem; font-weight:700; color:var(--ink); margin-bottom:.3rem; }
+    input[type="text"], input[type="tel"], input[type="email"] { width:100%; padding:.82rem .95rem; font-family:inherit; font-size:.96rem; border:1.5px solid #cbd5e1; border-radius:10px; background:#fff; color:var(--ink); }
+    input:focus { outline:none; border-color:var(--accent); }
+    .summary-box { background:var(--bg); border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:10px; padding:.85rem 1rem; margin-bottom:1rem; font-size:.88rem; color:var(--dark); }
+    .btn-primary { width:100%; min-height:52px; padding:.98rem 1.2rem; border:none; border-radius:11px; background:var(--accent); color:#fff; font-family:inherit; font-size:1rem; font-weight:800; cursor:pointer; }
+    .btn-primary:hover { filter:brightness(.94); }
+    .btn-back { margin-top:.75rem; background:none; border:none; color:var(--muted); font-family:inherit; font-size:.86rem; font-weight:600; cursor:pointer; padding:.25rem 0; }
+    .err-msg { color:#b91c1c; font-size:.86rem; font-weight:600; min-height:1.2rem; margin-bottom:.5rem; }
+    .trust-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:.75rem; margin-top:1.35rem; }
+    .trust-item { background:#fff; border:1px solid var(--border); border-radius:11px; padding:.75rem .9rem; font-size:.83rem; font-weight:600; color:var(--dark); display:flex; align-items:center; gap:.55rem; }
+    .trust-item svg { color:var(--accent); flex-shrink:0; }
+    footer { text-align:center; padding:1.25rem 1rem 2rem; font-size:.8rem; color:var(--muted); border-top:1px solid var(--border); background:#fff; }
+    @media (max-width:560px) { .pill { display:none; } .quiz-card { padding:1.25rem 1.1rem 1.45rem; } }
   </style>
-<style id="mar218-polish-css">
-  body { line-height: 1.65; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
-  header img, .brand-logo img, .logo img, nav img { min-height: 40px; height: auto; max-height: 52px; width: auto; object-fit: contain; }
-  header .brand, header .logo, .site-logo { font-size: clamp(1.05rem, 1.4vw, 1.25rem); font-weight: 700; letter-spacing: -0.01em; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
-  a.btn, button, input[type="submit"], input[type="button"], .cta-btn, .option-btn, .choice-card, .pill-btn, summary, nav a, input[type="text"], input[type="email"], input[type="tel"], select {
-    min-height: 44px;
-  }
-  a.btn, button, .cta-btn, .option-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 20px; transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease; }
-  a.btn:hover, button:hover, .cta-btn:hover { transform: translateY(-1px); }
-  :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-  .updated-pill { display: inline-block; font-size: 0.85rem; opacity: 0.85; margin-top: 8px; padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(128,128,128,0.28); }
-  .honest-fit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 28px 0; }
-  .honest-fit-card { padding: 20px 22px; border-radius: 12px; border: 1px solid rgba(128,128,128,0.22); background: rgba(128,128,128,0.04); }
-  .honest-fit-card h3 { margin: 0 0 8px 0; font-size: 1.05rem; }
-  .honest-fit-card p { margin: 0; font-size: 0.95rem; line-height: 1.6; }
-  table { width: 100%; border-collapse: collapse; }
-  @media (max-width: 640px) {
-    .honest-fit-grid { grid-template-columns: 1fr; }
-    a.btn, button, .cta-btn { width: 100%; }
-  }
-</style>
 </head>
 <body>
-  <header class="funnel-header" role="banner">
+  
+  <div id="brandLoader" aria-hidden="true"><div style="position:relative;display:flex;align-items:center;justify-content:center;"><div class="loader-ring"></div><img class="loader-logo" src="/logo.svg" alt="CommercialBuildouts.ca"></div></div>
+  <header>
     <div class="header-inner">
-      <div class="brand-lockup" aria-label="Commercial Buildouts Canada">
-        <img src="/assets/commercialbuildouts-logo.webp" alt="Commercial Buildouts Canada" onerror="this.style.display='none'"><div><span class="brand-wordmark">Commercial Buildouts Canada</span><span class="brand-sub">WSIB Insured &middot; Toronto &amp; GTA General Contractor</span></div>
+      <div class="brand-lockup">
+        <div class="logo-badge"><img src="/logo.svg" alt="CommercialBuildouts.ca"></div>
+        <div><div class="brand-name">CommercialBuildouts.ca</div><div class="brand-sub">COMMERCIAL PROJECT ROUTER</div></div>
       </div>
-      <span class="header-pill">Commercial Intake Router</span>
+      <div class="pill">Ontario Commercial GC</div>
     </div>
   </header>
-
   <main>
-    <section class="hero-intro">
-      <div class="eyebrow">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-        Interactive Commercial Project Router
-      </div>
-      <h1>Route Your Commercial Buildout to the Right Trade Team</h1>
-      <p class="hero-sub">Select your commercial space type so we can tailor permit, MEP, landlord TI, and inspection checkpoints to your exact project.</p>
-    </section>
+    <div class="hero-head"><h1>Plan Your Commercial Buildout Without Permit Delays or Surprise Extras</h1><p class="subhead">Select your commercial space type—our router adapts to your HVAC, plumbing, fire-code, and landlord-approval needs.</p></div>
+    <div class="callout-bar"><div class="banner-eyebrow">COMMERCIAL SCOPE ROUTER</div><div class="banner-title">Route Your Ontario Commercial Buildout In 30 Seconds</div></div>
+    <section class="quiz-card">
+      <div class="progress-meta"><span id="stepLabel">Question 1 of 5</span><span id="stepPct">20% Complete</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <form id="rpfComboForm" data-antispam-guard="v1" data-conditional-logic="v1" novalidate>
+        <input type="hidden" name="brand" value="commercialbuildouts">
+        <input type="hidden" name="crm_tag" value="cb-start-project-router">
+        <input type="hidden" name="branch_key" id="branchKey" value="">
+        <input type="hidden" name="q1_answer" id="q1Val" value="">
+        <input type="hidden" name="q3_answer" id="q3Val" value="">
+        <input type="hidden" name="q4_answer" id="q4Val" value="">
 
-    <div class="progress-wrap" aria-label="Quiz progress">
-      <div class="progress-meta">
-        <span id="step-label">Step 1 of 4</span>
-        <span id="step-pct">25%</span>
-      </div>
-      <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" id="progress-bar">
-        <div class="progress-fill" id="progress-fill"></div>
-      </div>
-      <div class="branch-trail" id="branch-trail" aria-live="polite"></div>
-    </div>
+        <div class="step-pane active" data-pane="1">
+          <p class="step-q">What type of commercial space are you building out?</p>
+          <div class="opt-list"><button type="button" class="opt-btn" data-branch="medical_clinic" data-val="Medical, Dental, Physio, Pharmacy or Wellness Clinic"><span class="opt-dot"></span><span>Medical, Dental, Physio, Pharmacy or Wellness Clinic</span></button>
+            <button type="button" class="opt-btn" data-branch="restaurant_food" data-val="Restaurant, Cafe, Bakery or Quick-Service Food"><span class="opt-dot"></span><span>Restaurant, Cafe, Bakery or Quick-Service Food</span></button>
+            <button type="button" class="opt-btn" data-branch="retail_salon" data-val="Retail Storefront, Salon, Spa or Brand Showroom"><span class="opt-dot"></span><span>Retail Storefront, Salon, Spa or Brand Showroom</span></button>
+            <button type="button" class="opt-btn" data-branch="office_industrial" data-val="Corporate Office, Warehouse Office or Flex Industrial"><span class="opt-dot"></span><span>Corporate Office, Warehouse Office or Flex Industrial</span></button></div>
+        </div>
 
-    <section class="funnel-card" aria-live="polite">
-      <!-- STEP 1 -->
-      <div class="step-pane is-active" data-step="1" id="pane-1">
-        <h2 class="step-title">1. What type of commercial space are you building out?</h2>
-        <p class="step-help">Each commercial category carries distinct Ontario Building Code, mechanical, plumbing, and inspection rules.</p>
-        <div class="option-grid cols-3" id="step1-options"></div>
-      </div>
-
-      <!-- STEP 2 (Dynamically branched) -->
-      <div class="step-pane" data-step="2" id="pane-2">
-        <h2 class="step-title" id="step2-title"></h2>
-        <p class="step-help" id="step2-help"></p>
-        <div class="option-grid cols-2" id="step2-options"></div>
-        <div class="step-nav">
+        <div class="step-pane" data-pane="2">
+          <div class="branch-chip" id="q2BranchChip">Selected Track</div>
+          <p class="step-q">Where should our Ontario team send your tailored plan?</p>
+          <div class="field-stack">
+            <div><label class="field-label" for="leadName">Your Full Name</label><input type="text" id="leadName" name="name" placeholder="Your full name" required></div>
+            <div><label class="field-label" for="leadPhone">Mobile Phone Number (Ontario)</label><input type="tel" id="leadPhone" name="phone" placeholder="Your phone number" required></div>
+            <div><label class="field-label" for="leadEmail">Email Address</label><input type="email" id="leadEmail" name="email" placeholder="you@example.com"></div>
+          </div>
+          <div class="err-msg" id="step2Err"></div>
+          <button type="button" class="btn-primary" id="step2Next">Continue to Tailored Question 3 &rarr;</button>
           <button type="button" class="btn-back" data-back="1">&larr; Back</button>
-          <span></span>
         </div>
-      </div>
 
-      <!-- STEP 3 (Dynamically branched) -->
-      <div class="step-pane" data-step="3" id="pane-3">
-        <h2 class="step-title" id="step3-title"></h2>
-        <p class="step-help" id="step3-help"></p>
-        <div class="option-grid cols-2" id="step3-options"></div>
-        <div class="step-nav">
+        <div class="step-pane" data-pane="3">
+          <div class="branch-chip" id="q3BranchChip">Tailored Step</div>
+          <p class="step-q" id="q3Title"></p>
+          <div class="opt-list" id="q3Opts"></div>
           <button type="button" class="btn-back" data-back="2">&larr; Back</button>
-          <span></span>
-        </div>
-      </div>
-
-      <!-- STEP 4 (Tailored Summary + OwnCRM Form) -->
-      <div class="step-pane" data-step="4" id="pane-4">
-        <div class="summary-box">
-          <div class="summary-kicker" id="summary-tier-kicker"></div>
-          <h2 class="summary-heading" id="summary-heading"></h2>
-          <p class="step-help" id="summary-note" style="margin-bottom:8px;"></p>
-          <ul class="summary-list" id="summary-checklist"></ul>
         </div>
 
-        <h2 class="step-title">Submit Your Routed Commercial Project Brief</h2>
-        <p class="step-help">Share your contact and unit location so our commercial project manager can review your track and follow up.</p>
+        <div class="step-pane" data-pane="4">
+          <div class="branch-chip" id="q4BranchChip">Tailored Step</div>
+          <p class="step-q" id="q4Title"></p>
+          <div class="opt-list" id="q4Opts"></div>
+          <button type="button" class="btn-back" data-back="3">&larr; Back</button>
+        </div>
 
-        <form id="owncrm-funnel-form" action="https://portfolio-lead-intake.saieashh.workers.dev/api/lead" method="POST" novalidate>
-          <input type="hidden" name="brand" value="commercialbuildouts">
-          <input type="hidden" name="domain" value="commercialbuildouts.ca">
-          <input type="hidden" name="source" value="start-project-router">
-          <input type="hidden" name="funnel_slug" value="/start/project-router/">
-          <input type="hidden" name="branch_path" id="inp-branch-path" value="">
-          <input type="hidden" name="lead_tier" id="inp-lead-tier" value="">
-          <input type="hidden" name="branch_answers" id="inp-branch-answers" value="">
-
-          <div class="form-grid">
-            <div>
-              <label class="field-label" for="f-name">Full Name *</label>
-              <input class="field-input" id="f-name" name="name" type="text" autocomplete="name" required placeholder="Your full name">
-            </div>
-            <div>
-              <label class="field-label" for="f-email">Email Address *</label>
-              <input class="field-input" id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@company.ca">
-            </div>
-            <div>
-              <label class="field-label" for="f-phone">Phone Number *</label>
-              <input class="field-input" id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="Your phone number">
-            </div>
-            <div>
-              <label class="field-label" for="f-city">GTA City / Plaza or Building Area *</label>
-              <input class="field-input" id="f-city" name="city" type="text" autocomplete="address-level2" required placeholder="e.g., Downtown Toronto, Mississauga, Vaughan, Markham">
-            </div>
-            
-            <div class="full">
-              <label class="field-label" for="f-notes">Project Details (Optional)</label>
-              <textarea class="field-input" id="f-notes" name="notes" rows="3" placeholder="Optional: approximate square footage, lease fixturing dates, or drawing status"></textarea>
-            </div>
+        <div class="step-pane" data-pane="5">
+          <div class="summary-box" id="dynamicSummary"></div>
+          <p class="step-q">Confirm your Ontario city &amp; preferred walkthrough option</p>
+          <div class="field-stack">
+            <div><label class="field-label" for="leadCity">Ontario City / Neighbourhood</label><input type="text" id="leadCity" name="city" placeholder="e.g., Toronto, Mississauga, Vaughan, Brampton, Oshawa" required></div>
+            <div><label class="field-label" for="leadAddress">Property / Site Address (Optional)</label><input type="text" id="leadAddress" name="address" placeholder="Street address if applicable"></div>
+            <div><label class="field-label" for="leadCallTime">Preferred Review Format &amp; Time</label><input type="text" id="leadCallTime" name="call_preference" placeholder="e.g., Virtual consult tomorrow morning, On-site visit, Text first"></div>
           </div>
-
-          <div class="step-nav">
-            <button type="button" class="btn-back" data-back="3">&larr; Back</button>
-            <button type="submit" class="btn-primary" id="submit-btn">Route My Commercial Project</button>
-          </div>
-          <div id="form-status" class="form-status" role="status" aria-live="assertive"></div>
-        <!-- Anti-spam honeypot fields (invisible to human buyers) --><div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;"><label for="hp_website_url">Website</label><input type="text" id="hp_website_url" name="website_url" value="" tabindex="-1" autocomplete="off"><label for="hp_company_fax">Fax</label><input type="text" id="hp_company_fax" name="company_fax" value="" tabindex="-1" autocomplete="off"></div></form>
-      </div>
-    </section>
-
-    <div class="trust-bar">
-      <span>WSIB Insured Crew</span><span>&middot;</span><span>Commercial Workmanship Warranty</span><span>&middot;</span><span>Toronto &amp; GTA Tenant Improvements</span>
-    </div>
-
-    <section class="honest-fit-block" aria-labelledby="honest-fit-heading">
-      <h2 id="honest-fit-heading">Honest Fit Check: Is Commercial Buildouts Canada Right for Your Project?</h2>
-      <div class="honest-fit-grid">
-        <div>
-          <h3>Best Fit For</h3>
-          <ul>
-            <li>Restaurant, cafe, medical, dental, retail, and office tenants across Toronto and the GTA.</li><li>Commercial landlords and property managers coordinating turnkey tenant improvements.</li><li>Operators needing permit drawings, MEP rough-ins, AODA washrooms, and commercial inspections.</li>
-          </ul>
+          <div class="err-msg" id="step5Err"></div>
+          <button type="submit" class="btn-primary">Get My Commercial Buildout Plan</button>
+          <button type="button" class="btn-back" data-back="4">&larr; Back</button>
         </div>
-        <div>
-          <h3>Not the Right Fit For</h3>
-          <ul>
-            <li>Residential basement or homeowner kitchen renovations.</li><li>Small handyman repairs under commercial project scope.</li><li>Projects outside Ontario commercial building jurisdictions.</li>
-          </ul>
+
+        <div class="step-pane" data-pane="6" style="text-align:center;padding:1rem 0;">
+          <div style="width:58px;height:58px;margin:0 auto .85rem;border-radius:50%;background:#dcfce7;display:flex;align-items:center;justify-content:center;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h2 style="margin:0 0 .5rem;font-size:1.35rem;">Your Ontario Plan Request Is Confirmed</h2>
+          <p style="margin:0 0 .9rem;color:var(--muted);font-size:.96rem;">Our CommercialBuildouts.ca team has received your selections and will follow up promptly.</p>
         </div>
-      </div>
+
+        <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;">
+          <label for="hp_website_url">Website</label><input type="text" id="hp_website_url" name="website_url" value="" tabindex="-1" autocomplete="off">
+          <label for="hp_company_fax">Fax</label><input type="text" id="hp_company_fax" name="company_fax" value="" tabindex="-1" autocomplete="off">
+        </div>
+      </form>
     </section>
+    <div class="trust-row"><div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Design-Build &amp; Municipal Permits</span></div>
+      <div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>WSIB Insured Ontario Commercial GC</span></div>
+      <div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Built Around Landlord Fixturing Windows</span></div></div>
   </main>
-
-  <footer class="funnel-footer" role="contentinfo">
-    <p><strong>Commercial Buildouts Canada</strong> &middot; WSIB Insured Commercial General Contracting &middot; Toronto, Mississauga, Vaughan, Markham, Brampton, Oakville &amp; GTA</p>
-    <p class="footer-meta">Last updated: December 2026 &middot; Direct inquiries routed securely to our Ontario intake team.</p>
-  </footer>
-
+  <footer><p>&copy; 2026&ndash;2027 CommercialBuildouts.ca &middot; Turnkey Ontario Commercial Leasehold Construction &middot; Last updated: December 27, 2026</p></footer>
   <script>
-    (function() {
-      var BRANCHES = {"restaurant-cafe":{"badge":"Track A","label":"Restaurant / Cafe","shortLabel":"Restaurant / Cafe","desc":"Commercial kitchen ventilation/hoods, grease traps, gas lines, and public health inspection.","step2":{"title":"2. What is your ventilation, hood \u0026 grease trap scope?","help":"Commercial kitchen exhaust, makeup air, and plumbing grease interceptors are the primary schedule drivers.","options":[{"key":"new-class1-hood","label":"New Class 1 commercial hood + makeup air","desc":"Full NFPA 96 exhaust ducting, rooftop fan, and Ansul suppression."},{"key":"existing-hood","label":"Existing hood \u0026 venting in unit","desc":"Second-generation restaurant space needing upgrade or reconfiguration."},{"key":"cafe-light-prep","label":"Cafe / light prep (no heavy fryers)","desc":"Espresso bar, pastry display, hand-wash \u0026 3-compartment sinks."},{"key":"raw-shell-kitchen","label":"Full shell-to-kitchen buildout","desc":"Saw-cutting concrete slab for floor drains, grease trap, and gas."}]},"step3":{"title":"3. What is your health inspection \u0026 opening timeline?","help":"We sequence building permits, ESA, TSSA gas inspections, and local Public Health sign-off.","options":[{"key":"urgent-60-90","label":"Urgent — targeting opening in 60 to 90 days","desc":"Lease active or fixturing window starting immediately.","tier":"Tier 1 - Priority Restaurant Buildout"},{"key":"timeline-3-6-mo","label":"3 to 6 months (drawings ready or in progress)","desc":"Coordinating permit submission and equipment rough-ins.","tier":"Tier 1 - Priority Restaurant Buildout"},{"key":"need-drawings-health","label":"Need drawings + City permit + health coordination","desc":"Turnkey architectural/MEP drawings and full construction.","tier":"Tier 2 - Turnkey Drawings \u0026 Build"},{"key":"planning-6-plus","label":"6+ months planning / site selection","desc":"Evaluating unit mechanical capacity before finalizing lease.","tier":"Tier 3 - Pre-Lease Feasibility"}]},"summaryHeading":"Restaurant \u0026 Food-Service Commercial Buildout Track","summaryNote":"Your project routes to our commercial hospitality and MEP coordination team. Core checkpoints:","checklist":["NFPA 96 commercial hood, makeup air unit, and fire suppression coordination with landlord roof rules.","Grease interceptor sizing, floor drain trenching, and washable commercial wall/floor finishes.","Sequenced City building permit, ESA electrical, TSSA gas, and municipal Public Health inspection sign-off."]},"medical-dental":{"badge":"Track B","label":"Medical / Dental Clinic","shortLabel":"Medical / Dental","desc":"Clinical plumbing rough-ins, x-ray lead shielding, sterilization rooms, and AODA washrooms.","step2":{"title":"2. Which clinical infrastructure items are in scope?","help":"Medical and dental clinics require specialized under-slab plumbing, shielding, and infection-control layouts.","options":[{"key":"dental-operatories","label":"Dental operatories (chair plumbing, vacuum, air)","desc":"Under-slab lines, central vacuum, oil-less compressor, and cabinetry."},{"key":"medical-aoda","label":"Medical exam rooms + AODA washroom","desc":"Acoustic exam rooms, hand-wash stations, and barrier-compliant washroom."},{"key":"xray-shielding","label":"X-ray / CBCT lead shielding required","desc":"Lead-lined drywall, shielded glazing, and Ministry radiation compliance."},{"key":"full-clinic-turnkey","label":"Full clinic turnkey (reception + clinical + steri)","desc":"Complete patient waiting area, sterilization bay, and staff rooms."}]},"step3":{"title":"3. What is your permit drawing \u0026 occupancy stage?","help":"Helps us align equipment vendor specs with construction milestones.","options":[{"key":"drawings-ready-tender","label":"Have architectural/MEP drawings — ready for tender","desc":"Ready for site walk and commercial pricing.","tier":"Tier 1 - Ready-to-Tender Clinic"},{"key":"need-turnkey-clinic","label":"Need turnkey drawings, permits \u0026 buildout","desc":"Single-source clinic coordination from layout to occupancy.","tier":"Tier 1 - Turnkey Clinic Buildout"},{"key":"target-3-6-mo","label":"Targeting clinic opening in 3 to 6 months","desc":"Aligning lease fixturing period with equipment delivery.","tier":"Tier 2 - Clinic Schedule Planning"},{"key":"planning-6-plus","label":"6+ months multi-room clinic expansion","desc":"Early site assessment and mechanical capacity review.","tier":"Tier 3 - Pre-Lease Clinic Check"}]},"summaryHeading":"Medical \u0026 Dental Clinic Commercial Buildout Track","summaryNote":"Your project routes to our healthcare \u0026 clinical tenant-improvement specialists. Core checkpoints:","checklist":["Coordination with dental/medical equipment suppliers for exact under-slab plumbing, suction, and power rough-ins.","Lead-lined x-ray/CBCT room shielding and acoustic privacy partitions between exam/operatory rooms.","AODA barrier-compliant reception, corridor widths, and universal washroom inspection compliance."]},"retail-office":{"badge":"Track C","label":"Retail / Office","shortLabel":"Retail / Office","desc":"Tenant improvements, glass partitions, lighting, HVAC balancing, and landlord TI coordination.","step2":{"title":"2. What is your lease status \u0026 fixturing period?","help":"Landlord approval packages and fixturing windows determine permitting and trade mobilization.","options":[{"key":"lease-signed-active","label":"Lease signed — fixturing period active or starting soon","desc":"Need immediate schedule mobilization and permit tracking."},{"key":"negotiating-ti","label":"Negotiating lease \u0026 landlord TI allowance","desc":"Need realistic buildout timeline and base-building checklist."},{"key":"own-commercial-unit","label":"Own the commercial condo or building","desc":"Direct owner buildout or multi-unit repositioning."},{"key":"evaluating-unit","label":"Evaluating unit before signing lease","desc":"Checking HVAC, electrical panel, and washroom upgrades first."}]},"step3":{"title":"3. What is the unit condition \u0026 landlord TI status?","help":"Raw concrete shells require full MEP distribution, whereas second-generation suites focus on layout and finishes.","options":[{"key":"raw-shell-ti","label":"Base-building / raw shell with landlord TI allowance","desc":"Full HVAC distribution, electrical panel, ceiling, and washrooms.","tier":"Tier 1 - Priority TI Buildout"},{"key":"have-landlord-pack","label":"Have landlord criteria package \u0026 drawings","desc":"Ready for site walk and commercial bid.","tier":"Tier 1 - Ready-to-Tender TI"},{"key":"second-gen-refresh","label":"Second-generation space needing layout \u0026 finish upgrade","desc":"Glass offices, boardroom, flooring, millwork, and lighting.","tier":"Tier 2 - Interior Commercial Refresh"},{"key":"need-turnkey-ti","label":"Need turnkey drawings, permits \u0026 buildout","desc":"Single commercial team handling design coordination to occupancy.","tier":"Tier 2 - Turnkey Commercial TI"}]},"summaryHeading":"Retail \u0026 Office Tenant-Improvement Track","summaryNote":"Your project routes to our commercial TI and landlord-coordination team. Core checkpoints:","checklist":["Landlord tenant-criteria compliance, COI/WSIB documentation, and fixturing-period schedule tracking.","Commercial electrical, HVAC balancing, glass partitions, millwork, and AODA entrance/washroom compliance.","Clean closeout package for landlord TI allowance disbursement and municipal occupancy sign-off."]}};
-      var state = {
-        step: 1,
-        branchKey: null,
-        step2Key: null,
-        step2Label: '',
-        step3Key: null,
-        step3Label: '',
-        tier: ''
-      };
-
-      var panes = [
-        document.getElementById('pane-1'),
-        document.getElementById('pane-2'),
-        document.getElementById('pane-3'),
-        document.getElementById('pane-4')
-      ];
-      var stepLabel = document.getElementById('step-label');
-      var stepPct = document.getElementById('step-pct');
-      var progressBar = document.getElementById('progress-bar');
-      var progressFill = document.getElementById('progress-fill');
-      var branchTrail = document.getElementById('branch-trail');
-
-      function showStep(n) {
-        state.step = n;
-        for (var i = 0; i < panes.length; i++) {
-          panes[i].classList.toggle('is-active', (i + 1) === n);
-        }
-        var pct = n * 25;
-        stepLabel.textContent = 'Step ' + n + ' of 4';
-        stepPct.textContent = pct + '%';
-        progressBar.setAttribute('aria-valuenow', String(n));
-        progressFill.style.width = pct + '%';
-        renderTrail();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+    (function(){
+      var BRANCHES = {"medical_clinic":{"label":"Medical, Dental, Physio, Pharmacy or Wellness Clinic","q3Title":"What is the current condition of the commercial unit?","q3Opts":["Raw Concrete Shell (Need Full Mechanical/Plumbing)","Former Office / Retail Conversion","Existing Clinic Needing Modernization / Expansion","Still Finalizing Commercial Lease"],"q4Title":"Approximate unit size?","q4Opts":["Under 1,500 sq ft","1,500 – 3,000 sq ft","3,000 – 6,000 sq ft","6,000+ sq ft Multi-Practitioner Facility"],"resultSummary":"Turnkey Medical/Dental Leasehold Buildout: Drawings, Permits, Plumbing/X-Ray Prep & Finishes."},"restaurant_food":{"label":"Restaurant, Cafe, Bakery or Quick-Service Food","q3Title":"Does the unit already have commercial kitchen venting & grease trap?","q3Opts":["Yes — Second-Generation Food Unit","No — Need Commercial Hood, Make-Up Air & Plumbing","Light Food / Cafe (Minimal Venting)","Need Pre-Lease Site Feasibility Check"],"q4Title":"Target opening timeline?","q4Opts":["Urgent (Within 60 – 90 Days)","3 – 6 Months","6+ Months","Budgeting Before Lease Signing"],"resultSummary":"Health-Board & Fire-Code Compliant Commercial Kitchen + Dining Room Buildout."},"retail_salon":{"label":"Retail Storefront, Salon, Spa or Brand Showroom","q3Title":"What scope is needed for your space?","q3Opts":["Full Interior Buildout + Lighting + Flooring","Buildout + Custom Cash Wrap & Retail Fixtures","Cosmetic Rebrand / Franchise Refresh","Landlord White-Box Delivery"],"q4Title":"Do you already have architectural / permit drawings?","q4Opts":["Yes — Drawings Ready to Tender","Need Full Design-Build & Permit Submission","Franchise Spec Book Provided","Early Budgeting"],"resultSummary":"Fast-Track Retail Leasehold Delivery Aligned to Your Landlord Fixturing Window."},"office_industrial":{"label":"Corporate Office, Warehouse Office or Flex Industrial","q3Title":"What upgrades are included in your buildout?","q3Opts":["Glass Boardrooms, Private Offices & Kitchenette","Warehouse Demising Walls, Mezzanine & Offices","Modern Open-Office Refresh & Acoustic Finishes","Multi-Suite Commercial Landlord Turnkey"],"q4Title":"When does your lease fixturing or possession start?","q4Opts":["Already Have Keys","Within 30 – 60 Days","2 – 4 Months Out","Comparing GC Proposals"],"resultSummary":"Code-Compliant Office & Industrial Leasehold Construction Across the GTA."}};
+      var loadTs = Date.now();
+      window.addEventListener('load', function(){ setTimeout(function(){ var el=document.getElementById('brandLoader'); if(el) el.classList.add('done'); }, 280); });
+      var panes=document.querySelectorAll('.step-pane'), stepLabel=document.getElementById('stepLabel'), stepPct=document.getElementById('stepPct'), progressFill=document.getElementById('progressFill');
+      var pctMap={1:20,2:40,3:60,4:80,5:95,6:100};
+      function showStep(n){ panes.forEach(function(el){ el.classList.toggle('active', Number(el.dataset.pane)===n); }); stepLabel.textContent=n<=5?('Question '+n+' of 5'):'Complete'; stepPct.textContent=pctMap[n]+'% Complete'; progressFill.style.width=pctMap[n]+'%'; }
+      function renderBranch(key){
+        var b=BRANCHES[key]; if(!b) return;
+        document.getElementById('branchKey').value=key;
+        document.getElementById('q1Val').value=b.label;
+        document.getElementById('q2BranchChip').textContent=b.label;
+        document.getElementById('q3BranchChip').textContent=b.label;
+        document.getElementById('q4BranchChip').textContent=b.label;
+        document.getElementById('q3Title').textContent=b.q3Title;
+        document.getElementById('q4Title').textContent=b.q4Title;
+        var q3=document.getElementById('q3Opts'); q3.innerHTML='';
+        b.q3Opts.forEach(function(opt){ var btn=document.createElement('button'); btn.type='button'; btn.className='opt-btn'; btn.innerHTML='<span class="opt-dot"></span><span></span>'; btn.querySelector('span:last-child').textContent=opt; btn.addEventListener('click',function(){ document.getElementById('q3Val').value=opt; showStep(4); }); q3.appendChild(btn); });
+        var q4=document.getElementById('q4Opts'); q4.innerHTML='';
+        b.q4Opts.forEach(function(opt){ var btn=document.createElement('button'); btn.type='button'; btn.className='opt-btn'; btn.innerHTML='<span class="opt-dot"></span><span></span>'; btn.querySelector('span:last-child').textContent=opt; btn.addEventListener('click',function(){ document.getElementById('q4Val').value=opt; document.getElementById('dynamicSummary').innerHTML='<strong>Matched Plan:</strong> '+b.resultSummary; showStep(5); }); q4.appendChild(btn); });
       }
-
-      function renderTrail() {
-        branchTrail.innerHTML = '';
-        var chips = [];
-        if (state.branchKey && BRANCHES[state.branchKey]) chips.push(BRANCHES[state.branchKey].shortLabel);
-        if (state.step2Label) chips.push(state.step2Label);
-        if (state.step3Label) chips.push(state.step3Label);
-        for (var i = 0; i < chips.length; i++) {
-          var s = document.createElement('span');
-          s.className = 'trail-chip';
-          s.textContent = chips[i];
-          branchTrail.appendChild(s);
-        }
-      }
-
-      function renderStep1() {
-        var box = document.getElementById('step1-options');
-        box.innerHTML = '';
-        var keys = Object.keys(BRANCHES);
-        for (var i = 0; i < keys.length; i++) {
-          (function(key) {
-            var b = BRANCHES[key];
-            var btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'opt-btn' + (state.branchKey === key ? ' is-selected' : '');
-            btn.innerHTML = '<span class="opt-badge">' + b.badge + '</span><span class="opt-label">' + b.label + '</span><span class="opt-desc">' + b.desc + '</span>';
-            btn.addEventListener('click', function() {
-              if (state.branchKey !== key) {
-                state.branchKey = key;
-                state.step2Key = null; state.step2Label = '';
-                state.step3Key = null; state.step3Label = '';
-              }
-              renderStep1();
-              renderStep2();
-              showStep(2);
-            });
-            box.appendChild(btn);
-          })(keys[i]);
-        }
-      }
-
-      function renderStep2() {
-        var b = BRANCHES[state.branchKey];
-        if (!b) return;
-        document.getElementById('step2-title').textContent = b.step2.title;
-        document.getElementById('step2-help').textContent = b.step2.help;
-        var box = document.getElementById('step2-options');
-        box.innerHTML = '';
-        for (var i = 0; i < b.step2.options.length; i++) {
-          (function(opt) {
-            var btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'opt-btn' + (state.step2Key === opt.key ? ' is-selected' : '');
-            btn.innerHTML = '<span class="opt-label">' + opt.label + '</span><span class="opt-desc">' + opt.desc + '</span>';
-            btn.addEventListener('click', function() {
-              state.step2Key = opt.key;
-              state.step2Label = opt.label;
-              renderStep2();
-              renderStep3();
-              showStep(3);
-            });
-            box.appendChild(btn);
-          })(b.step2.options[i]);
-        }
-      }
-
-      function renderStep3() {
-        var b = BRANCHES[state.branchKey];
-        if (!b) return;
-        document.getElementById('step3-title').textContent = b.step3.title;
-        document.getElementById('step3-help').textContent = b.step3.help;
-        var box = document.getElementById('step3-options');
-        box.innerHTML = '';
-        for (var i = 0; i < b.step3.options.length; i++) {
-          (function(opt) {
-            var btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'opt-btn' + (state.step3Key === opt.key ? ' is-selected' : '');
-            btn.innerHTML = '<span class="opt-label">' + opt.label + '</span><span class="opt-desc">' + opt.desc + '</span>';
-            btn.addEventListener('click', function() {
-              state.step3Key = opt.key;
-              state.step3Label = opt.label;
-              state.tier = opt.tier;
-              renderStep3();
-              renderSummary();
-              showStep(4);
-            });
-            box.appendChild(btn);
-          })(b.step3.options[i]);
-        }
-      }
-
-      function renderSummary() {
-        var b = BRANCHES[state.branchKey];
-        if (!b) return;
-        var pathStr = state.branchKey + ' > ' + state.step2Key + ' > ' + state.step3Key;
-        document.getElementById('summary-tier-kicker').textContent = 'Routed Track: ' + state.tier;
-        document.getElementById('summary-heading').textContent = b.summaryHeading;
-        document.getElementById('summary-note').textContent = b.summaryNote;
-        var ul = document.getElementById('summary-checklist');
-        ul.innerHTML = '';
-        for (var i = 0; i < b.checklist.length; i++) {
-          var li = document.createElement('li');
-          li.textContent = b.checklist[i];
-          ul.appendChild(li);
-        }
-        document.getElementById('inp-branch-path').value = pathStr;
-        document.getElementById('inp-lead-tier').value = state.tier;
-        document.getElementById('inp-branch-answers').value = JSON.stringify({
-          branch: b.label,
-          step2: state.step2Label,
-          step3: state.step3Label
-        });
-      }
-
-      var backBtns = document.querySelectorAll('[data-back]');
-      for (var i = 0; i < backBtns.length; i++) {
-        backBtns[i].addEventListener('click', function() {
-          var target = parseInt(this.getAttribute('data-back'), 10);
-          showStep(target);
-        });
-      }
-
-      var form = document.getElementById('owncrm-funnel-form');
-      var statusEl = document.getElementById('form-status');
-      var submitBtn = document.getElementById('submit-btn');
-
-      form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        statusEl.className = 'form-status';
-        statusEl.textContent = '';
-
-        var name = document.getElementById('f-name').value.trim();
-        var email = document.getElementById('f-email').value.trim();
-        var phone = document.getElementById('f-phone').value.trim();
-        var city = document.getElementById('f-city').value.trim();
-        if (!name || !email || !phone || !city) {
-          statusEl.className = 'form-status is-err';
-          statusEl.textContent = 'Please complete your name, email, phone number, and location to submit.';
-          return;
-        }
-
-        var extraEl = document.getElementById('f-website');
-        var payload = {
-          brand: 'commercialbuildouts',
-          domain: 'commercialbuildouts.ca',
-          source: 'start-project-router',
-          funnel_slug: '/start/project-router/',
-          branch_path: document.getElementById('inp-branch-path').value,
-          lead_tier: document.getElementById('inp-lead-tier').value,
-          name: name,
-          email: email,
-          phone: phone,
-          city: city,
-          website: extraEl ? extraEl.value.trim() : '',
-          notes: (document.getElementById('f-notes').value.trim() + ' | Branch: ' + document.getElementById('inp-branch-path').value + ' | Tier: ' + document.getElementById('inp-lead-tier').value + ' | Answers: ' + document.getElementById('inp-branch-answers').value).trim(),
-          page_url: window.location.href
-        };
-
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Submitting...';
-
-        fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        })
-        .then(function(res) {
-          if (!res.ok) throw new Error('HTTP ' + res.status);
-          statusEl.className = 'form-status is-ok';
-          statusEl.textContent = 'Thank you, ' + name + '. Your ' + state.tier + ' inquiry has been routed to our Commercial Buildouts Canada team. Expect a direct follow-up within 1 business day.';
-          submitBtn.textContent = 'Submitted';
-        })
-        .catch(function() {
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Route My Commercial Project';
-          statusEl.className = 'form-status is-err';
-          statusEl.textContent = 'We could not send your request right now. Please check your connection and try again.';
-        });
+      document.querySelectorAll('[data-branch]').forEach(function(btn){ btn.addEventListener('click',function(){ renderBranch(btn.dataset.branch); showStep(2); }); });
+      document.querySelectorAll('.btn-back').forEach(function(btn){ btn.addEventListener('click',function(){ showStep(Number(btn.dataset.back)); }); });
+      document.getElementById('step2Next').addEventListener('click',function(){
+        var name=document.getElementById('leadName').value.trim(), phone=document.getElementById('leadPhone').value.trim(), err=document.getElementById('step2Err');
+        if(name.length<2 || phone.replace(/\D/g,'').length<10){ err.textContent='Please enter your name and a valid 10-digit Ontario phone number.'; return; }
+        err.textContent=''; if(typeof fbq==='function'){ try{ fbq('track','Contact'); }catch(e){} } showStep(3);
       });
-
-      renderStep1();
+      document.getElementById('rpfComboForm').addEventListener('submit',function(e){
+        e.preventDefault();
+        if(document.getElementById('hp_website_url').value || document.getElementById('hp_company_fax').value || (Date.now()-loadTs)<3000){ showStep(6); return; }
+        var city=document.getElementById('leadCity').value.trim(), err=document.getElementById('step5Err');
+        if(city.length<2){ err.textContent='Please enter your Ontario city or neighbourhood.'; return; }
+        err.textContent='';
+        fetch('https://owncrm-lead-ingest.saieashh.workers.dev/api/leads', {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({
+            brand:'commercialbuildouts', source:'cb-start-project-router', crm_tag:'cb-start-project-router',
+            branch_key:document.getElementById('branchKey').value,
+            name:document.getElementById('leadName').value.trim(),
+            phone:document.getElementById('leadPhone').value.trim(),
+            email:document.getElementById('leadEmail').value.trim(),
+            city:city, address:document.getElementById('leadAddress').value.trim(),
+            call_preference:document.getElementById('leadCallTime').value.trim(),
+            q1:document.getElementById('q1Val').value, q3:document.getElementById('q3Val').value, q4:document.getElementById('q4Val').value,
+            page_url:window.location.href
+          })
+        }).catch(function(){});
+        if(typeof fbq==='function'){ try{ fbq('track','Lead',{content_name:'cb-start-project-router'}); }catch(e){} }
+        showStep(6);
+      });
     })();
   </script>
-<script data-antispam-guard="v1">(function(){var t0=Date.now();document.addEventListener('submit',function(e){var f=e.target;if(!f||f.tagName!=='FORM')return;var hp1=f.querySelector('input[name="website_url"]');var hp2=f.querySelector('input[name="company_fax"]');var elapsed=Date.now()-t0;if((hp1&&hp1.value.trim()!=='')||(hp2&&hp2.value.trim()!=='')||elapsed<3000){e.preventDefault();e.stopImmediatePropagation();var msg=f.querySelector('[data-antispam-ack]');if(!msg){msg=document.createElement('p');msg.setAttribute('data-antispam-ack','1');msg.style.cssText='margin-top:0.75rem;font-size:0.9rem;color:#15803d;font-weight:600;';f.appendChild(msg);}msg.textContent='Thank you. Your inquiry has been received.';return false;}},true);})();</script>
 </body>
 </html>
