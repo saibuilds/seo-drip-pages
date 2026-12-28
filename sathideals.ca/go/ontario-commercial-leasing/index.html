@@ -355,7 +355,7 @@
         if (!earlySent) {
           earlySent = true;
           try {
-            fetch('https://owncrm-lead-ingest.saibuilds.workers.dev/api/leads', {
+            fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({
@@ -398,7 +398,7 @@
           call_preference: (fd.get('call_preference') || '').toString().trim()
         };
         if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch(ex){} }
-        fetch('https://owncrm-lead-ingest.saibuilds.workers.dev/api/leads', {
+        fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)

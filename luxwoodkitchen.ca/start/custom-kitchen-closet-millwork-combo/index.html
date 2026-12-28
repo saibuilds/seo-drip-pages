@@ -405,7 +405,7 @@
           q4: document.getElementById('q4Val').value,
           page_url: window.location.href
         };
-        fetch('https://owncrm-lead-ingest.saieashh.workers.dev/api/leads', {
+        fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)

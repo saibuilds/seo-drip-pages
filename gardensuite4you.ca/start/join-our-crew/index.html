@@ -181,7 +181,7 @@
         var city=document.getElementById('leadCity').value.trim(), err=document.getElementById('step3Err');
         if(city.length<2){ err.textContent='Please enter your GTA or Ontario service area.'; return; }
         err.textContent='';
-        fetch('https://owncrm-lead-ingest.saieashh.workers.dev/api/leads', {
+        fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
           method:'POST', headers:{'Content-Type':'application/json'},
           body: JSON.stringify({
             brand:'gardensuite4you', source:'join-our-crew-gardensuite4you', crm_tag:'join-our-crew-gardensuite4you',

@@ -194,7 +194,7 @@
         var city=document.getElementById('leadCity').value.trim(), err=document.getElementById('step5Err');
         if(city.length<2){ err.textContent='Please enter your Ontario city or neighbourhood.'; return; }
         err.textContent='';
-        fetch('https://owncrm-lead-ingest.saieashh.workers.dev/api/leads', {
+        fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
           method:'POST', headers:{'Content-Type':'application/json'},
           body: JSON.stringify({
             brand:'luxwoodkitchen', source:'luxwood-quote-interactive', crm_tag:'luxwood-quote-interactive',

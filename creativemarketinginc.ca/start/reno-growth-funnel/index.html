@@ -218,7 +218,7 @@
         var city=document.getElementById('leadCity').value.trim(), err=document.getElementById('step5Err');
         if(city.length<2){ err.textContent='Please enter your primary Ontario service territory.'; return; }
         err.textContent='';
-        fetch('https://owncrm-lead-ingest.saieashh.workers.dev/api/leads', {
+        fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
           method:'POST', headers:{'Content-Type':'application/json'},
           body: JSON.stringify({
             brand:'creativemarketing', source:'cm-start-reno-growth-funnel', crm_tag:'cm-start-reno-growth-funnel',
