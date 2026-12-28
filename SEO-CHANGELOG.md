@@ -175,3 +175,11 @@
   - `https://sathideals.ca/go/first-time-home-buyer-ontario/`
   - `https://sathideals.ca/go/private-second-mortgage-ontario/`
   - `https://sathideals.ca/go/pre-construction-assignment-deals/`
+
+## 2026-12-28 (09:46 ET — PC #2 Lease Window: MAR-242 + MAR-255 + 15-Site Conditional-Logic Q2 Combo Wave)
+- **31/31 Funnels Live 200 OK PASS (Klever Conditional Branching + RemodelFinderPro/FloorLaunch UI + Mandatory Q2 Name+Phone + Anti-Spam v1 + 81-pt GTA Geogrid on CreativeMarketing):**
+  - 3 Clean SathiDeals Business Funding `/start/*` (zero RTO bleed)
+  - 4 SathiDeals Conditional-Logic Combos
+  - 9 Priority-1 `MAR-242` Rebuilds + 1 `MAR-255` (`creativemarketinginc.ca/start/reno-growth-funnel/`)
+  - 14 Sister-Brand Conditional-Logic Combos across all 15/15 active domains
+  - Manifest synced (+22, total=1428).
