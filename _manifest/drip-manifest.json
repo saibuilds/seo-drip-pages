@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-29T22:14:49.018Z",
   "pages": [
     {
       "site": "cabinetspray.ca",
@@ -12152,8 +12152,16 @@
       "domain": "creativemarketinginc.ca",
       "slug": "start/sales-system",
       "addedAt": "2026-12-29"
+    },
+    {
+      "site": "sathideals.ca",
+      "path": "/start/save-your-declined-file/",
+      "url": "https://sathideals.ca/start/save-your-declined-file/",
+      "title": "Got a Bank Decline? Dont Close the File | SathiDeals.ca Deal Desk",
+      "description": "Turn declined Ontario and GTA mortgage files into closed rent-to-own deals and referral commissions with a 24-hour SathiDeals deal desk review.",
+      "lastmod": "2026-12-29"
     }
   ],
-  "total": 1482,
+  "total": 1483,
   "updatedAt": "2026-12-29T15:48:25.561Z"
 }
