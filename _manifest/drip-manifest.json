@@ -1,5 +1,5 @@
 {
-    "updated_at":  "2026-12-27",
+    "updated_at":  "2026-12-28",
     "pages":  [
                   {
                       "site":  "cabinetspray.ca",
@@ -11770,18 +11770,63 @@
                       "title":  "Join Our GTA Skilled-Trades Crew | GardenSuite4You",
                       "description":  "We supply booked GTA jobs—you focus on the work. Fast 3-tap skilled-trades \u0026amp; subcontractor crew onboarding across Toronto and the GTA.",
                       "lastmod":  "2026-12-28"
+                  },
+                  {
+                      "site":  "commercialfixtures.ca",
+                      "path":  "/start/commercial-millwork-trade/",
+                      "url":  "https://commercialfixtures.ca/start/commercial-millwork-trade/",
+                      "title":  "Commercial Millwork \u0026 Bulk Trade Supply Qualifier | CommercialFixtures.ca",
+                      "description":  "End-to-end commercial millwork, apartment multi-unit cabinetry, restaurant banquettes, office desks, and medical clinic casework across Toronto \u0026 the GTA.",
+                      "lastmod":  "2026-12-28"
+                  },
+                  {
+                      "site":  "commercialfixtures.ca",
+                      "path":  "/guides/apartment-multi-unit-kitchen-door-millwork-gta/",
+                      "url":  "https://commercialfixtures.ca/guides/apartment-multi-unit-kitchen-door-millwork-gta/",
+                      "title":  "Apartment \u0026 Multi-Unit Kitchen + Door Millwork Packages in Toronto \u0026 GTA | CommercialFixtures.ca",
+                      "description":  "Turnkey multi-unit apartment kitchen cabinetry, interior doors, and lobby millwork packages engineered for GTA developers and general contractors.",
+                      "lastmod":  "2026-12-28"
+                  },
+                  {
+                      "site":  "commercialfixtures.ca",
+                      "path":  "/guides/restaurant-banquette-bar-millwork-toronto-gta/",
+                      "url":  "https://commercialfixtures.ca/guides/restaurant-banquette-bar-millwork-toronto-gta/",
+                      "title":  "Restaurant Banquette, Bar \u0026 Service Counter Millwork in Toronto \u0026 GTA | CommercialFixtures.ca",
+                      "description":  "Custom commercial restaurant millwork including banquettes, bar fronts, back-bars, host stands, and feature wood walls built for GTA hospitality openings.",
+                      "lastmod":  "2026-12-28"
+                  },
+                  {
+                      "site":  "commercialfixtures.ca",
+                      "path":  "/guides/office-reception-breakroom-cabinetry-gta/",
+                      "url":  "https://commercialfixtures.ca/guides/office-reception-breakroom-cabinetry-gta/",
+                      "title":  "Office Cabinetry, Reception Desks \u0026 Breakroom Millwork in GTA | CommercialFixtures.ca",
+                      "description":  "Architectural office cabinetry, custom reception desks, breakroom kitchens, and boardroom storage engineered for corporate spaces across Toronto \u0026 the GTA.",
+                      "lastmod":  "2026-12-28"
+                  },
+                  {
+                      "site":  "commercialbuildouts.ca",
+                      "path":  "/start/commercial-millwork-buildout/",
+                      "url":  "https://commercialbuildouts.ca/start/commercial-millwork-buildout/",
+                      "title":  "Turnkey Commercial Millwork \u0026 Interior Buildout Qualifier | CommercialBuildouts.ca",
+                      "description":  "Single-source commercial buildouts and architectural millwork for GTA apartments, restaurants, offices, and medical/dental clinics.",
+                      "lastmod":  "2026-12-28"
+                  },
+                  {
+                      "site":  "commercialbuildouts.ca",
+                      "path":  "/guides/medical-dental-clinic-casework-millwork-gta/",
+                      "url":  "https://commercialbuildouts.ca/guides/medical-dental-clinic-casework-millwork-gta/",
+                      "title":  "Medical \u0026 Dental Clinic Casework \u0026 Hygienic Millwork in Toronto \u0026 GTA | CommercialBuildouts.ca",
+                      "description":  "Hygienic laminate and solid-surface clinic casework, sterilization centres, operatory cabinetry, and reception stations built for GTA medical and dental practices.",
+                      "lastmod":  "2026-12-28"
+                  },
+                  {
+                      "site":  "commercialbuildouts.ca",
+                      "path":  "/guides/turnkey-commercial-millwork-shop-drawings-gta/",
+                      "url":  "https://commercialbuildouts.ca/guides/turnkey-commercial-millwork-shop-drawings-gta/",
+                      "title":  "Turnkey Commercial Millwork \u0026 CAD Shop Drawings Workflow in GTA | CommercialBuildouts.ca",
+                      "description":  "How our single-roof CAD shop drawings, in-house CNC fabrication, and GTA installation workflow eliminates delays on commercial renovations and multi-unit builds.",
+                      "lastmod":  "2026-12-28"
                   }
               ],
-    "total":  1435,
-    "commercialfixtures.ca":  [
-                                  "https://commercialfixtures.ca/start/commercial-millwork-trade/",
-                                  "https://commercialfixtures.ca/guides/apartment-multi-unit-kitchen-door-millwork-gta/",
-                                  "https://commercialfixtures.ca/guides/restaurant-banquette-bar-millwork-toronto-gta/",
-                                  "https://commercialfixtures.ca/guides/office-reception-breakroom-cabinetry-gta/"
-                              ],
-    "commercialbuildouts.ca":  [
-                                   "https://commercialbuildouts.ca/start/commercial-millwork-buildout/",
-                                   "https://commercialbuildouts.ca/guides/medical-dental-clinic-casework-millwork-gta/",
-                                   "https://commercialbuildouts.ca/guides/turnkey-commercial-millwork-shop-drawings-gta/"
-                               ]
+    "total":  1442
 }
