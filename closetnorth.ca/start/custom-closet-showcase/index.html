@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Custom Closet & Walk-In Showcase | ClosetNorth</title>
+  <meta name="description" content="Drag to compare wire-shelf clutter against custom built-in walk-in closets, LED lighting, and soft-close millwork by ClosetNorth." />
+  <link rel="canonical" href="https://closetnorth.ca/start/custom-closet-showcase/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5Z466JKB');</script>
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2456916581456752');fbq('track','PageView');</script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2456916581456752&ev=PageView&noscript=1" alt="" /></noscript>
+  <style>
+    :root {
+      --bg:#F7F5F2; --surface:#FFFFFF; --ink:#1C1917; --muted:#57534E;
+      --border:#E7E2DA; --accent:#8C6A4A; --accent-dark:#6E5136; --soft:#F3ECE4;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html, body { max-width:100%; overflow-x:hidden; }
+    body { font-family:'Plus Jakarta Sans',system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; -webkit-font-smoothing:antialiased; }
+    .hdr { background:#FFFFFF; border-bottom:1px solid var(--border); position:sticky; top:0; z-index:40; }
+    .hdr-in { max-width:1160px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand { display:flex; align-items:center; gap:10px; min-width:0; }
+    .brand img { height:40px; width:auto; display:block; max-width:180px; }
+    .brand-txt { font-family:'Cormorant Garamond',serif; font-size:1.3rem; font-weight:700; color:var(--ink); white-space:nowrap; }
+    .hdr-right { display:flex; align-items:center; gap:12px; }
+    .hdr-phone { color:var(--muted); text-decoration:none; font-size:.86rem; font-weight:700; }
+    @media(max-width:640px){ .hdr-phone { display:none; } }
+    .btn-pill { background:var(--ink); color:#fff; border:none; padding:10px 18px; border-radius:999px; font-size:.84rem; font-weight:700; cursor:pointer; white-space:nowrap; }
+    .btn-pill:hover { background:var(--accent-dark); }
+    .wrap { max-width:1160px; margin:0 auto; padding:0 20px; }
+    .hero { padding:42px 0 36px; text-align:center; max-width:820px; margin:0 auto; }
+    .eyebrow { display:inline-block; font-size:.74rem; font-weight:800; text-transform:uppercase; letter-spacing:.12em; color:var(--accent); background:var(--soft); padding:6px 14px; border-radius:999px; margin-bottom:14px; }
+    h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(2.1rem,4.8vw,3.5rem); line-height:1.06; font-weight:700; margin-bottom:14px; }
+    .hero p { color:var(--muted); font-size:1.02rem; max-width:640px; margin:0 auto 24px; }
+    /* Interactive Before/After Drag Slider */
+    .ba-stage { position:relative; border-radius:22px; overflow:hidden; border:1px solid var(--border); box-shadow:0 22px 54px rgba(15,23,42,.09); background:#111; aspect-ratio:16/9; user-select:none; touch-action:pan-y; }
+    .ba-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; pointer-events:none; }
+    .ba-before-wrap { position:absolute; inset:0; width:50%; overflow:hidden; }
+    .ba-before-wrap img { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; filter:saturate(0.45) brightness(0.84) contrast(0.92); }
+    .ba-line { position:absolute; top:0; bottom:0; left:50%; width:3px; background:#FFFFFF; box-shadow:0 0 12px rgba(0,0,0,.45); transform:translateX(-50%); pointer-events:none; }
+    .ba-knob { position:absolute; top:50%; left:50%; width:46px; height:46px; border-radius:999px; background:#FFFFFF; color:var(--ink); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1rem; box-shadow:0 6px 22px rgba(0,0,0,.35); transform:translate(-50%,-50%); pointer-events:none; border:2px solid var(--accent); }
+    .ba-range { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; z-index:10; margin:0; }
+    .ba-tag { position:absolute; top:14px; padding:6px 12px; border-radius:999px; font-size:.72rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; background:rgba(15,23,42,.78); color:#fff; backdrop-filter:blur(6px); z-index:5; pointer-events:none; }
+    .ba-tag.left { left:14px; }
+    .ba-tag.right { right:14px; background:var(--accent); }
+    .ba-hint { text-align:center; font-size:.82rem; color:var(--muted); margin-top:10px; font-weight:600; }
+    /* Floating Spec Hotspots */
+    .hotspots-bar { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:18px; }
+    @media(max-width:740px){ .hotspots-bar { grid-template-columns:1fr; } }
+    .hs-btn { text-align:left; background:#fff; border:1.5px solid var(--border); border-radius:14px; padding:14px 16px; cursor:pointer; transition:all .16s ease; }
+    .hs-btn:hover, .hs-btn.active { border-color:var(--accent); background:var(--soft); }
+    .hs-btn strong { display:block; font-size:.9rem; margin-bottom:3px; color:var(--ink); }
+    .hs-btn span { display:block; font-size:.8rem; color:var(--muted); }
+    /* Scroll-Story Chapters */
+    .chapters { padding:54px 0 36px; display:grid; gap:26px; }
+    .chap { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; background:#fff; border:1px solid var(--border); border-radius:20px; padding:24px; }
+    .chap.rev .chap-media { order:2; }
+    @media(max-width:820px){ .chap { grid-template-columns:1fr; padding:18px; } .chap.rev .chap-media { order:0; } }
+    .chap-media img { width:100%; border-radius:14px; aspect-ratio:16/10; object-fit:cover; display:block; }
+    .chap-num { font-size:.74rem; font-weight:800; color:var(--accent); text-transform:uppercase; letter-spacing:.1em; margin-bottom:8px; }
+    .chap h2 { font-family:'Cormorant Garamond',serif; font-size:clamp(1.55rem,2.8vw,2.1rem); line-height:1.15; margin-bottom:10px; }
+    .chap p { color:var(--muted); font-size:.94rem; }
+    /* 60-Second Quote Matcher */
+    .matcher-sec { padding:24px 0 60px; }
+    .matcher-card { max-width:680px; margin:0 auto; background:var(--surface); border:1px solid var(--border); border-radius:22px; padding:28px; box-shadow:0 20px 48px rgba(15,23,42,.07); }
+    .prog-wrap { margin-bottom:18px; }
+    .prog-meta { display:flex; justify-content:space-between; font-size:.74rem; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); margin-bottom:7px; }
+    .prog-track { height:7px; background:var(--soft); border-radius:999px; overflow:hidden; }
+    .prog-fill { height:100%; width:25%; background:var(--accent); border-radius:999px; transition:width .25s ease; }
+    .q-step { display:none; }
+    .q-step.active { display:block; }
+    .q-title { font-family:'Cormorant Garamond',serif; font-size:1.65rem; font-weight:700; margin-bottom:6px; }
+    .q-why { font-size:.85rem; color:var(--muted); margin-bottom:16px; }
+    .opt-list { display:grid; gap:10px; }
+    .opt-grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    @media(max-width:500px){ .opt-grid-2 { grid-template-columns:1fr; } }
+    .opt-btn { width:100%; text-align:left; padding:14px 16px; border:1.5px solid var(--border); border-radius:12px; background:#fff; font-size:.93rem; font-weight:600; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between; }
+    .opt-btn:hover, .opt-btn.selected { border-color:var(--accent); background:var(--soft); }
+    .back-link { margin-top:14px; background:none; border:none; color:var(--muted); font-size:.84rem; font-weight:600; cursor:pointer; }
+    .field { margin-bottom:13px; }
+    .field label { display:block; font-size:.82rem; font-weight:700; margin-bottom:5px; }
+    .field input { width:100%; padding:12px 14px; border:1.5px solid var(--border); border-radius:10px; font-family:inherit; font-size:.95rem; }
+    .time-toggle { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .time-btn { padding:11px; border:1.5px solid var(--border); border-radius:10px; background:#fff; font-weight:700; cursor:pointer; }
+    .time-btn.active { border-color:var(--accent); background:var(--ink); color:#fff; }
+    .submit-btn { width:100%; padding:15px; border:none; border-radius:12px; background:var(--ink); color:#fff; font-size:.98rem; font-weight:700; cursor:pointer; margin-top:6px; }
+    .submit-btn:hover { background:var(--accent-dark); }
+    .err { display:none; color:#B91C1C; background:#FEF2F2; border:1px solid #FECACA; padding:10px 12px; border-radius:10px; font-size:.85rem; margin-bottom:12px; }
+    .hp { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
+    .success { display:none; }
+    .success h3 { font-family:'Cormorant Garamond',serif; font-size:1.75rem; margin-bottom:8px; }
+    .success ul { margin:12px 0 0 18px; color:var(--muted); font-size:.9rem; }
+    footer { max-width:1160px; margin:0 auto; padding:24px 20px 40px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
+    footer a { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5Z466JKB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <header class="hdr">
+    <div class="hdr-in">
+      <div class="brand">
+        <img src="/assets/closetnorth-logo.webp" alt="ClosetNorth" height="40" />
+        
+      </div>
+      <div class="hdr-right">
+        
+        <button type="button" class="btn-pill" id="scrollMatcherBtn">Start 60-Sec Matcher</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">Interactive Walk-In Closet Showcase</span>
+      <h1>Turn Wire-Shelf Clutter Into a Calm, Boutique-Style Custom Walk-In Closet</h1>
+      <p>Slide to inspect how floor-to-ceiling towers, soft-close drawers, and integrated warm LEDs transform everyday mornings — then match your space in 60 seconds.</p>
+
+      <div class="ba-stage" id="baStage">
+        <img class="ba-img" src="/assets/studio/type-walkin-island.webp" alt="After: Custom ClosetNorth" loading="eager" />
+        <div class="ba-before-wrap" id="baBeforeWrap">
+          <img id="baBeforeImg" src="/assets/studio/type-fullback-builtin.webp" alt="Before: Basic Shelving" loading="eager" />
+        </div>
+        <span class="ba-tag left">Before: Basic Shelving</span>
+        <span class="ba-tag right">After: Custom ClosetNorth</span>
+        <div class="ba-line" id="baLine"></div>
+        <div class="ba-knob" id="baKnob" aria-hidden="true">&#8644;</div>
+        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag to compare before and after" />
+      </div>
+      <div class="ba-hint">&#8592; Drag slider left or right to compare Before &amp; After &#8594;</div>
+
+      <div class="hotspots-bar">
+        <button type="button" class="hs-btn active" data-hs="25"><strong>01 · Floor-to-Ceiling Towers</strong><span>Zero wasted vertical space with double hanging and adjustable shelving.</span></button>
+        <button type="button" class="hs-btn" data-hs="55"><strong>02 · Soft-Close Drawers & Island</strong><span>Velvet-lined jewellery trays, concealed hampers, and quartz island tops.</span></button>
+        <button type="button" class="hs-btn" data-hs="80"><strong>03 · Integrated Warm LEDs</strong><span>Recessed vertical channel lighting that makes every shelf easy to see.</span></button>
+      </div>
+    </section>
+
+    <section class="chapters">
+      <article class="chap">
+        <div class="chap-media"><img src="/assets/studio/type-walkin-island.webp" alt="Custom Walk-In Closet with Island" loading="lazy" /></div>
+        <div>
+          <div class="chap-num">Chapter 01</div>
+          <h2>Custom Walk-In Closets &amp; Dressing Islands</h2>
+          <p>Replace sagging wire racks with precision-cut millwork towers, dedicated shoe walls, and central drawer islands tailored to your wardrobe.</p>
+        </div>
+      </article>
+      <article class="chap rev">
+        <div class="chap-media"><img src="/assets/studio/type-mudroom-lockers.webp" alt="Mudroom Lockers and Built-In Bench" loading="lazy" /></div>
+        <div>
+          <div class="chap-num">Chapter 02</div>
+          <h2>Mudrooms, Pantries &amp; Concealed Storage</h2>
+          <p>Carry the same clean built-in look into your entryway mudroom, walk-in pantry, and laundry cabinetry.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="matcher-sec" id="matcherSec">
+      <div class="matcher-card">
+        <div class="prog-wrap">
+          <div class="prog-meta"><span id="progLabel">Step 1 of 4</span><span id="progPct">25%</span></div>
+          <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+        </div>
+
+        <form id="funnelForm" data-antispam-guard novalidate>
+          <input class="hp" type="text" id="company_website_hp" name="company_website" tabindex="-1" autocomplete="off" />
+
+          <div class="q-step active" data-step="1">
+            <h2 class="q-title">Which space are you upgrading?</h2>
+            <p class="q-why">Why we ask: helps prepare the right storage layout and hardware samples.</p>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-key="scope" data-choice="Primary Walk-In Closet">Primary Walk-In Closet <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="scope" data-choice="Reach-In Bedroom Closet(s)">Reach-In Bedroom Closet(s) <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="scope" data-choice="Mudroom Lockers or Walk-In Pantry">Mudroom Lockers or Walk-In Pantry <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="scope" data-choice="Multiple Closets Throughout the Home">Multiple Closets Throughout the Home <span>&rarr;</span></button>
+            </div>
+          </div>
+
+          <div class="q-step" data-step="2">
+            <h2 class="q-title">When would you like installation completed?</h2>
+            <p class="q-why">Why we ask: aligns laser measurement and shop cutting schedules.</p>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-key="timeline" data-choice="As soon as possible">As soon as possible <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="timeline" data-choice="Within 1 to 3 months">Within 1 to 3 months <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="timeline" data-choice="Later this year">Later this year <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="timeline" data-choice="Planning ahead">Planning ahead <span>&rarr;</span></button>
+            </div>
+            <button type="button" class="back-link" data-back>&larr; Previous step</button>
+          </div>
+
+          <div class="q-step" data-step="3">
+            <h2 class="q-title">Which city is your home located in?</h2>
+            <p class="q-why">Why we ask: confirms measurement and project scheduling in your area.</p>
+            <div class="opt-grid-2">
+              <button type="button" class="opt-btn" data-key="city" data-choice="Toronto">Toronto <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="city" data-choice="Scarborough">Scarborough <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="city" data-choice="Markham">Markham <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="city" data-choice="Richmond Hill">Richmond Hill <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="city" data-choice="Vaughan">Vaughan <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="city" data-choice="Mississauga">Mississauga <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="city" data-choice="Pickering / Ajax">Pickering / Ajax <span>&rarr;</span></button>
+              <button type="button" class="opt-btn" data-key="city" data-choice="Another nearby city">Another city <span>&rarr;</span></button>
+            </div>
+            <button type="button" class="back-link" data-back>&larr; Previous step</button>
+          </div>
+
+          <div class="q-step" data-step="4">
+            <h2 class="q-title">Where should ClosetNorth reach you?</h2>
+            <p class="q-why">Final step. Your contact details stay private with our team.</p>
+            <div id="formErr" class="err" role="alert"></div>
+            <div class="field"><label for="leadName">Full Name *</label><input id="leadName" name="name" type="text" required autocomplete="name" placeholder="Your full name" /></div>
+            <div class="field"><label for="leadPhone">Phone Number *</label><input id="leadPhone" name="phone" type="tel" required autocomplete="tel" placeholder="Your phone number" /></div>
+            <div class="field"><label for="leadEmail">Email Address</label><input id="leadEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" /></div>
+            <div class="field">
+              <label>Preferred Call Window</label>
+              <div class="time-toggle">
+                <button type="button" class="time-btn active" data-time="Morning" aria-pressed="true">Morning</button>
+                <button type="button" class="time-btn" data-time="Afternoon" aria-pressed="false">Afternoon</button>
+              </div>
+            </div>
+            <button type="submit" id="submitBtn" class="submit-btn">Match My Closet Layout</button>
+            <button type="button" class="back-link" data-back>&larr; Previous step</button>
+          </div>
+        </form>
+
+        <div id="successBox" class="success" role="status">
+          <h3>Your closet showcase selections are in.</h3>
+          <p style="color:var(--muted);font-size:.93rem;">The ClosetNorth team will reach out during your preferred window to review measurements and layout options.</p>
+          <ul id="answerSummary"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 ClosetNorth</span>
+    <span><a href="https://closetnorth.ca/privacy-policy/">Privacy Policy</a></span>
+  </footer>
+
+<script>
+(function(){
+  // Interactive Before/After Drag Slider
+  const stage = document.getElementById('baStage');
+  const range = document.getElementById('baRange');
+  const wrap = document.getElementById('baBeforeWrap');
+  const bImg = document.getElementById('baBeforeImg');
+  const line = document.getElementById('baLine');
+  const knob = document.getElementById('baKnob');
+  function syncBeforeWidth() {
+    if (stage && bImg) bImg.style.width = stage.clientWidth + 'px';
+  }
+  function setSlider(pct) {
+    const v = Math.max(5, Math.min(95, Number(pct)));
+    wrap.style.width = v + '%';
+    line.style.left = v + '%';
+    knob.style.left = v + '%';
+    if (range) range.value = String(v);
+  }
+  window.addEventListener('resize', syncBeforeWidth);
+  syncBeforeWidth();
+  if (range) range.addEventListener('input', e => setSlider(e.target.value));
+  document.querySelectorAll('[data-hs]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-hs]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      setSlider(btn.dataset.hs);
+    });
+  });
+  document.getElementById('scrollMatcherBtn').addEventListener('click', () => {
+    document.getElementById('matcherSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // 60-Second Quote Matcher
+  const INTAKE_URL = "https://portfolio-lead-intake.saieashh.workers.dev/api/lead";
+  const qs = new URLSearchParams(window.location.search);
+  const attrib = { utm_source: qs.get('utm_source')||'', utm_medium: qs.get('utm_medium')||'', utm_campaign: qs.get('utm_campaign')||'', fbclid: qs.get('fbclid')||'' };
+  const steps = Array.from(document.querySelectorAll('.q-step'));
+  const answers = {}; let cur = 0, busy = false, fired = false, callTime = 'Morning';
+  const show = i => {
+    cur = Math.max(0, Math.min(i, steps.length - 1));
+    steps.forEach((s, idx) => s.classList.toggle('active', idx === cur));
+    const pct = Math.round(((cur + 1) / steps.length) * 100);
+    document.getElementById('progFill').style.width = pct + '%';
+    document.getElementById('progLabel').textContent = 'Step ' + (cur + 1) + ' of ' + steps.length;
+    document.getElementById('progPct').textContent = pct + '%';
+  };
+  document.querySelectorAll('[data-choice]').forEach(b => b.addEventListener('click', () => {
+    answers[b.dataset.key] = b.dataset.choice;
+    b.closest('.q-step').querySelectorAll('[data-choice]').forEach(x => x.classList.remove('selected'));
+    b.classList.add('selected');
+    setTimeout(() => show(cur + 1), 150);
+  }));
+  document.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click', () => show(cur - 1)));
+  document.querySelectorAll('.time-btn').forEach(b => b.addEventListener('click', () => {
+    callTime = b.dataset.time || 'Morning';
+    document.querySelectorAll('.time-btn').forEach(x => { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  }));
+  document.getElementById('funnelForm').addEventListener('submit', async e => {
+    e.preventDefault(); if (busy) return;
+    const err = document.getElementById('formErr'); err.style.display = 'none';
+    if ((document.getElementById('company_website_hp').value || '').trim()) return;
+    const name = document.getElementById('leadName').value.trim();
+    const phone = document.getElementById('leadPhone').value.trim();
+    const email = document.getElementById('leadEmail').value.trim();
+    if (!name || phone.replace(/\D/g,'').length < 10) { err.textContent = 'Please enter your name and a valid 10-digit phone number.'; err.style.display = 'block'; return; }
+    busy = true; const btn = document.getElementById('submitBtn'); const orig = btn.textContent; btn.disabled = true; btn.textContent = 'Sending...';
+    const att = 'att_' + Date.now() + '_' + Math.random().toString(36).slice(2,7);
+    try {
+      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"closetnorth.ca", brand:"ClosetNorth", city: answers.city || 'Toronto', project_type: "Custom Closet & Walk-In Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "custom-closet-showcase", ticket: "MAR-427", preferred_call_time: callTime }) }) });
+      const d = await r.json().catch(() => ({}));
+      const id = d.id || d.lead_id || d.leadId || '';
+      if (!r.ok || d.ignored || !String(id).startsWith('ld_')) throw new Error(d.error || 'Could not confirm submission.');
+      if (!fired && typeof window.fbq === 'function') { fired = true; window.fbq('track', 'Lead', { content_name: "custom-closet-showcase" }, { eventID: att }); }
+      document.getElementById('answerSummary').innerHTML = Object.entries(answers).map(([k,v]) => '<li><strong>' + k.replace(/_/g,' ') + ':</strong> ' + String(v).replace(/</g,'&lt;') + '</li>').join('') + '<li><strong>Preferred call window:</strong> ' + callTime + '</li>';
+      document.getElementById('funnelForm').style.display = 'none';
+      document.querySelector('.prog-wrap').style.display = 'none';
+      document.getElementById('successBox').style.display = 'block';
+    } catch (ex) { err.textContent = ex.message; err.style.display = 'block'; busy = false; btn.disabled = false; btn.textContent = orig; }
+  });
+  show(0);
+})();
+</script>
+</body>
+</html>

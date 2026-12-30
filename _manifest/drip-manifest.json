@@ -13880,9 +13880,41 @@
       "published": "2026-12-30",
       "ticket": "MAR-418",
       "type": "standalone-funnel"
+    },
+    {
+      "domain": "djcustomreno.ca",
+      "path": "/start/custom-kitchen-showcase/",
+      "url": "https://djcustomreno.ca/start/custom-kitchen-showcase/",
+      "published": "2026-12-30",
+      "ticket": "MAR-427",
+      "type": "before-after-showcase-funnel"
+    },
+    {
+      "domain": "closetnorth.ca",
+      "path": "/start/custom-closet-showcase/",
+      "url": "https://closetnorth.ca/start/custom-closet-showcase/",
+      "published": "2026-12-30",
+      "ticket": "MAR-427",
+      "type": "before-after-showcase-funnel"
+    },
+    {
+      "domain": "cabinetspray.ca",
+      "path": "/start/before-after-cabinet-showcase/",
+      "url": "https://cabinetspray.ca/start/before-after-cabinet-showcase/",
+      "published": "2026-12-30",
+      "ticket": "MAR-431",
+      "type": "before-after-showcase-funnel"
+    },
+    {
+      "domain": "refinishdepot.ca",
+      "path": "/start/before-after-refinishing-showcase/",
+      "url": "https://refinishdepot.ca/start/before-after-refinishing-showcase/",
+      "published": "2026-12-30",
+      "ticket": "MAR-431",
+      "type": "before-after-showcase-funnel"
     }
   ],
-  "total": 1535,
+  "total": 1539,
   "updatedAt": "2026-12-30T16:30:57.856Z",
-  "updated": "2026-12-30T18:45:08.927Z"
+  "updated": "2026-12-30T19:30:02.177Z"
 }
