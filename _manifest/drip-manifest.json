@@ -13928,9 +13928,25 @@
       "published": "2026-12-30",
       "ticket": "MAR-435",
       "type": "before-after-showcase-funnel"
+    },
+    {
+      "domain": "torontobuildingsupply.ca",
+      "path": "/start/showroom-material-showcase/",
+      "url": "https://torontobuildingsupply.ca/start/showroom-material-showcase/",
+      "ticket": "MAR-445",
+      "type": "material-flask-showcase",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "domain": "closetdepot.ca",
+      "path": "/start/closet-system-showcase/",
+      "url": "https://closetdepot.ca/start/closet-system-showcase/",
+      "ticket": "MAR-445",
+      "type": "material-flask-showcase",
+      "addedAt": "2026-12-30"
     }
   ],
-  "total": 1541,
-  "updatedAt": "2026-12-30T16:30:57.856Z",
+  "total": 1543,
+  "updatedAt": "2026-12-30T21:04:10.525Z",
   "updated": "2026-12-30T20:01:11.824Z"
 }
