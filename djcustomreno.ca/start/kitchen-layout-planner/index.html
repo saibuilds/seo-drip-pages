@@ -1,181 +1,192 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-CA">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2027 Kitchen Layout &amp; Millwork Planner | DJ Custom Renovations</title>
-  <meta name="description" content="Plan your 2027 kitchen layout, custom cabinetry tier, countertops, and start window with DJ Custom Renovations in Scarborough and Toronto." />
-  <link rel="canonical" href="https://djcustomreno.ca/start/kitchen-layout-planner/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2027 Custom Kitchen Layout Planner | DJ Custom Reno</title>
+  <meta name="description" content="Choose your 2027 kitchen layout visually — Island, L-Shape, U-Shape, or Galley — with DJ Custom Reno in Scarborough &amp; Ontario.">
+  <link rel="canonical" href="https://djcustomreno.ca/start/kitchen-layout-planner/">
   <style>
-    :root { --bg:#fafaf9; --surface:#ffffff; --ink:#1c1917; --muted:#57534e; --border:#d6d3d1; --accent:#b45309; --primary:#1c1917; }
-    *, *::before, *::after { box-sizing:border-box; }
-    body { margin:0; font-family:"Inter","Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased; }
-    .wrap { max-width:680px; margin:0 auto; padding:1.5rem 1.15rem 3.5rem; }
-    .hdr { display:flex; justify-content:space-between; align-items:center; padding-bottom:1.15rem; border-bottom:1px solid var(--border); margin-bottom:2rem; gap:.75rem; flex-wrap:wrap; }
-    .brand { display:inline-flex; align-items:center; gap:.65rem; text-decoration:none; color:var(--ink); font-weight:800; font-size:.98rem; }
-    .brand img { height:34px; width:34px; border-radius:7px; display:block; }
-    .eyebrow { display:inline-block; font-size:.73rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:.6rem; }
-    h1 { font-family:Georgia,"Iowan Old Style",serif; font-weight:400; font-size:clamp(1.9rem,4.7vw,2.75rem); line-height:1.08; letter-spacing:-.025em; margin:0 0 .8rem; }
-    .sub { font-size:1rem; color:var(--muted); margin:0 0 1.65rem; max-width:54ch; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:clamp(1.35rem,3vw,2rem); box-shadow:0 14px 32px -22px rgba(28,25,23,.22); }
-    .prog { height:5px; background:#e7e5e4; border-radius:999px; overflow:hidden; margin-bottom:1.15rem; }
-    .prog-fill { height:100%; width:20%; background:var(--accent); transition:width .22s ease; }
-    .step-lbl { font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:.35rem; }
-    .q-title { font-family:Georgia,serif; font-weight:400; font-size:1.38rem; margin:0 0 1.1rem; }
-    .opts { display:grid; gap:.6rem; }
-    .opt { width:100%; text-align:left; padding:.9rem 1.05rem; border-radius:9px; border:1.5px solid var(--border); background:#fafaf9; color:var(--ink); font-family:inherit; font-size:.94rem; font-weight:600; cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
-    .opt:hover, .opt:focus-visible { border-color:var(--accent); background:#fff; outline:none; }
-    .diag-box { background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:.9rem 1rem; margin-bottom:1rem; font-size:.86rem; color:#78350f; }
-    .field { margin-bottom:.85rem; }
-    .field label { display:block; font-size:.8rem; font-weight:700; margin-bottom:.28rem; }
-    .field input { width:100%; padding:.8rem .9rem; border-radius:8px; border:1px solid #d6d3d1; font-size:.94rem; font-family:inherit; }
-    .cb-row { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin-bottom:1rem; }
-    .cb-btn { padding:.75rem; border-radius:8px; border:1.5px solid var(--border); background:#fafaf9; font-family:inherit; font-weight:700; font-size:.88rem; cursor:pointer; color:var(--ink); }
-    .cb-btn[aria-pressed="true"] { border-color:var(--primary); background:var(--primary); color:#fff; }
-    .submit-btn { width:100%; padding:.95rem; border:0; border-radius:8px; background:var(--primary); color:#fff; font-weight:700; font-size:.96rem; cursor:pointer; }
-    .back { margin-top:.85rem; background:none; border:0; color:var(--muted); font-size:.82rem; font-weight:600; cursor:pointer; padding:0; }
-    .hp { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
-    .status { font-size:.82rem; color:var(--muted); margin:.85rem 0 0; text-align:center; }
-    .foot { margin-top:2rem; font-size:.78rem; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; }
+    :root{--bg:#fbfaf7;--card:#ffffff;--ink:#1c1917;--muted:#57534e;--bronze:#9a6b3e;--line:#e7e5e4}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.5}
+    .hdr{background:#fff;border-bottom:1px solid var(--line);padding:12px 22px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+    .brand img{width:44px;height:44px;border-radius:10px;display:block;object-fit:contain}
+    .brand strong{display:block;font-size:17px;line-height:1.1}
+    .brand span{font-size:12px;color:var(--muted)}
+    .call-chip{font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:7px 14px;border-radius:999px;background:var(--bg)}
+    .wrap{max-width:1000px;margin:24px auto 60px;padding:0 18px}
+    .top-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:center;margin-bottom:22px}
+    .top-grid h1{font-family:Georgia,serif;font-size:clamp(26px,3.6vw,40px);line-height:1.14;margin:0 0 8px}
+    .top-grid p{color:var(--muted);margin:0;font-size:15px}
+    .ba-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .ba-item{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3}
+    .ba-item img{width:100%;height:100%;object-fit:cover;display:block}
+    .ba-item span{position:absolute;bottom:6px;left:6px;background:rgba(28,25,23,.82);color:#fff;font-size:10px;font-weight:700;padding:3px 8px;border-radius:999px;text-transform:uppercase}
+    .shell{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 16px 40px rgba(28,25,23,.06)}
+    .prog{height:6px;background:#f0ece6;border-radius:999px;overflow:hidden;margin-bottom:16px}
+    #progFill{height:100%;width:20%;background:var(--bronze);transition:width .25s ease}
+    .step-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    #stepTxt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--bronze)}
+    #backBtn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer;display:none}
+    #qTitle{font-family:Georgia,serif;font-size:clamp(22px,3vw,30px);margin:4px 0 6px}
+    #qSub{color:var(--muted);font-size:14px;margin:0 0 18px}
+    .visual-grid,.option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .visual-card,.opt-btn{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;padding:0;text-align:left;cursor:pointer;transition:all .16s ease;color:var(--ink);font:inherit}
+    .visual-card:hover,.opt-btn:hover{border-color:var(--bronze);transform:translateY(-2px);box-shadow:0 12px 24px rgba(154,107,62,.14)}
+    .visual-card.selected,.opt-btn.selected{border-color:var(--bronze);background:#fdfaf5}
+    .card-media{position:relative;aspect-ratio:16/10;background:#f0ece6;overflow:hidden}
+    .card-media img{width:100%;height:100%;object-fit:cover;display:block}
+    .media-tag{position:absolute;top:10px;left:10px;background:rgba(28,25,23,.85);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px}
+    .card-body{padding:14px 16px}
+    .card-title{font-weight:700;font-size:15px;margin-bottom:3px}
+    .card-desc{font-size:13px;color:var(--muted)}
+    .chip-rail{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+    .chip{font-size:12px;background:#f5efe6;color:#6c4724;padding:5px 11px;border-radius:999px;font-weight:600}
+    .chip.muted{background:#f5f5f4;color:var(--muted);font-weight:500}
+    .summary-panel{background:#faf6f0;border:1px solid #e6d8c5;border-radius:12px;padding:12px 14px;font-size:13px;margin-bottom:16px}
+    .lead-form{display:grid;gap:12px;max-width:480px}
+    .field label{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+    .field input{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;font:inherit}
+    .cb-lbl{font-size:13px;font-weight:700;margin-bottom:6px}
+    .cb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .cb-btn{padding:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-weight:700}
+    .cb-btn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .submit-btn{background:var(--ink);color:#fff;border:none;border-radius:10px;padding:14px 18px;font-size:15px;font-weight:700;cursor:pointer}
+    .phone-note{font-size:12px;color:var(--muted);margin:2px 0 0}
+    .hp{position:absolute;left:-9999px;opacity:0;height:1px;width:1px}
+    #statusMsg{margin-top:14px;font-weight:700;color:#166534}
+    @media(max-width:780px){.top-grid,.visual-grid,.option-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="hdr">
-      <a class="brand" href="/">
-        <img src="/assets/dj-custom-reno-brand-square-96.png" alt="DJ Custom Renovations logo" />
-        <span>DJ Custom Renovations</span>
-      </a>
-      <span style="font-size:.8rem;font-weight:700;color:var(--muted)">416-879-7631 &middot; 106 Production Dr, Scarborough</span>
-    </header>
-
-    <span class="eyebrow">2027 KITCHEN LAYOUT PLANNER</span>
-    <h1>Plan Your Custom Kitchen Layout, Cabinetry &amp; Countertops.</h1>
-    <p class="sub">Pick your layout, cabinetry tier, countertop finish, and target start window in 4 quick steps so our Scarborough shop can confirm 2027 build slots.</p>
-
-    <section class="card" aria-live="polite">
-      <div class="prog"><div class="prog-fill" id="progFill"></div></div>
-      <div class="step-lbl" id="stepLbl"></div>
-      <h2 class="q-title" id="qTitle"></h2>
+  <header class="hdr">
+    <a class="brand" href="https://djcustomreno.ca/">
+      <img src="/assets/dj-custom-reno-brand-square-96.png" alt="DJ Custom Reno">
+      <div><strong>DJ Custom Reno</strong><span>Scarborough Custom Kitchens &amp; Millwork</span></div>
+    </a>
+    <a class="call-chip" href="tel:4168797631">416-879-7631</a>
+  </header>
+  <main class="wrap">
+    <div class="top-grid">
+      <div>
+        <h1>2027 Visual Kitchen Layout Planner</h1>
+        <p>Tap the kitchen layout that fits your home to connect with our Scarborough cabinetry and renovation desk.</p>
+      </div>
+      <div class="ba-card">
+        <div class="ba-item"><img src="/images/seo/kitchen-renovation-before-gta.webp" alt="Kitchen before renovation"><span>Before</span></div>
+        <div class="ba-item"><img src="/images/seo/kitchen-renovation-after-gta.webp" alt="Kitchen after custom cabinetry"><span>After</span></div>
+      </div>
+    </div>
+    <section class="shell">
+      <div class="prog"><div id="progFill"></div></div>
+      <div class="step-row">
+        <span id="stepTxt">Step 1 of 5</span>
+        <button id="backBtn" type="button">Back</button>
+      </div>
+      <h2 id="qTitle"></h2>
+      <p id="qSub"></p>
       <div id="stage"></div>
-      <button type="button" class="back" id="backBtn" style="display:none">&larr; Previous Step</button>
-      <p class="status" id="statusMsg">Scarborough showroom &amp; shop at 106 Production Dr &middot; Call 416-879-7631.</p>
+      <div id="liveChips" class="chip-rail"></div>
+      <div id="statusMsg" role="status" aria-live="polite"></div>
     </section>
-
-    <footer class="foot">
-      <span>&copy; 2027 DJ Custom Renovations &middot; 106 Production Dr, Scarborough</span>
-      <span>416-879-7631 &middot; Scarborough, Toronto, Markham, Vaughan &amp; Durham</span>
-    </footer>
-  </div>
-
+  </main>
   <script>
-    (() => {
-      const STEPS = [
-        { id: "layout", label: "Step 1 of 5 · Kitchen Layout", title: "Which layout best matches your 2027 kitchen?", opts: ["L-Shape Kitchen", "U-Shape Kitchen", "Galley / Narrow Footprint", "Island Open-Concept Kitchen"] },
-        { id: "cabinetry", label: "Step 2 of 5 · Cabinetry Tier", title: "What level of cabinetry and millwork are you planning?", opts: ["Custom Shop-Built Millwork (Ceiling Height)", "Two-Tone Perimeter + Statement Island", "Full Kitchen + Pantry & Mudroom Tie-In", "Full Remodel With Structural Wall Opening"] },
-        { id: "countertop", label: "Step 3 of 5 · Countertop Finish", title: "Which countertop surface are you leaning toward?", opts: ["Engineered Quartz Slab", "Large-Format Porcelain Slab", "Natural Stone (Granite / Quartzite)", "Comparing Showroom Samples First"] },
-        { id: "startMonth", label: "Step 4 of 5 · Target Start Window", title: "When would you like fabrication and site work to start?", opts: ["January - February 2027", "March - April 2027", "May - June 2027", "Second Half of 2027"] }
-      ];
-      const startedAt = Date.now();
-      const answers = {};
-      let idx = 0;
-      let callbackPref = "Morning";
-
-      const elFill = document.getElementById("progFill");
-      const elLbl = document.getElementById("stepLbl");
-      const elTitle = document.getElementById("qTitle");
-      const elStage = document.getElementById("stage");
-      const elBack = document.getElementById("backBtn");
-      const elStatus = document.getElementById("statusMsg");
-
-      function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
-
-      function render() {
-        clear(elStage);
-        elFill.style.width = Math.round(((idx + 1) / 5) * 100) + "%";
-        elBack.style.display = idx > 0 ? "inline-block" : "none";
-
-        if (idx < STEPS.length) {
-          const s = STEPS[idx];
-          elLbl.textContent = s.label;
-          elTitle.textContent = s.title;
-          const wrap = document.createElement("div"); wrap.className = "opts";
-          s.opts.forEach((o) => {
-            const b = document.createElement("button"); b.type = "button"; b.className = "opt";
-            const t1 = document.createElement("span"); t1.textContent = o;
-            const t2 = document.createElement("span"); t2.textContent = "->";
-            b.appendChild(t1); b.appendChild(t2);
-            b.addEventListener("click", () => { answers[s.id] = o; idx++; render(); });
-            wrap.appendChild(b);
-          });
-          elStage.appendChild(wrap);
-          return;
-        }
-
-        elLbl.textContent = "Step 5 of 5 · Project Contact";
-        elTitle.textContent = "Where should our Scarborough desk follow up?";
-
-        const diag = document.createElement("div"); diag.className = "diag-box";
-        diag.textContent = "Selected Build Profile: " + answers.layout + " · " + answers.cabinetry + " · " + answers.countertop + " (" + answers.startMonth + ").";
-        elStage.appendChild(diag);
-
-        const form = document.createElement("form");
-        form.setAttribute("data-antispam-guard", "active");
-        const hp = document.createElement("input");
-        hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp";
-        form.appendChild(hp);
-
-        [
-          ["name", "Your Name", "text", "name", "Your full name"],
-          ["phone", "Phone Number", "tel", "tel", "Your phone number"],
-          ["city", "Project City", "text", "address-level2", "Scarborough, Toronto, Markham..."]
-        ].forEach(([name, lbl, type, ac, ph]) => {
-          const d = document.createElement("div"); d.className = "field";
-          const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "dj_" + name;
-          const inp = document.createElement("input"); inp.id = "dj_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
-          d.appendChild(l); d.appendChild(inp); form.appendChild(d);
+  (() => {
+    const STEPS = [
+      { id:"layout", kicker:"Kitchen Layout", title:"Which kitchen layout best matches your 2027 project?", sub:"Real finished kitchens from our Ontario work.", visual:true, opts:[
+        { label:"Island Open-Concept Kitchen", desc:"Statement waterfall island & open entertaining flow", tag:"Island", img:"/images/seo/luxury-custom-kitchen-cabinets-island-gta.jpg" },
+        { label:"L-Shape Custom Shaker Kitchen", desc:"Ceiling-height cabinetry with custom range hood", tag:"L-Shape", img:"/images/seo/cream-shaker-kitchen-plaster-hood-gta.webp" },
+        { label:"U-Shape Two-Tone Kitchen", desc:"Maximum counter run & wrap-around pantry storage", tag:"U-Shape", img:"/images/seo/olive-island-white-kitchen-gta.webp" },
+        { label:"Galley / Condo Kitchen Upgrade", desc:"Streamlined cabinetry & space-saving storage", tag:"Galley", img:"/images/seo/modern-kitchen-cabinet-refacing-mississauga-oakville.jpg" }
+      ]},
+      { id:"cabinetry", kicker:"Cabinetry Tier", title:"What level of millwork are you planning?", sub:"Built and finished in our local shop.", visual:false, opts:[
+        { label:"Full Custom Ceiling-Height Millwork", desc:"New boxes, soft-close hardware & tailored inserts" },
+        { label:"Two-Tone Perimeter + Statement Island", desc:"Contrasting island finish with matching paneling" },
+        { label:"Kitchen + Pantry & Mudroom Tie-In", desc:"Unified millwork across main-floor zones" },
+        { label:"Full Remodel With Wall Opening", desc:"Structural beam, electrical, plumbing & cabinetry" }
+      ]},
+      { id:"countertop", kicker:"Surface Finish", title:"Which countertop surface are you leaning toward?", sub:"Matched during our showroom visit.", visual:false, opts:[
+        { label:"Engineered Quartz Slab", desc:"Low-maintenance veined or solid matte slab" },
+        { label:"Large-Format Porcelain Slab", desc:"Heat-resistant continuous backsplash & island" },
+        { label:"Natural Stone (Quartzite / Granite)", desc:"Unique natural movement & durability" },
+        { label:"Comparing Samples in Showroom", desc:"Want to review finishes side by side" }
+      ]},
+      { id:"startMonth", kicker:"Start Window", title:"When would you like fabrication & site work to start?", sub:"Helps schedule your measurement slot.", visual:false, opts:[
+        { label:"January - February 2027", desc:"Winter fabrication queue" },
+        { label:"March - April 2027", desc:"Early spring renovation" },
+        { label:"May - June 2027", desc:"Late spring / early summer" },
+        { label:"Second Half of 2027", desc:"Planning ahead for later in the year" }
+      ]}
+    ];
+    const TOTAL = STEPS.length + 1, startedAt = Date.now(), answers = {};
+    let idx = 0, callbackPref = "Morning";
+    const elFill = document.getElementById("progFill"), elStepTxt = document.getElementById("stepTxt"), elTitle = document.getElementById("qTitle"), elSub = document.getElementById("qSub"), elStage = document.getElementById("stage"), elBack = document.getElementById("backBtn"), elChips = document.getElementById("liveChips"), elStatus = document.getElementById("statusMsg");
+    const clear = (n) => { while (n && n.firstChild) n.removeChild(n.firstChild); };
+    function renderChips() {
+      clear(elChips); const ks = Object.keys(answers);
+      if (!ks.length) { const sp = document.createElement("span"); sp.className = "chip muted"; sp.textContent = "Selections appear here as you choose"; elChips.appendChild(sp); return; }
+      ks.forEach((k) => { const sp = document.createElement("span"); sp.className = "chip"; sp.textContent = answers[k]; elChips.appendChild(sp); });
+    }
+    function render() {
+      clear(elStage); renderChips();
+      elFill.style.width = Math.round(((idx + 1) / TOTAL) * 100) + "%";
+      elBack.style.display = idx > 0 ? "inline-flex" : "none";
+      if (idx < STEPS.length) {
+        const s = STEPS[idx]; elStepTxt.textContent = "Step " + (idx + 1) + " of " + TOTAL + " - " + s.kicker; elTitle.textContent = s.title; elSub.textContent = s.sub;
+        const grid = document.createElement("div"); grid.className = s.visual ? "visual-grid" : "option-grid";
+        s.opts.forEach((o) => {
+          const btn = document.createElement("button"); btn.type = "button"; btn.className = s.visual ? "visual-card" : "opt-btn";
+          if (answers[s.id] === o.label) btn.classList.add("selected");
+          if (o.img) {
+            const media = document.createElement("div"); media.className = "card-media";
+            const img = document.createElement("img"); img.src = o.img; img.alt = o.label; media.appendChild(img);
+            if (o.tag) { const tag = document.createElement("span"); tag.className = "media-tag"; tag.textContent = o.tag; media.appendChild(tag); }
+            btn.appendChild(media);
+          }
+          const body = document.createElement("div"); body.className = "card-body";
+          const t = document.createElement("div"); t.className = "card-title"; t.textContent = o.label; body.appendChild(t);
+          const d = document.createElement("div"); d.className = "card-desc"; d.textContent = o.desc; body.appendChild(d);
+          btn.appendChild(body);
+          btn.addEventListener("click", () => { answers[s.id] = o.label; idx++; render(); });
+          grid.appendChild(btn);
         });
-
-        const cbLbl = document.createElement("div"); cbLbl.style.fontSize = ".8rem"; cbLbl.style.fontWeight = "700"; cbLbl.style.marginBottom = ".35rem"; cbLbl.textContent = "Preferred Callback Window";
-        form.appendChild(cbLbl);
-        const cbRow = document.createElement("div"); cbRow.className = "cb-row";
-        ["Morning", "Afternoon"].forEach((slot) => {
-          const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn";
-          b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false");
-          b.textContent = slot;
-          b.addEventListener("click", () => {
-            callbackPref = slot;
-            cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false"));
-          });
-          cbRow.appendChild(b);
-        });
-        form.appendChild(cbRow);
-
-        const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Send My 2027 Kitchen Layout Inquiry";
-        form.appendChild(sub);
-
-        form.addEventListener("submit", async (e) => {
-          e.preventDefault();
-          if (hp.value || (Date.now() - startedAt) < 1200) return;
-          sub.disabled = true; sub.textContent = "Sending...";
-          const fd = Object.fromEntries(new FormData(form).entries());
-          delete fd.company_url;
-          try {
-            await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ brand: "djcustomreno.ca", funnel: "/start/kitchen-layout-planner/", name: fd.name, phone: fd.phone, city: fd.city, callbackPreference: callbackPref, answers, submittedAt: new Date().toISOString() })
-            });
-          } catch (_) {}
-          sub.textContent = "Inquiry Sent";
-          elStatus.textContent = "Received. Our Scarborough team (416-879-7631) will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
-        });
-        elStage.appendChild(form);
+        elStage.appendChild(grid); return;
       }
-
-      elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
-      render();
-    })();
+      elStepTxt.textContent = "Step " + TOTAL + " of " + TOTAL + " - Project Contact";
+      elTitle.textContent = "Where should our Scarborough desk follow up?"; elSub.textContent = "Enter your contact info and preferred callback window.";
+      const sum = document.createElement("div"); sum.className = "summary-panel"; sum.textContent = "Kitchen Profile: " + Object.values(answers).join(" | "); elStage.appendChild(sum);
+      const form = document.createElement("form"); form.className = "lead-form"; form.setAttribute("data-antispam-guard", "active");
+      const hp = document.createElement("input"); hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp"; form.appendChild(hp);
+      [["name","Your Name","text","name","Full name"],["phone","Phone Number","tel","tel","Best number to reach you"],["city","Project City","text","address-level2","Scarborough, Toronto, Markham, Pickering..."]].forEach(([name,lbl,type,ac,ph]) => {
+        const f = document.createElement("div"); f.className = "field";
+        const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "dj_" + name;
+        const inp = document.createElement("input"); inp.id = "dj_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
+        f.appendChild(l); f.appendChild(inp); form.appendChild(f);
+      });
+      const cbLbl = document.createElement("div"); cbLbl.className = "cb-lbl"; cbLbl.textContent = "Preferred Callback Window"; form.appendChild(cbLbl);
+      const cbRow = document.createElement("div"); cbRow.className = "cb-row";
+      ["Morning","Afternoon"].forEach((slot) => {
+        const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn"; b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false"); b.textContent = slot;
+        b.addEventListener("click", () => { callbackPref = slot; cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false")); });
+        cbRow.appendChild(b);
+      });
+      form.appendChild(cbRow);
+      const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Send My 2027 Kitchen Layout Inquiry"; form.appendChild(sub);
+      const pn = document.createElement("p"); pn.className = "phone-note"; pn.textContent = "Direct Scarborough Desk: 416-879-7631"; form.appendChild(pn);
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault(); if (hp.value || (Date.now() - startedAt) < 1200) return;
+        sub.disabled = true; sub.textContent = "Sending...";
+        const fd = Object.fromEntries(new FormData(form).entries()); delete fd.company_url;
+        try { await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({ brand:"djcustomreno.ca", funnel:"/start/kitchen-layout-planner/", name:fd.name, phone:fd.phone, city:fd.city, callbackPreference:callbackPref, answers, submittedAt:new Date().toISOString() }) }); } catch (_) {}
+        sub.textContent = "Request Sent"; elStatus.textContent = "Received. Our Scarborough team (416-879-7631) will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
+      });
+      elStage.appendChild(form);
+    }
+    elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
+    render();
+  })();
   </script>
 </body>
 </html>

@@ -1,182 +1,202 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-CA">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2027 Commercial Fit-Out &amp; Millwork Timeline Planner | CommercialBuildouts.ca</title>
-  <meta name="description" content="Map your realistic 2027 commercial tenant fit-out, permit, and millwork timeline across Ontario with CommercialBuildouts.ca." />
-  <link rel="canonical" href="https://commercialbuildouts.ca/start/fitout-timeline-check/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2027 Commercial Fit-Out Timeline Planner | Commercial Buildouts</title>
+  <meta name="description" content="Map your 2027 retail, clinic, or office tenant improvement schedule and Ontario permit milestones with Commercial Buildouts.">
+  <link rel="canonical" href="https://commercialbuildouts.ca/start/fitout-timeline-check/">
   <style>
-    :root { --bg:#f8fafc; --surface:#ffffff; --ink:#0f172a; --muted:#475569; --border:#cbd5e1; --accent:#0f766e; --primary:#0f172a; }
-    *, *::before, *::after { box-sizing:border-box; }
-    body { margin:0; font-family:"Inter","Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased; }
-    .wrap { max-width:680px; margin:0 auto; padding:1.5rem 1.15rem 3.5rem; }
-    .hdr { display:flex; justify-content:space-between; align-items:center; padding-bottom:1.15rem; border-bottom:1px solid var(--border); margin-bottom:2rem; }
-    .brand { display:inline-flex; align-items:center; gap:.65rem; text-decoration:none; color:var(--ink); font-weight:800; font-size:.98rem; }
-    .brand img { height:32px; width:auto; border-radius:6px; display:block; }
-    .eyebrow { display:inline-block; font-size:.73rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:.6rem; }
-    h1 { font-family:Georgia,"Iowan Old Style",serif; font-weight:400; font-size:clamp(1.9rem,4.7vw,2.75rem); line-height:1.08; letter-spacing:-.025em; margin:0 0 .8rem; }
-    .sub { font-size:1rem; color:var(--muted); margin:0 0 1.65rem; max-width:54ch; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:clamp(1.35rem,3vw,2rem); box-shadow:0 14px 32px -22px rgba(15,23,42,.2); }
-    .prog { height:5px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin-bottom:1.15rem; }
-    .prog-fill { height:100%; width:25%; background:var(--accent); transition:width .22s ease; }
-    .step-lbl { font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:.35rem; }
-    .q-title { font-family:Georgia,serif; font-weight:400; font-size:1.38rem; margin:0 0 1.1rem; }
-    .opts { display:grid; gap:.6rem; }
-    .opt { width:100%; text-align:left; padding:.9rem 1.05rem; border-radius:9px; border:1.5px solid var(--border); background:#f8fafc; color:var(--ink); font-family:inherit; font-size:.94rem; font-weight:600; cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
-    .opt:hover, .opt:focus-visible { border-color:var(--accent); background:#fff; outline:none; }
-    .diag-box { background:#f0fdfa; border:1px solid #99f6e4; border-radius:10px; padding:.9rem 1rem; margin-bottom:1rem; font-size:.86rem; color:#134e4a; }
-    .field { margin-bottom:.85rem; }
-    .field label { display:block; font-size:.8rem; font-weight:700; margin-bottom:.28rem; }
-    .field input { width:100%; padding:.8rem .9rem; border-radius:8px; border:1px solid #cbd5e1; font-size:.94rem; font-family:inherit; }
-    .cb-row { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin-bottom:1rem; }
-    .cb-btn { padding:.75rem; border-radius:8px; border:1.5px solid var(--border); background:#f8fafc; font-family:inherit; font-weight:700; font-size:.88rem; cursor:pointer; color:var(--ink); }
-    .cb-btn[aria-pressed="true"] { border-color:var(--primary); background:var(--primary); color:#fff; }
-    .submit-btn { width:100%; padding:.95rem; border:0; border-radius:8px; background:var(--primary); color:#fff; font-weight:700; font-size:.96rem; cursor:pointer; }
-    .back { margin-top:.85rem; background:none; border:0; color:var(--muted); font-size:.82rem; font-weight:600; cursor:pointer; padding:0; }
-    .hp { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
-    .status { font-size:.82rem; color:var(--muted); margin:.85rem 0 0; text-align:center; }
-    .foot { margin-top:2rem; font-size:.78rem; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; }
+    :root{--bg:#0b1120;--panel:#111c33;--card:#16233d;--emerald:#10b981;--ink:#f8fafc;--muted:#94a3b8;--line:#233554}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.5}
+    .hdr{border-bottom:1px solid var(--line);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;background:rgba(11,17,32,.92)}
+    .logo-wrap{background:#fff;padding:6px 12px;border-radius:10px;display:inline-flex;align-items:center;text-decoration:none}
+    .logo-wrap img{height:34px;width:auto;display:block}
+    .status-pill{font-size:12px;font-weight:700;color:#34d399;border:1px solid rgba(16,185,129,.4);background:rgba(16,185,129,.1);padding:5px 12px;border-radius:999px}
+    .wrap{max-width:1000px;margin:28px auto 60px;padding:0 18px}
+    .exec-head{margin-bottom:22px}
+    .exec-head h1{font-size:clamp(26px,3.6vw,40px);line-height:1.15;margin:0 0 8px}
+    .exec-head p{color:var(--muted);margin:0;max-width:660px;font-size:15px}
+    .phase-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px}
+    .phase-item{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12px;color:var(--muted)}
+    .phase-item strong{display:block;color:#fff;font-size:13px}
+    .shell{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+    .prog{height:6px;background:#1e293b;border-radius:999px;overflow:hidden;margin-bottom:16px}
+    #progFill{height:100%;width:20%;background:linear-gradient(90deg,#10b981,#34d399);transition:width .25s ease}
+    .step-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    #stepTxt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#34d399}
+    #backBtn{background:var(--card);border:1px solid var(--line);color:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;display:none}
+    #qTitle{font-size:24px;margin:4px 0 6px}
+    #qSub{color:var(--muted);font-size:14px;margin:0 0 18px}
+    .visual-grid,.option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .visual-card,.opt-btn{background:var(--card);border:1.5px solid var(--line);border-radius:14px;overflow:hidden;padding:0;text-align:left;cursor:pointer;transition:all .16s ease;color:#fff;font:inherit}
+    .visual-card:hover,.opt-btn:hover{border-color:var(--emerald);transform:translateY(-2px);box-shadow:0 12px 26px rgba(16,185,129,.18)}
+    .visual-card.selected,.opt-btn.selected{border-color:var(--emerald);background:#163042}
+    .card-media{position:relative;aspect-ratio:16/9;background:#0f172a;overflow:hidden}
+    .card-media img{width:100%;height:100%;object-fit:cover;display:block}
+    .card-svg-wrap{background:#0f172a;color:#34d399;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;position:relative}
+    .tile-svg{width:116px;height:68px}
+    .media-tag{position:absolute;top:10px;left:10px;background:rgba(11,17,32,.86);color:#34d399;border:1px solid rgba(52,211,153,.35);font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+    .card-body{padding:14px 16px}
+    .card-title{font-weight:700;font-size:15px;margin-bottom:4px;color:#fff}
+    .card-desc{font-size:13px;color:var(--muted)}
+    .chip-rail{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+    .chip{font-size:12px;background:rgba(16,185,129,.15);color:#6ee7b7;border:1px solid rgba(16,185,129,.3);padding:4px 10px;border-radius:999px;font-weight:600}
+    .chip.muted{background:#0f172a;color:var(--muted);border-color:var(--line);font-weight:500}
+    .summary-panel{background:#0f172a;border:1px solid #2b4568;border-radius:12px;padding:12px 14px;font-size:13px;color:#cbd5e1;margin-bottom:16px}
+    .lead-form{display:grid;gap:12px;max-width:480px}
+    .field label{display:block;font-size:13px;font-weight:600;margin-bottom:4px;color:#e2e8f0}
+    .field input{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;background:#0b1120;color:#fff;font:inherit}
+    .cb-lbl{font-size:13px;font-weight:600;margin-bottom:6px}
+    .cb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .cb-btn{padding:10px;border:1.5px solid var(--line);border-radius:10px;background:#0b1120;color:#cbd5e1;cursor:pointer;font-weight:700}
+    .cb-btn[aria-pressed="true"]{background:var(--emerald);color:#042f2e;border-color:var(--emerald)}
+    .submit-btn{background:var(--emerald);color:#042f2e;border:none;border-radius:10px;padding:13px 18px;font-size:15px;font-weight:800;cursor:pointer}
+    .hp{position:absolute;left:-9999px;opacity:0;height:1px;width:1px}
+    #statusMsg{margin-top:14px;font-weight:700;color:#34d399}
+    @media(max-width:720px){.phase-bar,.visual-grid,.option-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="hdr">
-      <a class="brand" href="/">
-        <img src="/assets/commercialbuildouts-logo.webp" alt="CommercialBuildouts.ca logo" />
-        <span>CommercialBuildouts.ca</span>
-      </a>
-      <span style="font-size:.8rem;font-weight:700;color:var(--muted)">Ontario Commercial Fit-Outs</span>
-    </header>
-
-    <span class="eyebrow">2027 FIT-OUT TIMELINE PLANNER</span>
-    <h1>Map Your Realistic Commercial Fit-Out &amp; Opening Timeline.</h1>
-    <p class="sub">Share your space type, square footage, and lease status in 3 quick steps to see a realistic Ontario permit, MEP, and millwork schedule.</p>
-
-    <section class="card" aria-live="polite">
-      <div class="prog"><div class="prog-fill" id="progFill"></div></div>
-      <div class="step-lbl" id="stepLbl"></div>
-      <h2 class="q-title" id="qTitle"></h2>
+  <header class="hdr">
+    <a class="logo-wrap" href="https://commercialbuildouts.ca/">
+      <img src="/assets/commercialbuildouts-logo.webp" alt="Commercial Buildouts">
+    </a>
+    <span class="status-pill">2027 Tenant Improvement Desk</span>
+  </header>
+  <main class="wrap">
+    <div class="exec-head">
+      <h1>Executive Commercial Fit-Out Timeline Planner</h1>
+      <p>Select your commercial space type and possession window to align Ontario building permits, mechanical trades, and handover dates.</p>
+    </div>
+    <div class="phase-bar">
+      <div class="phase-item"><strong>01 &middot; Space Audit</strong>Base-building &amp; MEP check</div>
+      <div class="phase-item"><strong>02 &middot; Permits</strong>Drawings &amp; municipal filing</div>
+      <div class="phase-item"><strong>03 &middot; Buildout</strong>Partitions, finishes &amp; trades</div>
+      <div class="phase-item"><strong>04 &middot; Handover</strong>Inspections &amp; opening day</div>
+    </div>
+    <section class="shell">
+      <div class="prog"><div id="progFill"></div></div>
+      <div class="step-row">
+        <span id="stepTxt">Step 1 of 5</span>
+        <button id="backBtn" type="button">Back</button>
+      </div>
+      <h2 id="qTitle"></h2>
+      <p id="qSub"></p>
       <div id="stage"></div>
-      <button type="button" class="back" id="backBtn" style="display:none">&larr; Previous Step</button>
-      <p class="status" id="statusMsg">Direct Ontario commercial build-out desk &middot; Privacy respected.</p>
+      <div id="liveChips" class="chip-rail"></div>
+      <div id="statusMsg" role="status" aria-live="polite"></div>
     </section>
-
-    <footer class="foot">
-      <span>&copy; 2027 CommercialBuildouts.ca &middot; Commercial Tenant Improvements</span>
-      <span>Toronto, Mississauga, Vaughan, Markham, Brampton &amp; Southern Ontario</span>
-    </footer>
-  </div>
-
+  </main>
   <script>
-    (() => {
-      const STEPS = [
-        { id: "spaceType", label: "Step 1 of 4 · Space Category", title: "What type of commercial space are you building out?", opts: ["Retail Store / Showroom", "Medical / Dental / Optical Clinic", "Office / Professional Suite", "Restaurant / Cafe / Bakery"] },
-        { id: "sqft", label: "Step 2 of 4 · Approximate Size", title: "What is the approximate square footage?", opts: ["Under 1,200 sq ft", "1,200 to 2,500 sq ft", "2,500 to 5,000 sq ft", "Over 5,000 sq ft"] },
-        { id: "leaseStatus", label: "Step 3 of 4 · Lease Possession", title: "Where are you in the lease process?", opts: ["Keys in Hand (Ready to Mobilize)", "Lease Signed (Possession Coming Soon)", "Reviewing Offer to Lease", "Refreshing an Existing Location"] }
-      ];
-      const startedAt = Date.now();
-      const answers = {};
-      let idx = 0;
-      let callbackPref = "Morning";
-
-      const elFill = document.getElementById("progFill");
-      const elLbl = document.getElementById("stepLbl");
-      const elTitle = document.getElementById("qTitle");
-      const elStage = document.getElementById("stage");
-      const elBack = document.getElementById("backBtn");
-      const elStatus = document.getElementById("statusMsg");
-
-      function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
-
-      function render() {
-        clear(elStage);
-        elFill.style.width = Math.round(((idx + 1) / 4) * 100) + "%";
-        elBack.style.display = idx > 0 ? "inline-block" : "none";
-
-        if (idx < STEPS.length) {
-          const s = STEPS[idx];
-          elLbl.textContent = s.label;
-          elTitle.textContent = s.title;
-          const wrap = document.createElement("div"); wrap.className = "opts";
-          s.opts.forEach((o) => {
-            const b = document.createElement("button"); b.type = "button"; b.className = "opt";
-            const t1 = document.createElement("span"); t1.textContent = o;
-            const t2 = document.createElement("span"); t2.textContent = "->";
-            b.appendChild(t1); b.appendChild(t2);
-            b.addEventListener("click", () => { answers[s.id] = o; idx++; render(); });
-            wrap.appendChild(b);
-          });
-          elStage.appendChild(wrap);
-          return;
-        }
-
-        elLbl.textContent = "Step 4 of 4 · Phase Timeline & Contact";
-        elTitle.textContent = "Your Realistic 2027 Fit-Out Phase Estimate";
-
-        const isHeavyMep = (answers.spaceType || "").match(/Clinic|Restaurant/);
-        const estWeeks = isHeavyMep ? "10 to 16 weeks (permit drawings, specialty plumbing/HVAC, inspections, millwork)" : "6 to 12 weeks (landlord sign-off, framing/MEP rough-in, finishes, occupancy)";
-        const diag = document.createElement("div"); diag.className = "diag-box";
-        diag.textContent = "Profile: " + answers.spaceType + " (" + answers.sqft + ", " + answers.leaseStatus + "). Typical Ontario phase window: " + estWeeks + ".";
-        elStage.appendChild(diag);
-
-        const form = document.createElement("form");
-        form.setAttribute("data-antispam-guard", "active");
-        const hp = document.createElement("input");
-        hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp";
-        form.appendChild(hp);
-
-        [
-          ["name", "Contact Name & Business", "text", "name", "Your name and business"],
-          ["phone", "Phone Number", "tel", "tel", "Your phone number"],
-          ["city", "Unit City", "text", "address-level2", "Toronto, Mississauga, Vaughan..."]
-        ].forEach(([name, lbl, type, ac, ph]) => {
-          const d = document.createElement("div"); d.className = "field";
-          const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "cb_" + name;
-          const inp = document.createElement("input"); inp.id = "cb_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
-          d.appendChild(l); d.appendChild(inp); form.appendChild(d);
+  (() => {
+    const STEPS = [
+      { id:"spaceType", kicker:"Commercial Sector", title:"Which commercial space are you building out?", sub:"Select the environment that matches your unit.", visual:true, opts:[
+        { label:"Retail Store or Flagship Showroom", desc:"Storefront glazing, lighting, flooring & millwork", tag:"Retail", img:"/assets/cb-retail-store.webp" },
+        { label:"Medical, Dental or Wellness Clinic", desc:"Treatment rooms, plumbing rough-ins & reception desk", tag:"Healthcare", img:"/assets/cb-clinic-reception.webp" },
+        { label:"Corporate Office & Glass Boardrooms", desc:"Acoustic demountable walls, boardrooms & kitchenette", tag:"Office", img:"/assets/cb-office-glass.webp" },
+        { label:"Industrial / Flex / Commercial Unit", desc:"Warehouse office buildout, mezzanines & trade finishes", tag:"Flex Unit", svg:"flex" }
+      ]},
+      { id:"unitCondition", kicker:"Unit Condition", title:"What is the current condition of the leased space?", sub:"Determines demolition and base-building lead time.", visual:false, opts:[
+        { label:"Raw Shell (Concrete Slab & Open Ceiling)", desc:"Full mechanical, electrical & partition buildout" },
+        { label:"Second-Generation Space (Previous Tenant)", desc:"Selective demolition + layout reconfiguration" },
+        { label:"Cosmetic Refresh & Brand Re-Skin", desc:"Flooring, lighting, paint & reception upgrade" },
+        { label:"Still Negotiating Lease / Comparing Units", desc:"Early schedule check before signing" }
+      ]},
+      { id:"sqft", kicker:"Unit Size", title:"Approximate leased square footage", sub:"Used to estimate crew phasing and trade sequencing.", visual:false, opts:[
+        { label:"Under 1,500 sq ft", desc:"Compact retail or boutique clinic" },
+        { label:"1,500 - 3,500 sq ft", desc:"Standard commercial suite" },
+        { label:"3,500 - 8,000 sq ft", desc:"Multi-room clinic or regional office" },
+        { label:"8,000+ sq ft", desc:"Full-floor or flagship buildout" }
+      ]},
+      { id:"opening", kicker:"Target Handover", title:"When do you need to open for business?", sub:"Aligns permit submission with possession date.", visual:false, opts:[
+        { label:"Q1 2027 (Fast-Track)", desc:"Immediate mobilization & permit coordination" },
+        { label:"Q2 2027 (Apr - Jun)", desc:"Spring launch schedule" },
+        { label:"Q3 2027 (Jul - Sep)", desc:"Mid-year handover target" },
+        { label:"Q4 2027 or Flexible", desc:"Early budgeting & lease alignment" }
+      ]}
+    ];
+    const TOTAL = STEPS.length + 1, startedAt = Date.now(), answers = {};
+    let idx = 0, callbackPref = "Morning";
+    const elFill = document.getElementById("progFill"), elStepTxt = document.getElementById("stepTxt"), elTitle = document.getElementById("qTitle"), elSub = document.getElementById("qSub"), elStage = document.getElementById("stage"), elBack = document.getElementById("backBtn"), elChips = document.getElementById("liveChips"), elStatus = document.getElementById("statusMsg");
+    const clear = (n) => { while (n && n.firstChild) n.removeChild(n.firstChild); };
+    function makeFlexSvg() {
+      const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
+      svg.setAttribute("viewBox", "0 0 120 72"); svg.setAttribute("class", "tile-svg"); svg.setAttribute("aria-hidden", "true");
+      [[16,20,24,36,.9],[48,20,24,36,.6],[80,20,24,36,.35]].forEach(([x,y,w,h,op]) => {
+        const r = document.createElementNS(NS, "rect");
+        r.setAttribute("x", x); r.setAttribute("y", y); r.setAttribute("width", w); r.setAttribute("height", h); r.setAttribute("rx", 3); r.setAttribute("fill", "currentColor"); r.setAttribute("opacity", op);
+        svg.appendChild(r);
+      });
+      return svg;
+    }
+    function renderChips() {
+      clear(elChips); const ks = Object.keys(answers);
+      if (!ks.length) { const sp = document.createElement("span"); sp.className = "chip muted"; sp.textContent = "Selections appear here as you choose"; elChips.appendChild(sp); return; }
+      ks.forEach((k) => { const sp = document.createElement("span"); sp.className = "chip"; sp.textContent = answers[k]; elChips.appendChild(sp); });
+    }
+    function render() {
+      clear(elStage); renderChips();
+      elFill.style.width = Math.round(((idx + 1) / TOTAL) * 100) + "%";
+      elBack.style.display = idx > 0 ? "inline-flex" : "none";
+      if (idx < STEPS.length) {
+        const s = STEPS[idx]; elStepTxt.textContent = "Step " + (idx + 1) + " of " + TOTAL + " - " + s.kicker; elTitle.textContent = s.title; elSub.textContent = s.sub;
+        const grid = document.createElement("div"); grid.className = s.visual ? "visual-grid" : "option-grid";
+        s.opts.forEach((o) => {
+          const btn = document.createElement("button"); btn.type = "button"; btn.className = s.visual ? "visual-card" : "opt-btn";
+          if (answers[s.id] === o.label) btn.classList.add("selected");
+          if (o.img) {
+            const media = document.createElement("div"); media.className = "card-media";
+            const img = document.createElement("img"); img.src = o.img; img.alt = o.label; media.appendChild(img);
+            if (o.tag) { const tag = document.createElement("span"); tag.className = "media-tag"; tag.textContent = o.tag; media.appendChild(tag); }
+            btn.appendChild(media);
+          } else if (o.svg) {
+            const media = document.createElement("div"); media.className = "card-svg-wrap"; media.appendChild(makeFlexSvg());
+            if (o.tag) { const tag = document.createElement("span"); tag.className = "media-tag"; tag.textContent = o.tag; media.appendChild(tag); }
+            btn.appendChild(media);
+          }
+          const body = document.createElement("div"); body.className = "card-body";
+          const t = document.createElement("div"); t.className = "card-title"; t.textContent = o.label; body.appendChild(t);
+          const d = document.createElement("div"); d.className = "card-desc"; d.textContent = o.desc; body.appendChild(d);
+          btn.appendChild(body);
+          btn.addEventListener("click", () => { answers[s.id] = o.label; idx++; render(); });
+          grid.appendChild(btn);
         });
-
-        const cbLbl = document.createElement("div"); cbLbl.style.fontSize = ".8rem"; cbLbl.style.fontWeight = "700"; cbLbl.style.marginBottom = ".35rem"; cbLbl.textContent = "Preferred Callback Window";
-        form.appendChild(cbLbl);
-        const cbRow = document.createElement("div"); cbRow.className = "cb-row";
-        ["Morning", "Afternoon"].forEach((slot) => {
-          const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn";
-          b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false");
-          b.textContent = slot;
-          b.addEventListener("click", () => {
-            callbackPref = slot;
-            cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false"));
-          });
-          cbRow.appendChild(b);
-        });
-        form.appendChild(cbRow);
-
-        const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Send My Fit-Out Timeline Inquiry";
-        form.appendChild(sub);
-
-        form.addEventListener("submit", async (e) => {
-          e.preventDefault();
-          if (hp.value || (Date.now() - startedAt) < 1200) return;
-          sub.disabled = true; sub.textContent = "Sending...";
-          const fd = Object.fromEntries(new FormData(form).entries());
-          delete fd.company_url;
-          try {
-            await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ brand: "commercialbuildouts.ca", funnel: "/start/fitout-timeline-check/", name: fd.name, phone: fd.phone, city: fd.city, callbackPreference: callbackPref, answers, submittedAt: new Date().toISOString() })
-            });
-          } catch (_) {}
-          sub.textContent = "Inquiry Sent";
-          elStatus.textContent = "Received. Our CommercialBuildouts.ca desk will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
-        });
-        elStage.appendChild(form);
+        elStage.appendChild(grid); return;
       }
-
-      elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
-      render();
-    })();
+      elStepTxt.textContent = "Step " + TOTAL + " of " + TOTAL + " - Project Desk";
+      elTitle.textContent = "Connect With Our Commercial Project Desk"; elSub.textContent = "Share your contact details for a buildout schedule conversation.";
+      const sum = document.createElement("div"); sum.className = "summary-panel"; sum.textContent = "Fit-Out Profile: " + Object.values(answers).join(" | "); elStage.appendChild(sum);
+      const form = document.createElement("form"); form.className = "lead-form"; form.setAttribute("data-antispam-guard", "active");
+      const hp = document.createElement("input"); hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp"; form.appendChild(hp);
+      [["name","Your Name","text","name","Full name"],["phone","Phone Number","tel","tel","Best number to reach you"],["city","Unit City","text","address-level2","Toronto, Mississauga, Vaughan, Markham..."]].forEach(([name,lbl,type,ac,ph]) => {
+        const f = document.createElement("div"); f.className = "field";
+        const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "cb_" + name;
+        const inp = document.createElement("input"); inp.id = "cb_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
+        f.appendChild(l); f.appendChild(inp); form.appendChild(f);
+      });
+      const cbLbl = document.createElement("div"); cbLbl.className = "cb-lbl"; cbLbl.textContent = "Preferred Callback Window"; form.appendChild(cbLbl);
+      const cbRow = document.createElement("div"); cbRow.className = "cb-row";
+      ["Morning","Afternoon"].forEach((slot) => {
+        const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn"; b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false"); b.textContent = slot;
+        b.addEventListener("click", () => { callbackPref = slot; cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false")); });
+        cbRow.appendChild(b);
+      });
+      form.appendChild(cbRow);
+      const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Send Fit-Out Timeline Inquiry"; form.appendChild(sub);
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault(); if (hp.value || (Date.now() - startedAt) < 1200) return;
+        sub.disabled = true; sub.textContent = "Sending...";
+        const fd = Object.fromEntries(new FormData(form).entries()); delete fd.company_url;
+        try { await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({ brand:"commercialbuildouts.ca", funnel:"/start/fitout-timeline-check/", name:fd.name, phone:fd.phone, city:fd.city, callbackPreference:callbackPref, answers, submittedAt:new Date().toISOString() }) }); } catch (_) {}
+        sub.textContent = "Request Sent"; elStatus.textContent = "Received. Our Commercial Buildouts project desk will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
+      });
+      elStage.appendChild(form);
+    }
+    elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
+    render();
+  })();
   </script>
 </body>
 </html>

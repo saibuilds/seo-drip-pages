@@ -1,186 +1,192 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-CA">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2027 Ontario Home Buyer Readiness Intake | InfoBuyersCanada.ca</title>
-  <meta name="description" content="Start your 2027 first-time or move-up home buyer readiness intake across Ontario with InfoBuyersCanada.ca." />
-  <link rel="canonical" href="https://infobuyerscanada.ca/start/2027-home-buyer-roadmap/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2027 Canadian Home Buyer Roadmap | InfoBuyers Canada</title>
+  <meta name="description" content="Map your 2027 Canadian home purchase stage, property type, and timeline with InfoBuyers Canada.">
+  <link rel="canonical" href="https://infobuyerscanada.ca/start/2027-home-buyer-roadmap/">
   <style>
-    :root { --bg:#f8fafc; --surface:#ffffff; --ink:#0f172a; --muted:#475569; --border:#cbd5e1; --accent:#059669; --accent-dark:#047857; --primary:#0b1320; }
-    *, *::before, *::after { box-sizing:border-box; }
-    body { margin:0; font-family:"Inter","Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased; }
-    .wrap { max-width:680px; margin:0 auto; padding:1.5rem 1.15rem 3.5rem; }
-    .hdr { display:flex; justify-content:space-between; align-items:center; padding-bottom:1.15rem; border-bottom:1px solid var(--border); margin-bottom:2rem; }
-    .brand { display:inline-flex; align-items:center; gap:.65rem; text-decoration:none; color:var(--ink); font-weight:800; font-size:.98rem; }
-    .brand img { height:32px; width:auto; border-radius:6px; display:block; }
-    .eyebrow { display:inline-block; font-size:.73rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-dark); margin-bottom:.6rem; }
-    h1 { font-family:Georgia,"Iowan Old Style",serif; font-weight:400; font-size:clamp(1.95rem,4.8vw,2.85rem); line-height:1.08; letter-spacing:-.025em; margin:0 0 .8rem; }
-    .sub { font-size:1rem; color:var(--muted); margin:0 0 1.65rem; max-width:54ch; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:clamp(1.35rem,3vw,2rem); box-shadow:0 14px 32px -22px rgba(11,19,32,.2); }
-    .prog { height:5px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin-bottom:1.15rem; }
-    .prog-fill { height:100%; width:25%; background:var(--accent); transition:width .22s ease; }
-    .step-lbl { font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:.35rem; }
-    .q-title { font-family:Georgia,serif; font-weight:400; font-size:1.38rem; margin:0 0 1.1rem; }
-    .opts { display:grid; gap:.6rem; }
-    .opt { width:100%; text-align:left; padding:.92rem 1.05rem; border-radius:9px; border:1.5px solid var(--border); background:#f8fafc; color:var(--ink); font-family:inherit; font-size:.94rem; font-weight:600; cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
-    .opt:hover, .opt:focus-visible { border-color:var(--accent); background:#fff; outline:none; }
-    .field { margin-bottom:.85rem; }
-    .field label { display:block; font-size:.8rem; font-weight:700; margin-bottom:.28rem; }
-    .field input { width:100%; padding:.8rem .9rem; border-radius:8px; border:1px solid #cbd5e1; font-size:.94rem; font-family:inherit; }
-    .cb-row { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin-bottom:1rem; }
-    .cb-btn { padding:.75rem; border-radius:8px; border:1.5px solid var(--border); background:#f8fafc; font-family:inherit; font-weight:700; font-size:.88rem; cursor:pointer; color:var(--ink); }
-    .cb-btn[aria-pressed="true"] { border-color:var(--primary); background:var(--primary); color:#fff; }
-    .submit-btn { width:100%; padding:.95rem; border:0; border-radius:8px; background:var(--primary); color:#fff; font-weight:700; font-size:.96rem; cursor:pointer; }
-    .submit-btn:hover { background:#1e293b; }
-    .back { margin-top:.85rem; background:none; border:0; color:var(--muted); font-size:.82rem; font-weight:600; cursor:pointer; padding:0; }
-    .hp { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
-    .status { font-size:.82rem; color:var(--muted); margin:.85rem 0 0; text-align:center; }
-    .foot { margin-top:2rem; font-size:.78rem; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; }
+    :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--red:#b91c1c;--line:#e2e8f0}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.55}
+    .hdr{background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+    .hdr img{height:38px;width:auto;display:block}
+    .ed-pill{font-size:12px;font-weight:700;color:var(--red);background:#fef2f2;border:1px solid #fecaca;padding:5px 12px;border-radius:999px}
+    .editorial{max-width:1100px;margin:28px auto 56px;padding:0 18px;display:grid;grid-template-columns:340px 1fr;gap:24px;align-items:start}
+    .brief-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+    .brief-card img{width:100%;height:190px;object-fit:cover;display:block}
+    .brief-body{padding:20px}
+    .kicker{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+    .brief-body h1{font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:8px 0 10px}
+    .brief-body p{font-size:14px;color:var(--muted);margin:0 0 14px}
+    .note-box{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;color:#334155}
+    .quiz-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(15,23,42,.05)}
+    .prog{height:6px;background:#e2e8f0;border-radius:999px;overflow:hidden;margin-bottom:16px}
+    #progFill{height:100%;width:20%;background:var(--red);transition:width .25s ease}
+    .step-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    #stepTxt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--red)}
+    #backBtn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;display:none}
+    #qTitle{font-family:Georgia,serif;font-size:26px;margin:4px 0 6px}
+    #qSub{color:var(--muted);font-size:14px;margin:0 0 18px}
+    .visual-grid,.option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .visual-card,.opt-btn{background:#fff;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;padding:0;text-align:left;cursor:pointer;transition:all .15s ease;color:var(--ink);font:inherit}
+    .visual-card:hover,.opt-btn:hover{border-color:var(--red);box-shadow:0 8px 20px rgba(185,28,28,.1);transform:translateY(-2px)}
+    .visual-card.selected,.opt-btn.selected{border-color:var(--red);background:#fef2f2}
+    .card-svg-wrap{background:#fef2f2;color:var(--red);height:100px;display:flex;align-items:center;justify-content:center;position:relative}
+    .tile-svg{width:104px;height:62px}
+    .media-tag{position:absolute;top:8px;left:8px;background:#fff;color:var(--red);border:1px solid #fecaca;font-size:10px;font-weight:700;padding:3px 8px;border-radius:999px}
+    .card-body{padding:13px 15px}
+    .card-title{font-weight:700;font-size:15px;margin-bottom:3px}
+    .card-desc{font-size:13px;color:var(--muted)}
+    .chip-rail{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+    .chip{font-size:12px;background:#fef2f2;color:#991b1b;padding:4px 10px;border-radius:999px;font-weight:600}
+    .chip.muted{background:#f1f5f9;color:var(--muted);font-weight:500}
+    .summary-panel{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px;margin-bottom:16px}
+    .lead-form{display:grid;gap:12px;max-width:480px}
+    .field label{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+    .field input{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;font:inherit}
+    .cb-lbl{font-size:13px;font-weight:700;margin-bottom:6px}
+    .cb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .cb-btn{padding:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-weight:700}
+    .cb-btn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .submit-btn{background:var(--red);color:#fff;border:none;border-radius:10px;padding:13px 18px;font-size:15px;font-weight:700;cursor:pointer}
+    .hp{position:absolute;left:-9999px;opacity:0;height:1px;width:1px}
+    #statusMsg{margin-top:14px;font-weight:700;color:#15803d}
+    @media(max-width:860px){.editorial,.visual-grid,.option-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="hdr">
-      <a class="brand" href="/">
-        <img src="/assets/infobuyerscanada-logo.webp" alt="InfoBuyersCanada.ca logo" />
-        <span>InfoBuyersCanada.ca</span>
-      </a>
-      <span style="font-size:.8rem;font-weight:700;color:var(--muted)">Ontario Buyer Readiness</span>
-    </header>
-
-    <span class="eyebrow">2027 ONTARIO HOME BUYER INTAKE</span>
-    <h1>First-Time &amp; Move-Up Home Buyer Readiness for 2027.</h1>
-    <p class="sub">Answer 3 quick questions about your target Ontario city and timeline so our team can share practical next steps for your 2027 move.</p>
-
-    <section class="card" aria-live="polite">
-      <div class="prog"><div class="prog-fill" id="progFill"></div></div>
-      <div class="step-lbl" id="stepLbl"></div>
-      <h2 class="q-title" id="qTitle"></h2>
+  <header class="hdr">
+    <a href="https://infobuyerscanada.ca/"><img src="/assets/infobuyerscanada-logo.webp" alt="InfoBuyers Canada"></a>
+    <span class="ed-pill">2027 Buyer Roadmap</span>
+  </header>
+  <main class="editorial">
+    <aside class="brief-card">
+      <img src="/assets/hero.webp" alt="Canadian residential neighborhood homes">
+      <div class="brief-body">
+        <span class="kicker">Ontario &amp; Canada Guide</span>
+        <h1>Map Your 2027 Home Buying Steps</h1>
+        <p>Answer four quick questions to organize your buying timeline, property criteria, and next steps.</p>
+        <div class="note-box">Independent buyer information portal for Ontario &amp; Canadian home shoppers.</div>
+      </div>
+    </aside>
+    <section class="quiz-card">
+      <div class="prog"><div id="progFill"></div></div>
+      <div class="step-row">
+        <span id="stepTxt">Step 1 of 5</span>
+        <button id="backBtn" type="button">Back</button>
+      </div>
+      <h2 id="qTitle"></h2>
+      <p id="qSub"></p>
       <div id="stage"></div>
-      <button type="button" class="back" id="backBtn" style="display:none">← Previous Step</button>
-      <p class="status" id="statusMsg">Ontario home buyer guidance · Privacy respected.</p>
+      <div id="liveChips" class="chip-rail"></div>
+      <div id="statusMsg" role="status" aria-live="polite"></div>
     </section>
-
-    <footer class="foot">
-      <span>© 2027 InfoBuyersCanada.ca · Ontario Buyer Resources</span>
-      <span>Toronto, Mississauga, Brampton, Oakville, Vaughan &amp; Ontario</span>
-    </footer>
-  </div>
-
+  </main>
   <script>
-    (() => {
-      const STEPS = [
-        { id: "buyerStage", label: "Step 1 of 4 · Buyer Profile", title: "Which best describes your 2027 home purchase?", opts: ["First-Time Home Buyer", "Move-Up Buyer (Selling & Buying)", "Downsizing / Rightsizing", "Relocating Within Ontario"] },
-        { id: "propertyType", label: "Step 2 of 4 · Property Focus", title: "What type of property are you targeting?", opts: ["Detached or Semi-Detached Home", "Townhouse / Freehold Townhome", "Condo / Low-Rise Suite", "Multi-Generational or Income-Suite Home"] },
-        { id: "timeline", label: "Step 3 of 4 · Target Move Window", title: "When are you planning to buy in 2027?", opts: ["Q1 2027 (Jan – Mar)", "Spring 2027 (Apr – Jun)", "Second Half of 2027", "Early Research & Financing Prep"] }
-      ];
-      const startedAt = Date.now();
-      const answers = {};
-      let idx = 0;
-      let callbackPref = "Morning";
-
-      const elFill = document.getElementById("progFill");
-      const elLbl = document.getElementById("stepLbl");
-      const elTitle = document.getElementById("qTitle");
-      const elStage = document.getElementById("stage");
-      const elBack = document.getElementById("backBtn");
-      const elStatus = document.getElementById("statusMsg");
-
-      function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
-
-      function render() {
-        clear(elStage);
-        elFill.style.width = Math.round(((idx + 1) / 4) * 100) + "%";
-        elBack.style.display = idx > 0 ? "inline-block" : "none";
-
-        if (idx < STEPS.length) {
-          const s = STEPS[idx];
-          elLbl.textContent = s.label;
-          elTitle.textContent = s.title;
-          const wrap = document.createElement("div"); wrap.className = "opts";
-          s.opts.forEach((o) => {
-            const b = document.createElement("button"); b.type = "button"; b.className = "opt";
-            const t1 = document.createElement("span"); t1.textContent = o;
-            const t2 = document.createElement("span"); t2.textContent = "→";
-            b.appendChild(t1); b.appendChild(t2);
-            b.addEventListener("click", () => { answers[s.id] = o; idx++; render(); });
-            wrap.appendChild(b);
-          });
-          elStage.appendChild(wrap);
-          return;
-        }
-
-        elLbl.textContent = "Step 4 of 4 · Buyer Contact";
-        elTitle.textContent = "Where should we follow up on your 2027 buyer roadmap?";
-        const form = document.createElement("form");
-        form.setAttribute("data-antispam-guard", "active");
-
-        const hp = document.createElement("input");
-        hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp";
-        form.appendChild(hp);
-
-        [
-          ["name", "Your Name", "text", "name", "Your full name"],
-          ["phone", "Phone Number", "tel", "tel", "Your phone number"],
-          ["city", "Target Ontario City", "text", "address-level2", "Toronto, Mississauga, Oakville..."]
-        ].forEach(([name, lbl, type, ac, ph]) => {
-          const d = document.createElement("div"); d.className = "field";
-          const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "ibc_" + name;
-          const inp = document.createElement("input"); inp.id = "ibc_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
-          d.appendChild(l); d.appendChild(inp); form.appendChild(d);
+  (() => {
+    const STEPS = [
+      { id:"buyerStage", kicker:"Buyer Stage", title:"Which buyer journey best describes your 2027 goal?", sub:"Select your current stage to tailor your checklist.", visual:true, opts:[
+        { label:"First-Time Home Buyer", desc:"Comparing down payment paths, closing costs & neighborhoods", tag:"First Home", svg:"buy-first" },
+        { label:"Move-Up / Family Upgrade", desc:"Transitioning from a condo or townhome to a larger home", tag:"Upgrade", svg:"buy-upgrade" },
+        { label:"Multi-Unit / Income Property", desc:"Evaluating duplexes, garden-suite lots or rental yield", tag:"Investment", svg:"buy-invest" },
+        { label:"Relocating Within Ontario", desc:"Comparing commuter corridors, schools & transit access", tag:"Relocation", svg:"buy-relocate" }
+      ]},
+      { id:"propertyType", kicker:"Property Type", title:"What style of property are you focusing on?", sub:"Helps narrow neighborhood and inspection priorities.", visual:false, opts:[
+        { label:"Detached House", desc:"Private yard & long-term family space" },
+        { label:"Semi-Detached or Townhouse", desc:"Balanced footprint in urban corridors" },
+        { label:"Condo Apartment or Loft", desc:"Low-maintenance city living" },
+        { label:"Comparing Multiple Options", desc:"Open to value across property types" }
+      ]},
+      { id:"readiness", kicker:"Preparation Status", title:"Where are you with mortgage pre-approval?", sub:"No credit pull required here.", visual:false, opts:[
+        { label:"Pre-Approved & Actively Shopping", desc:"Ready to evaluate listings" },
+        { label:"Gathering Documents & Comparing Lenders", desc:"Preparing file in the next 30-60 days" },
+        { label:"Building Down Payment & Credit Profile", desc:"Planning 3-9 months ahead" },
+        { label:"Early Research Phase", desc:"Learning 2027 market rules first" }
+      ]},
+      { id:"timeline", kicker:"Target Move Window", title:"When are you aiming to purchase?", sub:"Sets the pace of your roadmap.", visual:false, opts:[
+        { label:"Next 60 Days", desc:"Active winter/spring search" },
+        { label:"Spring 2027 (Mar - May)", desc:"Peak listing season target" },
+        { label:"Summer 2027 (Jun - Aug)", desc:"Mid-year closing goal" },
+        { label:"Fall / Late 2027", desc:"Longer runway preparation" }
+      ]}
+    ];
+    const TOTAL = STEPS.length + 1, startedAt = Date.now(), answers = {};
+    let idx = 0, callbackPref = "Morning";
+    const elFill = document.getElementById("progFill"), elStepTxt = document.getElementById("stepTxt"), elTitle = document.getElementById("qTitle"), elSub = document.getElementById("qSub"), elStage = document.getElementById("stage"), elBack = document.getElementById("backBtn"), elChips = document.getElementById("liveChips"), elStatus = document.getElementById("statusMsg");
+    const clear = (n) => { while (n && n.firstChild) n.removeChild(n.firstChild); };
+    function makeSvg(key) {
+      const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
+      svg.setAttribute("viewBox", "0 0 120 72"); svg.setAttribute("class", "tile-svg"); svg.setAttribute("aria-hidden", "true");
+      const add = (t, a) => { const e = document.createElementNS(NS, t); Object.entries(a).forEach(([k,v]) => e.setAttribute(k, String(v))); svg.appendChild(e); };
+      if (key === "buy-first") { add("polygon",{points:"60,12 96,34 96,60 24,60 24,34",fill:"currentColor",opacity:.18}); add("polyline",{points:"20,36 60,12 100,36",fill:"none",stroke:"currentColor","stroke-width":4}); add("rect",{x:52,y:40,width:16,height:20,rx:2,fill:"currentColor"}); }
+      else if (key === "buy-upgrade") { add("rect",{x:18,y:34,width:26,height:26,rx:2,fill:"currentColor",opacity:.3}); add("rect",{x:54,y:16,width:46,height:44,rx:3,fill:"currentColor",opacity:.85}); add("polyline",{points:"44,30 52,22 60,30",fill:"none",stroke:"currentColor","stroke-width":3}); }
+      else if (key === "buy-invest") { add("rect",{x:20,y:42,width:16,height:18,rx:2,fill:"currentColor",opacity:.4}); add("rect",{x:48,y:30,width:16,height:30,rx:2,fill:"currentColor",opacity:.65}); add("rect",{x:76,y:16,width:16,height:44,rx:2,fill:"currentColor",opacity:.9}); }
+      else { add("circle",{cx:34,cy:36,r:10,fill:"currentColor",opacity:.35}); add("circle",{cx:86,cy:36,r:12,fill:"currentColor",opacity:.88}); add("line",{x1:46,y1:36,x2:72,y2:36,stroke:"currentColor","stroke-width":3,"stroke-dasharray":"4 3"}); }
+      return svg;
+    }
+    function renderChips() {
+      clear(elChips); const ks = Object.keys(answers);
+      if (!ks.length) { const sp = document.createElement("span"); sp.className = "chip muted"; sp.textContent = "Selections appear here as you choose"; elChips.appendChild(sp); return; }
+      ks.forEach((k) => { const sp = document.createElement("span"); sp.className = "chip"; sp.textContent = answers[k]; elChips.appendChild(sp); });
+    }
+    function render() {
+      clear(elStage); renderChips();
+      elFill.style.width = Math.round(((idx + 1) / TOTAL) * 100) + "%";
+      elBack.style.display = idx > 0 ? "inline-flex" : "none";
+      if (idx < STEPS.length) {
+        const s = STEPS[idx]; elStepTxt.textContent = "Step " + (idx + 1) + " of " + TOTAL + " - " + s.kicker; elTitle.textContent = s.title; elSub.textContent = s.sub;
+        const grid = document.createElement("div"); grid.className = s.visual ? "visual-grid" : "option-grid";
+        s.opts.forEach((o) => {
+          const btn = document.createElement("button"); btn.type = "button"; btn.className = s.visual ? "visual-card" : "opt-btn";
+          if (answers[s.id] === o.label) btn.classList.add("selected");
+          if (o.svg) {
+            const media = document.createElement("div"); media.className = "card-svg-wrap"; media.appendChild(makeSvg(o.svg));
+            if (o.tag) { const tag = document.createElement("span"); tag.className = "media-tag"; tag.textContent = o.tag; media.appendChild(tag); }
+            btn.appendChild(media);
+          }
+          const body = document.createElement("div"); body.className = "card-body";
+          const t = document.createElement("div"); t.className = "card-title"; t.textContent = o.label; body.appendChild(t);
+          const d = document.createElement("div"); d.className = "card-desc"; d.textContent = o.desc; body.appendChild(d);
+          btn.appendChild(body);
+          btn.addEventListener("click", () => { answers[s.id] = o.label; idx++; render(); });
+          grid.appendChild(btn);
         });
-
-        const cbLbl = document.createElement("div"); cbLbl.style.fontSize = ".8rem"; cbLbl.style.fontWeight = "700"; cbLbl.style.marginBottom = ".35rem"; cbLbl.textContent = "Preferred Callback Window";
-        form.appendChild(cbLbl);
-        const cbRow = document.createElement("div"); cbRow.className = "cb-row";
-        ["Morning", "Afternoon"].forEach((slot) => {
-          const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn";
-          b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false");
-          b.textContent = slot;
-          b.addEventListener("click", () => {
-            callbackPref = slot;
-            cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false"));
-          });
-          cbRow.appendChild(b);
-        });
-        form.appendChild(cbRow);
-
-        const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Request My 2027 Buyer Follow-Up →";
-        form.appendChild(sub);
-
-        form.addEventListener("submit", async (e) => {
-          e.preventDefault();
-          if (hp.value || (Date.now() - startedAt) < 1200) return;
-          sub.disabled = true; sub.textContent = "Sending...";
-          const fd = Object.fromEntries(new FormData(form).entries());
-          delete fd.company_url;
-          const payload = {
-            brand: "infobuyerscanada.ca",
-            funnel: "/start/2027-home-buyer-roadmap/",
-            name: fd.name,
-            phone: fd.phone,
-            city: fd.city,
-            callbackPreference: callbackPref,
-            answers,
-            submittedAt: new Date().toISOString()
-          };
-          try {
-            await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(payload)
-            });
-          } catch (_) {}
-          sub.textContent = "Request Sent ✓";
-          elStatus.textContent = "Received. Our InfoBuyersCanada.ca team will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
-        });
-        elStage.appendChild(form);
+        elStage.appendChild(grid); return;
       }
-
-      elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
-      render();
-    })();
+      elStepTxt.textContent = "Step " + TOTAL + " of " + TOTAL + " - Final Details";
+      elTitle.textContent = "Where should we send your 2027 roadmap follow-up?"; elSub.textContent = "Enter your contact info and preferred callback window.";
+      const sum = document.createElement("div"); sum.className = "summary-panel"; sum.textContent = "Your 2027 Profile: " + Object.values(answers).join(" | "); elStage.appendChild(sum);
+      const form = document.createElement("form"); form.className = "lead-form"; form.setAttribute("data-antispam-guard", "active");
+      const hp = document.createElement("input"); hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp"; form.appendChild(hp);
+      [["name","Your Name","text","name","Full name"],["phone","Phone Number","tel","tel","Best number to reach you"],["city","Target City","text","address-level2","Toronto, Ottawa, Mississauga, Barrie..."]].forEach(([name,lbl,type,ac,ph]) => {
+        const f = document.createElement("div"); f.className = "field";
+        const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "ib_" + name;
+        const inp = document.createElement("input"); inp.id = "ib_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
+        f.appendChild(l); f.appendChild(inp); form.appendChild(f);
+      });
+      const cbLbl = document.createElement("div"); cbLbl.className = "cb-lbl"; cbLbl.textContent = "Preferred Callback Window"; form.appendChild(cbLbl);
+      const cbRow = document.createElement("div"); cbRow.className = "cb-row";
+      ["Morning","Afternoon"].forEach((slot) => {
+        const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn"; b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false"); b.textContent = slot;
+        b.addEventListener("click", () => { callbackPref = slot; cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false")); });
+        cbRow.appendChild(b);
+      });
+      form.appendChild(cbRow);
+      const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Request My 2027 Buyer Roadmap"; form.appendChild(sub);
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault(); if (hp.value || (Date.now() - startedAt) < 1200) return;
+        sub.disabled = true; sub.textContent = "Sending...";
+        const fd = Object.fromEntries(new FormData(form).entries()); delete fd.company_url;
+        try { await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({ brand:"infobuyerscanada.ca", funnel:"/start/2027-home-buyer-roadmap/", name:fd.name, phone:fd.phone, city:fd.city, callbackPreference:callbackPref, answers, submittedAt:new Date().toISOString() }) }); } catch (_) {}
+        sub.textContent = "Request Sent"; elStatus.textContent = "Received. Our InfoBuyers Canada team will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
+      });
+      elStage.appendChild(form);
+    }
+    elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
+    render();
+  })();
   </script>
 </body>
 </html>

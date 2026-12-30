@@ -1,188 +1,184 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-CA">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2027 Custom Closets, Wardrobes &amp; Pantry Organizers | ClosetDepot.ca</title>
-  <meta name="description" content="Start your 2027 custom walk-in closet, built-in wardrobe, or pantry organizer plan across Toronto and Ontario with ClosetDepot.ca." />
-  <link rel="canonical" href="https://closetdepot.ca/start/2027-custom-closets/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2027 Custom Closet Visual Planner | Closet Depot Ontario</title>
+  <meta name="description" content="Choose your 2027 custom closet style, material finish, and Ontario installation window with Closet Depot.">
+  <link rel="canonical" href="https://closetdepot.ca/start/2027-custom-closets/">
   <style>
-    :root { --bg:#f7f5f0; --surface:#ffffff; --ink:#141413; --muted:#57534e; --border:rgba(20,20,19,.13); --accent:#b45309; --primary:#141413; }
-    *, *::before, *::after { box-sizing:border-box; }
-    body { margin:0; font-family:"Inter","Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased; }
-    .wrap { max-width:680px; margin:0 auto; padding:1.5rem 1.15rem 3.5rem; }
-    .hdr { display:flex; justify-content:space-between; align-items:center; padding-bottom:1.15rem; border-bottom:1px solid var(--border); margin-bottom:2rem; }
-    .brand { display:inline-flex; align-items:center; gap:.6rem; text-decoration:none; color:var(--ink); font-weight:800; font-size:.98rem; }
-    .eyebrow { display:inline-block; font-size:.73rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:.6rem; }
-    h1 { font-family:Georgia,"Iowan Old Style",serif; font-weight:400; font-size:clamp(1.95rem,4.8vw,2.95rem); line-height:1.08; letter-spacing:-.025em; margin:0 0 .8rem; }
-    .sub { font-size:1rem; color:var(--muted); margin:0 0 1.65rem; max-width:52ch; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:clamp(1.35rem,3vw,2rem); box-shadow:0 14px 32px -22px rgba(20,20,19,.24); }
-    .prog { height:5px; background:rgba(20,20,19,.08); border-radius:999px; overflow:hidden; margin-bottom:1.15rem; }
-    .prog-fill { height:100%; width:25%; background:var(--primary); transition:width .22s ease; }
-    .step-lbl { font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:.35rem; }
-    .q-title { font-family:Georgia,serif; font-weight:400; font-size:1.4rem; margin:0 0 1.1rem; }
-    .opts { display:grid; gap:.6rem; }
-    .opt { width:100%; text-align:left; padding:.92rem 1.05rem; border-radius:9px; border:1.5px solid var(--border); background:#fcfbf8; color:var(--ink); font-family:inherit; font-size:.94rem; font-weight:600; cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
-    .opt:hover { border-color:var(--primary); background:#fff; }
-    .field { margin-bottom:.85rem; }
-    .field label { display:block; font-size:.8rem; font-weight:700; margin-bottom:.28rem; }
-    .field input { width:100%; padding:.8rem .9rem; border-radius:8px; border:1px solid #d6d3d1; font-size:.94rem; font-family:inherit; }
-    .cb-row { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin-bottom:1rem; }
-    .cb-btn { padding:.75rem; border-radius:8px; border:1.5px solid var(--border); background:#fcfbf8; font-family:inherit; font-weight:700; font-size:.88rem; cursor:pointer; color:var(--ink); }
-    .cb-btn[aria-pressed="true"] { border-color:var(--primary); background:var(--primary); color:#fff; }
-    .submit-btn { width:100%; padding:.95rem; border:0; border-radius:8px; background:var(--primary); color:#fff; font-weight:700; font-size:.96rem; cursor:pointer; }
-    .back { margin-top:.85rem; background:none; border:0; color:var(--muted); font-size:.82rem; font-weight:600; cursor:pointer; padding:0; }
-    .hp { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
-    .status { font-size:.82rem; color:var(--muted); margin:.85rem 0 0; text-align:center; }
-    .foot { margin-top:2rem; font-size:.78rem; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; }
+    :root{--bg:#faf7f2;--ink:#1e1915;--muted:#6a5f56;--gold:#b08952;--card:#ffffff;--line:#e7dfd3}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.5}
+    .topbar{background:#fff;border-bottom:1px solid var(--line);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10}
+    .brand-link{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+    .brand-link img{height:38px;width:auto;display:block;object-fit:contain}
+    .badge{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700;border:1px solid var(--line);padding:6px 12px;border-radius:999px;background:var(--bg)}
+    .wrap{max-width:960px;margin:0 auto;padding:28px 18px 60px}
+    .hero-head{text-align:center;margin-bottom:24px}
+    .hero-head h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,4vw,42px);line-height:1.15;margin:8px 0 10px;font-weight:600}
+    .hero-head p{color:var(--muted);max-width:620px;margin:0 auto;font-size:15px}
+    .shell{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 18px 45px rgba(30,25,21,.06)}
+    .prog{height:6px;background:#efe9df;border-radius:999px;overflow:hidden;margin-bottom:18px}
+    #progFill{height:100%;width:20%;background:linear-gradient(90deg,#b08952,#7c5b2e);transition:width .25s ease}
+    .step-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+    #stepTxt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
+    #backBtn{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink);cursor:pointer;display:none}
+    #qTitle{font-family:Georgia,'Times New Roman',serif;font-size:clamp(22px,3vw,30px);margin:4px 0 6px;font-weight:600}
+    #qSub{color:var(--muted);margin:0 0 20px;font-size:14px}
+    .visual-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .visual-card,.opt-btn{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;padding:0;text-align:left;cursor:pointer;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;color:var(--ink);font:inherit}
+    .visual-card:hover,.opt-btn:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 12px 24px rgba(176,137,82,.14)}
+    .visual-card.selected,.opt-btn.selected{border-color:var(--gold);box-shadow:0 0 0 2px rgba(176,137,82,.25)}
+    .card-media{position:relative;aspect-ratio:16/10;background:#efe9df;overflow:hidden}
+    .card-media img{width:100%;height:100%;object-fit:cover;display:block}
+    .media-tag{position:absolute;top:10px;left:10px;background:rgba(30,25,21,.82);color:#fff;font-size:11px;font-weight:600;padding:4px 10px;border-radius:999px}
+    .card-body{padding:14px 16px}
+    .card-title{font-weight:700;font-size:15px;margin-bottom:3px}
+    .card-desc{font-size:13px;color:var(--muted)}
+    .chip-rail{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+    .chip{font-size:12px;background:#f4ede2;color:#5c4422;padding:5px 11px;border-radius:999px;font-weight:600}
+    .chip.muted{background:#f5f3ef;color:var(--muted);font-weight:500}
+    .summary-panel{background:#faf5ec;border:1px solid #e5d5bc;border-radius:12px;padding:12px 14px;font-size:13px;margin-bottom:16px;color:#4a371b}
+    .lead-form{display:grid;gap:14px;max-width:520px}
+    .field label{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+    .field input{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:15px}
+    .cb-lbl{font-size:13px;font-weight:600;margin-bottom:6px}
+    .cb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .cb-btn{padding:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-weight:600;color:var(--ink)}
+    .cb-btn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .submit-btn{background:linear-gradient(135deg,#1e1915,#4a371b);color:#fff;border:none;border-radius:12px;padding:14px 20px;font-size:15px;font-weight:700;cursor:pointer}
+    .hp{position:absolute;left:-9999px;opacity:0;height:1px;width:1px}
+    #statusMsg{margin-top:14px;font-weight:600;color:#2b593f}
+    .foot{text-align:center;color:var(--muted);font-size:12px;margin-top:26px}
+    @media(max-width:680px){.visual-grid,.option-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="hdr">
-      <a class="brand" href="/">
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <rect width="28" height="28" rx="7" fill="#141413" />
-          <rect x="6" y="6" width="7" height="16" rx="1.5" stroke="#f7f5f0" stroke-width="1.8" />
-          <rect x="15" y="6" width="7" height="16" rx="1.5" stroke="#d6a868" stroke-width="1.8" />
-        </svg>
-        <span>ClosetDepot.ca</span>
-      </a>
-      <span style="font-size:.8rem;font-weight:700;color:var(--muted)">Toronto &amp; Ontario</span>
-    </header>
-
-    <span class="eyebrow">2027 CUSTOM STORAGE INTAKE</span>
-    <h1>Built-In Closets, Wardrobes &amp; Pantries Sized to Your Walls.</h1>
-    <p class="sub">Answer 3 quick layout questions so our Ontario millwork team can confirm fit, finish options, and 2027 scheduling.</p>
-
-    <section class="card" aria-live="polite">
-      <div class="prog"><div class="prog-fill" id="progFill"></div></div>
-      <div class="step-lbl" id="stepLbl"></div>
-      <h2 class="q-title" id="qTitle"></h2>
+  <header class="topbar">
+    <a class="brand-link" href="https://closetdepot.ca/">
+      <img src="/assets/closetdepot-logo.webp" alt="Closet Depot">
+    </a>
+    <span class="badge">2027 Studio Planner</span>
+  </header>
+  <main class="wrap">
+    <div class="hero-head">
+      <h1>Design Your 2027 Custom Closet Space</h1>
+      <p>Pick your room configuration and finish visually to connect with our Ontario fabrication team.</p>
+    </div>
+    <section class="shell">
+      <div class="prog"><div id="progFill"></div></div>
+      <div class="step-row">
+        <span id="stepTxt">Step 1 of 5</span>
+        <button id="backBtn" type="button">Back</button>
+      </div>
+      <h2 id="qTitle"></h2>
+      <p id="qSub"></p>
       <div id="stage"></div>
-      <button type="button" class="back" id="backBtn" style="display:none">← Previous Step</button>
-      <p class="status" id="statusMsg">Direct Ontario factory team · Privacy respected.</p>
+      <div id="liveChips" class="chip-rail"></div>
+      <div id="statusMsg" role="status" aria-live="polite"></div>
     </section>
-
-    <footer class="foot">
-      <span>© 2027 ClosetDepot.ca · Custom Closets &amp; Built-In Organizers</span>
-      <span>Toronto, Vaughan, Markham, Oakville &amp; Mississauga</span>
-    </footer>
-  </div>
-
+    <footer class="foot">Closet Depot &middot; Serving Toronto, Mississauga, Vaughan, Markham, Oakville, Burlington &amp; Barrie.</footer>
+  </main>
   <script>
-    (() => {
-      const STEPS = [
-        { id: "space", label: "Step 1 of 4 · Space Type", title: "Which space are you planning for 2027?", opts: ["Primary Walk-In Closet", "Reach-In / Bedroom Wardrobe", "Walk-In Pantry or Laundry", "Mudroom / Multiple Spaces"] },
-        { id: "size", label: "Step 2 of 4 · Approximate Wall Width", title: "Roughly how wide is the storage area?", opts: ["Compact (Under 6 ft)", "Standard (6 to 10 ft)", "Large Walk-In (10 to 16 ft)", "Multi-Wall / Not Measured Yet"] },
-        { id: "timeline", label: "Step 3 of 4 · Target Timing", title: "When would you like installation completed?", opts: ["January – February 2027", "Spring 2027", "Later in 2027", "Planning Ahead"] }
-      ];
-      const startedAt = Date.now();
-      const answers = {};
-      let idx = 0;
-      let callbackPref = "Morning";
-
-      const elFill = document.getElementById("progFill");
-      const elLbl = document.getElementById("stepLbl");
-      const elTitle = document.getElementById("qTitle");
-      const elStage = document.getElementById("stage");
-      const elBack = document.getElementById("backBtn");
-      const elStatus = document.getElementById("statusMsg");
-
-      function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
-
-      function render() {
-        clear(elStage);
-        elFill.style.width = Math.round(((idx + 1) / 4) * 100) + "%";
-        elBack.style.display = idx > 0 ? "inline-block" : "none";
-
-        if (idx < STEPS.length) {
-          const s = STEPS[idx];
-          elLbl.textContent = s.label;
-          elTitle.textContent = s.title;
-          const wrap = document.createElement("div"); wrap.className = "opts";
-          s.opts.forEach((o) => {
-            const b = document.createElement("button"); b.type = "button"; b.className = "opt";
-            const t1 = document.createElement("span"); t1.textContent = o;
-            const t2 = document.createElement("span"); t2.textContent = "→";
-            b.appendChild(t1); b.appendChild(t2);
-            b.addEventListener("click", () => { answers[s.id] = o; idx++; render(); });
-            wrap.appendChild(b);
-          });
-          elStage.appendChild(wrap);
-          return;
-        }
-
-        elLbl.textContent = "Step 4 of 4 · Contact Details";
-        elTitle.textContent = "Where should we send your closet plan details?";
-        const form = document.createElement("form");
-        form.setAttribute("data-antispam-guard", "active");
-
-        const hp = document.createElement("input");
-        hp.type = "text"; hp.name = "website_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp";
-        form.appendChild(hp);
-
-        [
-          ["name", "Full Name", "text", "name", "Your full name"],
-          ["phone", "Phone Number", "tel", "tel", "Your phone number"],
-          ["city", "City or Postal Code", "text", "postal-code", "Toronto, Vaughan, Oakville..."]
-        ].forEach(([name, lbl, type, ac, ph]) => {
-          const d = document.createElement("div"); d.className = "field";
-          const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "cd_" + name;
-          const inp = document.createElement("input"); inp.id = "cd_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
-          d.appendChild(l); d.appendChild(inp); form.appendChild(d);
+  (() => {
+    const STEPS = [
+      { id:"space", kicker:"Closet Style", title:"Which custom storage space are you upgrading?", sub:"Tap the layout that matches your room.", visual:true, opts:[
+        { label:"Walk-In Closet + Island", desc:"Dressing suite with double hanging & center drawers", tag:"Most Popular", img:"/assets/studio/type-walkin-island.webp" },
+        { label:"Full-Back Built-In Reach-In", desc:"Floor-to-ceiling shelving with clean panel backing", tag:"Bedroom", img:"/assets/studio/type-fullback-builtin.webp" },
+        { label:"Mudroom & Entryway Lockers", desc:"Bench seating, coat cubbies & boot trays", tag:"Entryway", img:"/assets/studio/type-mudroom-lockers.webp" },
+        { label:"Wall Unit & Hidden Storage", desc:"Integrated cabinetry for living, pantry or office", tag:"Multi-Room", img:"/assets/studio/type-hidden-storage.webp" }
+      ]},
+      { id:"material", kicker:"Material Finish", title:"Select your preferred cabinet finish", sub:"Shop-finished materials built for Ontario homes.", visual:true, opts:[
+        { label:"Canadian Melamine", desc:"Durable matte or textured woodgrain panels", tag:"Value Tier", img:"/assets/studio/mat-canadian-melamine.webp" },
+        { label:"Birch Plywood Box", desc:"Heavy-duty hardwood core with clean edge banding", tag:"Structural", img:"/assets/studio/mat-birch-plywood.webp" },
+        { label:"Sprayed Shaker Doors", desc:"Factory-lacquered doors with soft-close hardware", tag:"Designer", img:"/assets/studio/mat-sprayed-shaker.webp" },
+        { label:"Luxury Walnut & Glass", desc:"Fluted or clear glass fronts with warm walnut tones", tag:"Showroom", img:"/assets/studio/mat-luxury-walnut-glass.webp" }
+      ]},
+      { id:"rooms", kicker:"Project Size", title:"How many spaces are part of this project?", sub:"Multi-room installations can be scheduled together.", visual:false, opts:[
+        { label:"Single Primary Walk-In", desc:"Focused suite layout with custom drawers" },
+        { label:"2 to 3 Closets / Mudroom", desc:"Primary + hallway or mudroom package" },
+        { label:"Whole-Home Storage Package", desc:"Bedrooms, pantry, laundry & entryway" },
+        { label:"New Build / Renovation Fit-Out", desc:"Coordinating with active site schedule" }
+      ]},
+      { id:"timeline", kicker:"Target Window", title:"When would you like installation scheduled?", sub:"Helps our shop plan fabrication lead time.", visual:false, opts:[
+        { label:"January - February 2027", desc:"Immediate fabrication queue" },
+        { label:"March - April 2027", desc:"Early spring installation" },
+        { label:"May - June 2027", desc:"Late spring / early summer" },
+        { label:"Second Half of 2027", desc:"Planning ahead for later in the year" }
+      ]}
+    ];
+    const TOTAL = STEPS.length + 1, startedAt = Date.now(), answers = {};
+    let idx = 0, callbackPref = "Morning";
+    const elFill = document.getElementById("progFill"), elStepTxt = document.getElementById("stepTxt"), elTitle = document.getElementById("qTitle"), elSub = document.getElementById("qSub"), elStage = document.getElementById("stage"), elBack = document.getElementById("backBtn"), elChips = document.getElementById("liveChips"), elStatus = document.getElementById("statusMsg");
+    const clear = (n) => { while (n && n.firstChild) n.removeChild(n.firstChild); };
+    function renderChips() {
+      clear(elChips);
+      const ks = Object.keys(answers);
+      if (!ks.length) { const sp = document.createElement("span"); sp.className = "chip muted"; sp.textContent = "Selections appear here as you choose"; elChips.appendChild(sp); return; }
+      ks.forEach((k) => { const sp = document.createElement("span"); sp.className = "chip"; sp.textContent = answers[k]; elChips.appendChild(sp); });
+    }
+    function render() {
+      clear(elStage); renderChips();
+      elFill.style.width = Math.round(((idx + 1) / TOTAL) * 100) + "%";
+      elBack.style.display = idx > 0 ? "inline-flex" : "none";
+      if (idx < STEPS.length) {
+        const s = STEPS[idx];
+        elStepTxt.textContent = "Step " + (idx + 1) + " of " + TOTAL + " - " + s.kicker;
+        elTitle.textContent = s.title; elSub.textContent = s.sub;
+        const grid = document.createElement("div"); grid.className = s.visual ? "visual-grid" : "option-grid";
+        s.opts.forEach((o) => {
+          const btn = document.createElement("button"); btn.type = "button"; btn.className = s.visual ? "visual-card" : "opt-btn";
+          if (answers[s.id] === o.label) btn.classList.add("selected");
+          if (o.img) {
+            const media = document.createElement("div"); media.className = "card-media";
+            const img = document.createElement("img"); img.src = o.img; img.alt = o.label; media.appendChild(img);
+            if (o.tag) { const tag = document.createElement("span"); tag.className = "media-tag"; tag.textContent = o.tag; media.appendChild(tag); }
+            btn.appendChild(media);
+          }
+          const body = document.createElement("div"); body.className = "card-body";
+          const t = document.createElement("div"); t.className = "card-title"; t.textContent = o.label; body.appendChild(t);
+          const d = document.createElement("div"); d.className = "card-desc"; d.textContent = o.desc; body.appendChild(d);
+          btn.appendChild(body);
+          btn.addEventListener("click", () => { answers[s.id] = o.label; idx++; render(); });
+          grid.appendChild(btn);
         });
-
-        const cbLbl = document.createElement("div"); cbLbl.style.fontSize = ".8rem"; cbLbl.style.fontWeight = "700"; cbLbl.style.marginBottom = ".35rem"; cbLbl.textContent = "Preferred Callback Window";
-        form.appendChild(cbLbl);
-        const cbRow = document.createElement("div"); cbRow.className = "cb-row";
-        ["Morning", "Afternoon"].forEach((slot) => {
-          const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn";
-          b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false");
-          b.textContent = slot;
-          b.addEventListener("click", () => {
-            callbackPref = slot;
-            cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false"));
-          });
-          cbRow.appendChild(b);
-        });
-        form.appendChild(cbRow);
-
-        const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Send My 2027 Closet Inquiry →";
-        form.appendChild(sub);
-
-        form.addEventListener("submit", async (e) => {
-          e.preventDefault();
-          if (hp.value || (Date.now() - startedAt) < 1200) return;
-          sub.disabled = true; sub.textContent = "Sending...";
-          const fd = Object.fromEntries(new FormData(form).entries());
-          delete fd.website_url;
-          const payload = {
-            brand: "closetdepot.ca",
-            funnel: "/start/2027-custom-closets/",
-            name: fd.name,
-            phone: fd.phone,
-            city: fd.city,
-            callbackPreference: callbackPref,
-            answers,
-            submittedAt: new Date().toISOString()
-          };
-          try {
-            await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(payload)
-            });
-          } catch (_) {}
-          sub.textContent = "Inquiry Sent ✓";
-          elStatus.textContent = "Received. Our ClosetDepot.ca team will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
-        });
-        elStage.appendChild(form);
+        elStage.appendChild(grid); return;
       }
-
-      elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
-      render();
-    })();
+      elStepTxt.textContent = "Step " + TOTAL + " of " + TOTAL + " - Final Details";
+      elTitle.textContent = "Where should Closet Depot follow up?";
+      elSub.textContent = "Enter your contact info and preferred callback window.";
+      const sum = document.createElement("div"); sum.className = "summary-panel"; sum.textContent = "Your 2027 Profile: " + Object.values(answers).join(" | "); elStage.appendChild(sum);
+      const form = document.createElement("form"); form.className = "lead-form"; form.setAttribute("data-antispam-guard", "active");
+      const hp = document.createElement("input"); hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp"; form.appendChild(hp);
+      [["name","Your Name","text","name","Full name"],["phone","Phone Number","tel","tel","Best number to reach you"],["city","Project City","text","address-level2","Toronto, Mississauga, Oakville, Vaughan..."]].forEach(([name,lbl,type,ac,ph]) => {
+        const f = document.createElement("div"); f.className = "field";
+        const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "cd_" + name;
+        const inp = document.createElement("input"); inp.id = "cd_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
+        f.appendChild(l); f.appendChild(inp); form.appendChild(f);
+      });
+      const cbLbl = document.createElement("div"); cbLbl.className = "cb-lbl"; cbLbl.textContent = "Preferred Callback Window"; form.appendChild(cbLbl);
+      const cbRow = document.createElement("div"); cbRow.className = "cb-row";
+      ["Morning","Afternoon"].forEach((slot) => {
+        const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn"; b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false"); b.textContent = slot;
+        b.addEventListener("click", () => { callbackPref = slot; cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false")); });
+        cbRow.appendChild(b);
+      });
+      form.appendChild(cbRow);
+      const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Send My 2027 Closet Inquiry"; form.appendChild(sub);
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault(); if (hp.value || (Date.now() - startedAt) < 1200) return;
+        sub.disabled = true; sub.textContent = "Sending...";
+        const fd = Object.fromEntries(new FormData(form).entries()); delete fd.company_url;
+        try { await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({ brand:"closetdepot.ca", funnel:"/start/2027-custom-closets/", name:fd.name, phone:fd.phone, city:fd.city, callbackPreference:callbackPref, answers, submittedAt:new Date().toISOString() }) }); } catch (_) {}
+        sub.textContent = "Request Sent"; elStatus.textContent = "Received. Our Closet Depot team will reach out during your preferred " + callbackPref.toLowerCase() + " window.";
+      });
+      elStage.appendChild(form);
+    }
+    elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
+    render();
+  })();
   </script>
 </body>
 </html>
