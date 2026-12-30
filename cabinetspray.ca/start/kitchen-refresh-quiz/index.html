@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kitchen Cabinet Refresh Visual Quiz | CabinetSpray</title>
+  <meta name="description" content="Choose your cabinet colour direction and kitchen layout in 5 quick visual steps with CabinetSpray." />
+  <link rel="canonical" href="https://cabinetspray.ca/start/kitchen-refresh-quiz/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5Z466JKB');</script>
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2456916581456752');fbq('track','PageView');</script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2456916581456752&ev=PageView&noscript=1" alt="" /></noscript>
+  <style>
+    :root {
+      --bg:#F5F7F5; --surface:#FFFFFF; --ink:#17211E; --muted:#52605B;
+      --border:#DDE5E1; --accent:#2F6655; --accent-dark:#224D40; --soft:#EAF2EE;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Plus Jakarta Sans',system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased; }
+    .hdr { background:#FFFFFF; border-bottom:1px solid var(--border); }
+    .hdr-in { max-width:700px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:center; }
+    .hdr img { height:40px; width:auto; display:block; }
+    .wrap { max-width:700px; margin:0 auto; padding:26px 16px 56px; }
+    .intro { text-align:center; margin-bottom:22px; }
+    .pill { display:inline-block; font-size:.74rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); background:var(--soft); padding:6px 12px; border-radius:999px; margin-bottom:12px; }
+    h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(2rem,4.5vw,2.75rem); font-weight:700; line-height:1.1; margin-bottom:10px; }
+    .intro p { color:var(--muted); font-size:.96rem; max-width:540px; margin:0 auto; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:22px; padding:24px; box-shadow:0 16px 40px rgba(23,33,30,.06); }
+    .prog-wrap { margin-bottom:18px; }
+    .prog-meta { display:flex; justify-content:space-between; font-size:.74rem; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); margin-bottom:8px; }
+    .prog-track { height:7px; background:var(--soft); border-radius:999px; overflow:hidden; }
+    .prog-fill { height:100%; width:20%; background:var(--accent); border-radius:999px; transition:width .25s ease; }
+    .q-step { display:none; }
+    .q-step.active { display:block; animation:fadeIn .2s ease; }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(4px)} to{opacity:1;transform:translateY(0)} }
+    .q-title { font-family:'Cormorant Garamond',serif; font-size:1.65rem; font-weight:700; margin-bottom:6px; text-align:center; }
+    .q-why { font-size:.85rem; color:var(--muted); margin-bottom:18px; text-align:center; }
+    .photo-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    @media(max-width:460px){ .photo-grid { grid-template-columns:1fr; } }
+    .p-card { border:1.5px solid var(--border); border-radius:16px; overflow:hidden; background:#fff; cursor:pointer; padding:0; text-align:left; transition:all .16s ease; }
+    .p-card:hover, .p-card.selected { border-color:var(--accent); box-shadow:0 10px 24px rgba(47,102,85,.18); transform:translateY(-2px); }
+    .p-card img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
+    .p-card strong { display:block; padding:11px 12px 3px; font-size:.92rem; color:var(--ink); }
+    .p-card span { display:block; padding:0 12px 12px; font-size:.78rem; color:var(--muted); }
+    .opt-list { display:grid; gap:10px; }
+    .opt-grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .opt-btn { width:100%; text-align:left; padding:15px 16px; border:1.5px solid var(--border); border-radius:14px; background:#fff; font-size:.94rem; font-weight:600; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
+    .opt-btn:hover, .opt-btn.selected { border-color:var(--accent); background:var(--soft); }
+    .back-link { margin-top:16px; background:none; border:none; color:var(--muted); font-size:.84rem; font-weight:600; cursor:pointer; }
+    .field { margin-bottom:13px; }
+    .field label { display:block; font-size:.82rem; font-weight:700; margin-bottom:5px; }
+    .field input { width:100%; padding:13px 14px; border:1.5px solid var(--border); border-radius:12px; font-family:inherit; font-size:.95rem; }
+    .field input:focus { outline:none; border-color:var(--accent); }
+    .time-toggle { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .time-btn { padding:12px; border:1.5px solid var(--border); border-radius:12px; background:#fff; font-weight:700; cursor:pointer; }
+    .time-btn.active { border-color:var(--accent); background:var(--accent); color:#fff; }
+    .submit-btn { width:100%; padding:16px; border:none; border-radius:14px; background:var(--accent); color:#fff; font-size:1rem; font-weight:700; cursor:pointer; margin-top:6px; }
+    .submit-btn:hover { background:var(--accent-dark); }
+    .err { display:none; color:#B91C1C; background:#FEF2F2; border:1px solid #FECACA; padding:10px 12px; border-radius:10px; font-size:.85rem; margin-bottom:12px; }
+    .hp { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
+    .success { display:none; }
+    .success h3 { font-family:'Cormorant Garamond',serif; font-size:1.75rem; margin-bottom:8px; }
+    .success ul { margin:14px 0 0 18px; color:var(--muted); font-size:.9rem; }
+    .steps-sec { margin-top:30px; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    @media(max-width:600px){ .steps-sec, .opt-grid-2 { grid-template-columns:1fr; } }
+    .mini { background:#fff; border:1px solid var(--border); border-radius:16px; padding:18px; }
+    .mini strong { display:block; font-size:.92rem; margin-bottom:4px; }
+    .mini p { font-size:.84rem; color:var(--muted); }
+    footer { max-width:700px; margin:0 auto; padding:20px 16px 36px; text-align:center; font-size:.8rem; color:var(--muted); }
+    footer a { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5Z466JKB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <header class="hdr">
+    <div class="hdr-in">
+      <img src="/assets/cabinetspray-logo.webp" alt="CabinetSpray" width="160" height="40" />
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <span class="pill">Factory-Finish Cabinet Refinishing</span>
+      <h1>Find the Right Satin Finish for Your Existing Kitchen Cabinets</h1>
+      <p>Keep the kitchen layout you already like and upgrade the doors, frames, and colour with a smooth factory-applied finish. Tap your preferred style below.</p>
+    </div>
+
+    <div class="card" id="quizCard">
+      <div class="prog-wrap">
+        <div class="prog-meta"><span id="progLabel">Step 1 of 5</span><span id="progPct">20%</span></div>
+        <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+      </div>
+
+      <form id="funnelForm" data-antispam-guard novalidate>
+        <input class="hp" type="text" id="company_website_hp" name="company_website" tabindex="-1" autocomplete="off" />
+
+        <div class="q-step active" data-step="1">
+          <h2 class="q-title">Which cabinet finish direction catches your eye?</h2>
+          <p class="q-why">Why we ask: helps us prepare matching colour and sheen samples for your kitchen.</p>
+          <div class="photo-grid">
+            <button type="button" class="p-card" data-key="finish" data-choice="Warm Matte White Shaker">
+              <img src="/images/2027/factory-matte-white-shaker.jpg" alt="Factory Matte White Shaker Cabinets" loading="eager" />
+              <strong>Matte White Shaker</strong>
+              <span>Bright, timeless satin-matte look</span>
+            </button>
+            <button type="button" class="p-card" data-key="finish" data-choice="Two-Tone Sage Island">
+              <img src="/images/2027/two-tone-sage-island.jpg" alt="Two-Tone Sage Green Kitchen Island" loading="eager" />
+              <strong>Two-Tone Sage Island</strong>
+              <span>Soft neutral perimeter + sage accent</span>
+            </button>
+            <button type="button" class="p-card" data-key="finish" data-choice="Modern Condo Kitchen Refresh">
+              <img src="/images/2027/toronto-condo-kitchen-refresh.jpg" alt="Modern Condo Kitchen Refinishing" loading="eager" />
+              <strong>Condo Kitchen Refresh</strong>
+              <span>Clean contemporary colour update</span>
+            </button>
+            <button type="button" class="p-card" data-key="finish" data-choice="Smooth Satin Door Refinishing">
+              <img src="/images/2027/satin-cabinet-door-closeup.jpg" alt="Factory-Smooth Satin Cabinet Door Finish" loading="eager" />
+              <strong>Custom Satin Finish</strong>
+              <span>Smooth factory-grade door coating</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="q-step" data-step="2">
+          <h2 class="q-title">What are you looking to update?</h2>
+          <p class="q-why">Why we ask: helps determine prep steps, door count, and shop finishing time.</p>
+          <div class="opt-list">
+            <button type="button" class="opt-btn" data-key="scope" data-choice="Keep cabinets and change colour">Keep current cabinets and change colour <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="scope" data-choice="Refresh worn or yellowing finish">Refresh worn, chipped, or dated finish <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="scope" data-choice="Two-tone kitchen and island update">Create a two-tone kitchen and island look <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="scope" data-choice="Not sure yet — want finish advice">Not sure yet — want finish guidance <span>&rarr;</span></button>
+          </div>
+          <button type="button" class="back-link" data-back>&larr; Previous step</button>
+        </div>
+
+        <div class="q-step" data-step="3">
+          <h2 class="q-title">Roughly how large is the kitchen?</h2>
+          <p class="q-why">Why we ask: gives us a clear sense of door and drawer fronts before we call.</p>
+          <div class="opt-list">
+            <button type="button" class="opt-btn" data-key="kitchen_size" data-choice="Condo or compact kitchen">Condo or compact kitchen <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="kitchen_size" data-choice="Standard family kitchen">Standard family kitchen <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="kitchen_size" data-choice="Large kitchen with island">Large kitchen with island <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="kitchen_size" data-choice="Kitchen plus bathroom vanities">Kitchen plus vanities or built-ins <span>&rarr;</span></button>
+          </div>
+          <button type="button" class="back-link" data-back>&larr; Previous step</button>
+        </div>
+
+        <div class="q-step" data-step="4">
+          <h2 class="q-title">Which city is your home in?</h2>
+          <p class="q-why">Why we ask: confirms pickup, shop finishing, and on-site scheduling in your area.</p>
+          <div class="opt-grid-2">
+            <button type="button" class="opt-btn" data-key="city" data-choice="Toronto">Toronto <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="city" data-choice="Scarborough">Scarborough <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="city" data-choice="Markham">Markham <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="city" data-choice="Richmond Hill">Richmond Hill <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="city" data-choice="Vaughan">Vaughan <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="city" data-choice="Mississauga">Mississauga <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="city" data-choice="Pickering / Ajax">Pickering / Ajax <span>&rarr;</span></button>
+            <button type="button" class="opt-btn" data-key="city" data-choice="Another nearby city">Another city <span>&rarr;</span></button>
+          </div>
+          <button type="button" class="back-link" data-back>&larr; Previous step</button>
+        </div>
+
+        <div class="q-step" data-step="5">
+          <h2 class="q-title">Where should CabinetSpray reach you?</h2>
+          <p class="q-why">Final step. Have a couple of quick kitchen photos handy for when we connect.</p>
+          <div id="formErr" class="err" role="alert"></div>
+          <div class="field">
+            <label for="leadName">Full Name *</label>
+            <input id="leadName" name="name" type="text" required autocomplete="name" placeholder="Your full name" />
+          </div>
+          <div class="field">
+            <label for="leadPhone">Phone Number *</label>
+            <input id="leadPhone" name="phone" type="tel" required autocomplete="tel" placeholder="Your phone number" />
+          </div>
+          <div class="field">
+            <label for="leadEmail">Email Address</label>
+            <input id="leadEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label>Preferred Call Window</label>
+            <div class="time-toggle">
+              <button type="button" class="time-btn active" data-time="Morning" aria-pressed="true">Morning</button>
+              <button type="button" class="time-btn" data-time="Afternoon" aria-pressed="false">Afternoon</button>
+            </div>
+          </div>
+          <button type="submit" id="submitBtn" class="submit-btn">Send My Finish Selections</button>
+          <button type="button" class="back-link" data-back>&larr; Previous step</button>
+        </div>
+      </form>
+
+      <div id="successBox" class="success" role="status">
+        <h3>Your kitchen refresh details are in.</h3>
+        <p style="color:var(--muted);font-size:.93rem;">The CabinetSpray team will follow up during your preferred window to review your door count, colour options, and next steps.</p>
+        <ul id="answerSummary"></ul>
+      </div>
+    </div>
+
+    <section class="steps-sec">
+      <div class="mini"><strong>1. Doors Finished In-Shop</strong><p>Doors and drawer fronts are removed, cleaned, sanded, primed, and coated in a controlled spray booth.</p></div>
+      <div class="mini"><strong>2. Clean On-Site Prep</strong><p>Frames and panels are carefully masked so your countertops, appliances, and floors stay protected.</p></div>
+      <div class="mini"><strong>3. Smooth Re-Install</strong><p>Doors return cured, smooth, and aligned so your kitchen feels brand new without demolition.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 CabinetSpray &middot; <a href="https://cabinetspray.ca/privacy-policy/">Privacy Policy</a></span>
+  </footer>
+<script>
+(function(){
+  const INTAKE_URL = "https://portfolio-lead-intake.saieashh.workers.dev/api/lead";
+  const DOMAIN = "cabinetspray.ca";
+  const BRAND = "CabinetSpray";
+  const FUNNEL = "kitchen-refresh-quiz";
+  const PIXEL_ID = "2456916581456752";
+
+  const qs = new URLSearchParams(window.location.search);
+  const attrib = {
+    utm_source: qs.get('utm_source') || '',
+    utm_medium: qs.get('utm_medium') || '',
+    utm_campaign: qs.get('utm_campaign') || '',
+    utm_content: qs.get('utm_content') || '',
+    utm_term: qs.get('utm_term') || '',
+    utm_id: qs.get('utm_id') || '',
+    fbclid: qs.get('fbclid') || '',
+    campaign_id: qs.get('campaign_id') || qs.get('utm_campaign') || '',
+    adset_id: qs.get('adset_id') || qs.get('fbc_id') || qs.get('utm_term') || '',
+    ad_id: qs.get('ad_id') || qs.get('h_ad_id') || qs.get('utm_content') || '',
+    fbc_id: qs.get('fbc_id') || '',
+    h_ad_id: qs.get('h_ad_id') || ''
+  };
+
+  const steps = Array.from(document.querySelectorAll('.q-step'));
+  const totalSteps = steps.length;
+  const answers = {};
+  let current = 0;
+  let submitting = false;
+  let leadFired = false;
+  let callTime = 'Morning';
+
+  const progFill = document.getElementById('progFill');
+  const progLabel = document.getElementById('progLabel');
+  const progPct = document.getElementById('progPct');
+  const formEl = document.getElementById('funnelForm');
+  const errBox = document.getElementById('formErr');
+  const successBox = document.getElementById('successBox');
+  const summaryEl = document.getElementById('answerSummary');
+  const submitBtn = document.getElementById('submitBtn');
+
+  function showStep(idx) {
+    current = Math.max(0, Math.min(idx, totalSteps - 1));
+    steps.forEach((s, i) => {
+      s.classList.toggle('active', i === current);
+      s.setAttribute('aria-hidden', i === current ? 'false' : 'true');
+    });
+    const pct = Math.round(((current + 1) / totalSteps) * 100);
+    if (progFill) progFill.style.width = pct + '%';
+    if (progLabel) progLabel.textContent = 'Step ' + (current + 1) + ' of ' + totalSteps;
+    if (progPct) progPct.textContent = pct + '%';
+  }
+
+  document.querySelectorAll('[data-choice]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-key');
+      const val = btn.getAttribute('data-choice');
+      answers[key] = val;
+      btn.closest('.q-step').querySelectorAll('[data-choice]').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      if (btn.getAttribute('data-noadvance') !== 'true') {
+        setTimeout(() => showStep(current + 1), 160);
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-back]').forEach(btn => {
+    btn.addEventListener('click', () => showStep(current - 1));
+  });
+
+  document.querySelectorAll('[data-next]').forEach(btn => {
+    btn.addEventListener('click', () => showStep(current + 1));
+  });
+
+  document.querySelectorAll('[data-scroll-quiz]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.getElementById('quizCard');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  });
+
+  document.querySelectorAll('.time-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      callTime = btn.getAttribute('data-time') || 'Morning';
+      document.querySelectorAll('.time-btn').forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+    });
+  });
+
+  if (formEl) {
+    formEl.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (submitting) return;
+      errBox.textContent = '';
+      errBox.style.display = 'none';
+
+      const hp = (document.getElementById('company_website_hp') || {}).value || '';
+      if (hp.trim()) return;
+
+      const name = (document.getElementById('leadName') || {}).value?.trim() || '';
+      const phone = (document.getElementById('leadPhone') || {}).value?.trim() || '';
+      const email = (document.getElementById('leadEmail') || {}).value?.trim() || '';
+      const biz = (document.getElementById('leadBiz') || {}).value?.trim() || '';
+      const cityInput = (document.getElementById('leadCity') || {}).value?.trim() || '';
+      const notes = (document.getElementById('leadNotes') || {}).value?.trim() || '';
+
+      const digits = phone.replace(/\D/g, '');
+      if (!name || digits.length < 10) {
+        errBox.textContent = 'Please enter your name and a valid 10-digit phone number.';
+        errBox.style.display = 'block';
+        return;
+      }
+
+      submitting = true;
+      const origText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+
+      const attemptId = 'att_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+      const payload = {
+        name,
+        phone,
+        email,
+        domain: DOMAIN,
+        brand: BRAND,
+        city: cityInput || answers.city || 'Toronto',
+        project_type: answers.scope || answers.finish || answers.trade || "Kitchen Cabinet Refinishing",
+        source_url: window.location.href,
+        attempt_id: attemptId,
+        utm: attrib,
+        fields: Object.assign({}, answers, {
+          funnel: FUNNEL,
+          preferred_call_time: callTime,
+          business_name: biz,
+          notes: notes,
+          campaign_id: attrib.campaign_id,
+          adset_id: attrib.adset_id,
+          ad_id: attrib.ad_id
+        })
+      };
+
+      try {
+        const res = await fetch(INTAKE_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json().catch(() => ({}));
+        const leadId = data.id || data.lead_id || data.leadId || '';
+        if (!res.ok || data.ignored || !String(leadId).startsWith('ld_')) {
+          throw new Error(data.error || 'Unable to confirm submission. Please try again.');
+        }
+
+        if (!leadFired && typeof window.fbq === 'function' && PIXEL_ID) {
+          leadFired = true;
+          window.fbq('track', 'Lead', { content_name: FUNNEL, content_category: BRAND }, { eventID: attemptId });
+        }
+        if (window.dataLayer) {
+          window.dataLayer.push({ event: 'lead_submitted', funnel: FUNNEL, domain: DOMAIN, lead_id: leadId });
+        }
+
+        if (summaryEl) {
+          const items = Object.entries(answers).map(([k, v]) => '<li><strong>' + k.replace(/_/g,' ') + ':</strong> ' + String(v).replace(/</g,'&lt;') + '</li>');
+          items.push('<li><strong>Preferred call time:</strong> ' + callTime + '</li>');
+          summaryEl.innerHTML = items.join('');
+        }
+        formEl.style.display = 'none';
+        document.querySelector('.prog-wrap').style.display = 'none';
+        successBox.style.display = 'block';
+      } catch (err) {
+        errBox.textContent = err.message || 'Connection issue. Your answers are saved — please try again.';
+        errBox.style.display = 'block';
+        submitting = false;
+        submitBtn.disabled = false;
+        submitBtn.textContent = origText;
+      }
+    });
+  }
+
+  showStep(0);
+})();
+</script>
+</body>
+</html>

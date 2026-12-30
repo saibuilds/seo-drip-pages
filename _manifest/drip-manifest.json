@@ -13752,8 +13752,37 @@
       "path": "/start/basement-suite-planner/",
       "url": "https://djcustomreno.ca/start/basement-suite-planner/",
       "updated": "2026-12-30"
+    },
+    {
+      "domain": "djcustomreno.ca",
+      "path": "/start/whole-home-case-study/",
+      "published": "2026-12-30",
+      "ticket": "MAR-398",
+      "type": "meta-ad-replica-funnel"
+    },
+    {
+      "domain": "creativemarketinginc.ca",
+      "path": "/start/contractor-lead-blueprint/",
+      "published": "2026-12-30",
+      "ticket": "MAR-398",
+      "type": "meta-ad-replica-funnel"
+    },
+    {
+      "domain": "closetnorth.ca",
+      "path": "/start/closet-transformation-quiz/",
+      "published": "2026-12-30",
+      "ticket": "MAR-398",
+      "type": "meta-ad-replica-funnel"
+    },
+    {
+      "domain": "cabinetspray.ca",
+      "path": "/start/kitchen-refresh-quiz/",
+      "published": "2026-12-30",
+      "ticket": "MAR-398",
+      "type": "meta-ad-replica-funnel"
     }
   ],
-  "total": 1519,
-  "updatedAt": "2026-12-30T16:30:57.856Z"
+  "total": 1523,
+  "updatedAt": "2026-12-30T16:30:57.856Z",
+  "updated": "2026-12-30T16:52:03.106Z"
 }
