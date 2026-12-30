@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://refinishdepot.ca/start/2027-cabinet-refinishing/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5Z466JKB');</script>
   <!-- End Google Tag Manager -->
@@ -115,11 +115,15 @@
   .hp-field { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
   footer { text-align:center; padding:20px 16px 26px; font-size:.8rem; color:var(--muted); border-top:1px solid var(--border); background:#FFFFFF; }
 
-      :root { --bg:#FDFBF7; --surface:#FFFFFF; --ink:#1F1916; --muted:#5C524C; --accent:#B45309; --accent-soft:#FEF3C7; --ok:#15803D; --ok-soft:#F0FDF4; --border:#E7DDD2; --hero-bg:#291F1A; --hero-ink:#FDFBF7; }
-      body { font-family:'Inter',system-ui,sans-serif; }
-      h1, .step-q { font-family:'Fraunces',Georgia,serif; font-weight:700; }
-      .nav-bar { background:#291F1A; color:#FDFBF7; border-bottom:1px solid #44352E; }
-      .live-pill { background:rgba(254,243,199,.16); border:1px solid rgba(251,191,36,.45); color:#FDE68A; }
+      :root { --bg:#FAF9F6; --surface:#FFFFFF; --ink:#111827; --muted:#4B5563; --accent:#C25E28; --accent-soft:#FFF7ED; --ok:#0F766E; --ok-soft:#F0FDFA; --border:#E5E7EB; --hero-bg:#FAF9F6; --hero-ink:#111827; }
+      body { font-family:'Plus Jakarta Sans',system-ui,sans-serif; background:radial-gradient(circle at top left,#FFFFFF 0%,#FAF9F6 55%,#F3F4F6 100%); }
+      h1 { font-weight:800; letter-spacing:-.035em; }
+      .step-q { font-weight:800; letter-spacing:-.02em; }
+      .nav-bar { background:#FFFFFF; color:#111827; border-bottom:1px solid #E6E8EC; }
+      .brand img { border-radius:0; }
+      .live-pill { background:#FFF7ED; border:1px solid #FDBA74; color:#9A3412; }
+      .quiz-card { border-radius:22px; box-shadow:0 20px 48px -22px rgba(17,24,39,.16); }
+      .hero-photo { height:270px; border-radius:18px; }
     </style>
 </head>
 <body>
@@ -136,7 +140,7 @@
       <span class="eyebrow">2K Industrial Cabinet Refinishing</span>
       <h1>Transform Dated Cabinetry With Shop-Cured 2K Finishes</h1>
       <p class="hero-sub">Our doors are removed, prepped, and cured off-site in a dust-controlled booth for a durable wipe-clean finish.</p>
-      <img class="hero-photo" src="/assets/hero.webp" alt="RefinishDepot.ca" />
+      <img class="hero-photo" src="/assets/colours/white-dove.webp" alt="RefinishDepot.ca" />
       <ul class="trust-list">
         <li><span class="trust-chk">&#10003;</span><span>Catalyzed 2K coatings engineered for daily kitchen wear</span></li>
         <li><span class="trust-chk">&#10003;</span><span>Doors cured off-site while frames are masked cleanly</span></li>
@@ -145,55 +149,64 @@
     </div>
     <div>
     <section class="quiz-card" aria-label="2027 Cabinet Refinishing Qualifier">
-      <div class="quiz-kicker">Craftsman Finish Planner</div>
-      <div class="quiz-title">Pick Your Cabinet Refinishing Scope</div>
+      <div class="quiz-kicker">2027 Studio Finish Planner</div>
+      <div class="quiz-title">Pick Your Cabinet Refinishing Style</div>
       <div class="prog-meta">
         <span id="stepLbl">Step 1 of 3 &bull; Refinishing Scope</span>
         <span id="stepPct">33%</span>
       </div>
       <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
-      <div class="reward" id="rewardBar">Select your project style below</div>
+      <div class="reward" id="rewardBar">Tap your preferred 2027 cabinet finish look</div>
 
       <form id="leadForm" data-antispam-guard="true" novalidate>
         <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
         <div class="step active" id="step1">
-          <h2 class="step-q">1. What kind of refinishing transformation do you want?</h2>
+          <h2 class="step-q">1. Which 2027 finished look matches your kitchen?</h2>
           <div class="photo-grid" id="s1Grid">
             
-            <button type="button" class="p-card picked" data-s1="Classic White Refresh">
-              <img src="/assets/colours/white-dove.webp" alt="Classic White Refresh" loading="eager" />
+            <button type="button" class="p-card picked" data-s1="Warm White Shaker">
+              <img src="/assets/colours/white-dove.webp" alt="Warm White Shaker" loading="eager" />
               <div class="p-body">
-                <div><span class="p-title">Classic White Refresh</span><span class="p-sub">Brighten dark wood grain</span></div>
+                <div><span class="p-title">Warm White Shaker</span><span class="p-sub">White Dove satin finish</span></div>
                 <span class="p-chk">&#10003;</span>
               </div>
             </button>
 
             <button type="button" class="p-card" data-s1="Two-Tone Island Finish">
-              <img src="/assets/colours/cloud-white-navy.webp" alt="Two-Tone Island" loading="eager" />
+              <img src="/assets/colours/cloud-white-navy.webp" alt="Two-Tone Navy Island" loading="eager" />
               <div class="p-body">
-                <div><span class="p-title">Two-Tone Island</span><span class="p-sub">Perimeter + accent island</span></div>
+                <div><span class="p-title">Two-Tone Navy Island</span><span class="p-sub">Crisp perimeter + contrast island</span></div>
                 <span class="p-chk">&#10003;</span>
               </div>
             </button>
 
-            <button type="button" class="p-card" data-s1="Full Kitchen Refinish">
-              <img src="/assets/gallery-1.webp" alt="Full Kitchen Refinish" loading="eager" />
+            <button type="button" class="p-card" data-s1="Soft Sage Organic">
+              <img src="/assets/colours/sage-green.webp" alt="Soft Sage Green" loading="eager" />
               <div class="p-body">
-                <div><span class="p-title">Full Kitchen Refinish</span><span class="p-sub">Complete multi-coat cure</span></div>
+                <div><span class="p-title">Soft Sage Green</span><span class="p-sub">Modern calm matte tone</span></div>
                 <span class="p-chk">&#10003;</span>
               </div>
             </button>
 
-            <button type="button" class="p-card" data-s1="Modern Matte Tone">
-              <img src="/assets/gallery-2.webp" alt="Modern Matte Tone" loading="eager" />
+            <button type="button" class="p-card" data-s1="Modern Charcoal / Pewter">
+              <img src="/assets/colours/revere-pewter.webp" alt="Warm Pewter & Iron" loading="eager" />
               <div class="p-body">
-                <div><span class="p-title">Modern Matte Tone</span><span class="p-sub">Greige, sage or charcoal</span></div>
+                <div><span class="p-title">Warm Pewter & Iron</span><span class="p-sub">Architectural satin contrast</span></div>
                 <span class="p-chk">&#10003;</span>
               </div>
             </button>
           </div>
           
+          <span class="group-lbl">Choose a Trending 2027 Color Swatch</span>
+          <div class="swatch-grid" id="swatchGrid">
+            <button type="button" class="sw-btn picked" data-sw="White Dove"><span class="sw-dot" style="background:#F3F0E8"></span><span class="sw-lbl">White Dove</span></button>
+            <button type="button" class="sw-btn" data-sw="Chantilly Lace"><span class="sw-dot" style="background:#F7F7F5"></span><span class="sw-lbl">Chantilly Lace</span></button>
+            <button type="button" class="sw-btn" data-sw="Sage Green"><span class="sw-dot" style="background:#8FA28F"></span><span class="sw-lbl">Sage Green</span></button>
+            <button type="button" class="sw-btn" data-sw="Warm Taupe"><span class="sw-dot" style="background:#B7A99A"></span><span class="sw-lbl">Warm Taupe</span></button>
+            <button type="button" class="sw-btn" data-sw="Hale Navy"><span class="sw-dot" style="background:#3B4958"></span><span class="sw-lbl">Hale Navy</span></button>
+            <button type="button" class="sw-btn" data-sw="Charcoal"><span class="sw-dot" style="background:#363A3E"></span><span class="sw-lbl">Charcoal</span></button>
+          </div>
           <button type="button" class="btn-primary" id="toStep2Btn">Next: Kitchen Size & City &rarr;</button>
         </div>
 
@@ -260,8 +273,8 @@
       const ENDPOINT = 'https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
       const CALC_MODE = '';
       const state = {
-        s1: 'Classic White Refresh',
-        swatch: '',
+        s1: 'Warm White Shaker',
+        swatch: 'White Dove',
         s2p: '',
         s2: 'Compact / Condo',
         chip: 'Toronto',
