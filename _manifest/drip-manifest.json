@@ -13832,9 +13832,25 @@
       "ticket": "MAR-408",
       "type": "b2b-photo-card-funnel",
       "url": "https://commercialfixtures.ca/start/retail-display-quote/"
+    },
+    {
+      "domain": "torontobuildingsupply.ca",
+      "path": "/start/rta-flooring-trade-quote/",
+      "url": "https://torontobuildingsupply.ca/start/rta-flooring-trade-quote/",
+      "published": "2026-12-30",
+      "ticket": "MAR-409",
+      "type": "photo-card-funnel"
+    },
+    {
+      "domain": "creditrepairpath.ca",
+      "path": "/start/mortgage-ready-roadmap/",
+      "url": "https://creditrepairpath.ca/start/mortgage-ready-roadmap/",
+      "published": "2026-12-30",
+      "ticket": "MAR-409",
+      "type": "photo-card-funnel"
     }
   ],
-  "total": 1529,
+  "total": 1531,
   "updatedAt": "2026-12-30T16:30:57.856Z",
-  "updated": "2026-12-30T17:45:06.746Z"
+  "updated": "2026-12-30T18:01:11.131Z"
 }
