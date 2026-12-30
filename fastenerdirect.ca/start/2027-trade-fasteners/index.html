@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2027 Bulk Contractor Fasteners &amp; Jobsite Hardware Supply | FastenerDirect.ca</title>
+  <meta name="description" content="Start your 2027 bulk contractor fasteners, structural screws, and jobsite hardware supply order across Ontario with FastenerDirect.ca." />
+  <link rel="canonical" href="https://fastenerdirect.ca/start/2027-trade-fasteners/" />
+  <style>
+    :root { --bg:#fafaf9; --surface:#ffffff; --ink:#1c1917; --muted:#57534e; --border:#d6d3d1; --accent:#d97706; --accent-dark:#b45309; --primary:#1c1917; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:"Inter","Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:680px; margin:0 auto; padding:1.5rem 1.15rem 3.5rem; }
+    .hdr { display:flex; justify-content:space-between; align-items:center; padding-bottom:1.15rem; border-bottom:1px solid var(--border); margin-bottom:2rem; }
+    .brand { display:inline-flex; align-items:center; gap:.65rem; text-decoration:none; color:var(--ink); font-weight:800; font-size:.98rem; }
+    .brand img { height:32px; width:auto; border-radius:6px; display:block; }
+    .eyebrow { display:inline-block; font-size:.73rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent-dark); margin-bottom:.6rem; }
+    h1 { font-family:Georgia,"Iowan Old Style",serif; font-weight:400; font-size:clamp(1.95rem,4.8vw,2.85rem); line-height:1.08; letter-spacing:-.025em; margin:0 0 .8rem; }
+    .sub { font-size:1rem; color:var(--muted); margin:0 0 1.65rem; max-width:54ch; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:clamp(1.35rem,3vw,2rem); box-shadow:0 14px 32px -22px rgba(28,25,23,.22); }
+    .prog { height:5px; background:#e7e5e4; border-radius:999px; overflow:hidden; margin-bottom:1.15rem; }
+    .prog-fill { height:100%; width:25%; background:var(--accent); transition:width .22s ease; }
+    .step-lbl { font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:.35rem; }
+    .q-title { font-family:Georgia,serif; font-weight:400; font-size:1.38rem; margin:0 0 1.1rem; }
+    .opts { display:grid; gap:.6rem; }
+    .opt { width:100%; text-align:left; padding:.92rem 1.05rem; border-radius:9px; border:1.5px solid var(--border); background:#fafaf9; color:var(--ink); font-family:inherit; font-size:.94rem; font-weight:600; cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
+    .opt:hover, .opt:focus-visible { border-color:var(--accent); background:#fff; outline:none; }
+    .field { margin-bottom:.85rem; }
+    .field label { display:block; font-size:.8rem; font-weight:700; margin-bottom:.28rem; }
+    .field input { width:100%; padding:.8rem .9rem; border-radius:8px; border:1px solid #d6d3d1; font-size:.94rem; font-family:inherit; }
+    .cb-row { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin-bottom:1rem; }
+    .cb-btn { padding:.75rem; border-radius:8px; border:1.5px solid var(--border); background:#fafaf9; font-family:inherit; font-weight:700; font-size:.88rem; cursor:pointer; color:var(--ink); }
+    .cb-btn[aria-pressed="true"] { border-color:var(--primary); background:var(--primary); color:#fff; }
+    .submit-btn { width:100%; padding:.95rem; border:0; border-radius:8px; background:var(--primary); color:#fff; font-weight:700; font-size:.96rem; cursor:pointer; }
+    .submit-btn:hover { background:#292524; }
+    .back { margin-top:.85rem; background:none; border:0; color:var(--muted); font-size:.82rem; font-weight:600; cursor:pointer; padding:0; }
+    .hp { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
+    .status { font-size:.82rem; color:var(--muted); margin:.85rem 0 0; text-align:center; }
+    .foot { margin-top:2rem; font-size:.78rem; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <a class="brand" href="/">
+        <img src="/assets/fastenerdirect-logo.webp" alt="FastenerDirect.ca logo" />
+        <span>FastenerDirect.ca</span>
+      </a>
+      <span style="font-size:.8rem;font-weight:700;color:var(--muted)">Ontario Trade Supply</span>
+    </header>
+
+    <span class="eyebrow">2027 TRADE FASTENER INTAKE</span>
+    <h1>Bulk Contractor Fasteners, Structural Screws &amp; Jobsite Hardware.</h1>
+    <p class="sub">Share your 2027 material list in 3 quick steps so our Ontario trade desk can confirm stock availability and delivery scheduling.</p>
+
+    <section class="card" aria-live="polite">
+      <div class="prog"><div class="prog-fill" id="progFill"></div></div>
+      <div class="step-lbl" id="stepLbl"></div>
+      <h2 class="q-title" id="qTitle"></h2>
+      <div id="stage"></div>
+      <button type="button" class="back" id="backBtn" style="display:none">← Previous Step</button>
+      <p class="status" id="statusMsg">Direct Ontario contractor supply · Privacy respected.</p>
+    </section>
+
+    <footer class="foot">
+      <span>© 2027 FastenerDirect.ca · Contractor Fasteners &amp; Hardware</span>
+      <span>Toronto, Mississauga, Vaughan, Brampton, Markham &amp; Ontario</span>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const STEPS = [
+        { id: "productGroup", label: "Step 1 of 4 · Hardware Category", title: "Which fastener or hardware lines do you need for 2027?", opts: ["Structural & Framing Screws", "Cabinet, Deck & Millwork Fasteners", "Concrete Anchors, Bolts & Studs", "Mixed Jobsite Pallet / Recurring Restock"] },
+        { id: "orderScale", label: "Step 2 of 4 · Supply Volume", title: "How does your crew typically order?", opts: ["Single Project Case Lot", "Multi-Jobsite Monthly Restock", "Shop / Warehouse Bulk Account", "Commercial Subcontractor Bid List"] },
+        { id: "deliveryWindow", label: "Step 3 of 4 · Delivery Timing", title: "When do you need your first 2027 shipment?", opts: ["Immediate / January 2027", "Q1 2027 (Feb – Mar)", "Q2 2027 (Apr – Jun)", "Setting Up Annual Trade Supply"] }
+      ];
+      const startedAt = Date.now();
+      const answers = {};
+      let idx = 0;
+      let callbackPref = "Morning";
+
+      const elFill = document.getElementById("progFill");
+      const elLbl = document.getElementById("stepLbl");
+      const elTitle = document.getElementById("qTitle");
+      const elStage = document.getElementById("stage");
+      const elBack = document.getElementById("backBtn");
+      const elStatus = document.getElementById("statusMsg");
+
+      function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+
+      function render() {
+        clear(elStage);
+        elFill.style.width = Math.round(((idx + 1) / 4) * 100) + "%";
+        elBack.style.display = idx > 0 ? "inline-block" : "none";
+
+        if (idx < STEPS.length) {
+          const s = STEPS[idx];
+          elLbl.textContent = s.label;
+          elTitle.textContent = s.title;
+          const wrap = document.createElement("div"); wrap.className = "opts";
+          s.opts.forEach((o) => {
+            const b = document.createElement("button"); b.type = "button"; b.className = "opt";
+            const t1 = document.createElement("span"); t1.textContent = o;
+            const t2 = document.createElement("span"); t2.textContent = "→";
+            b.appendChild(t1); b.appendChild(t2);
+            b.addEventListener("click", () => { answers[s.id] = o; idx++; render(); });
+            wrap.appendChild(b);
+          });
+          elStage.appendChild(wrap);
+          return;
+        }
+
+        elLbl.textContent = "Step 4 of 4 · Trade Desk Contact";
+        elTitle.textContent = "Who should our FastenerDirect.ca trade desk contact?";
+        const form = document.createElement("form");
+        form.setAttribute("data-antispam-guard", "active");
+
+        const hp = document.createElement("input");
+        hp.type = "text"; hp.name = "company_url"; hp.tabIndex = -1; hp.autocomplete = "off"; hp.className = "hp";
+        form.appendChild(hp);
+
+        [
+          ["name", "Contact Name & Company", "text", "name", "Your name and company"],
+          ["phone", "Phone Number", "tel", "tel", "Your phone number"],
+          ["city", "Jobsite or Shop City", "text", "address-level2", "Toronto, Mississauga, Vaughan..."]
+        ].forEach(([name, lbl, type, ac, ph]) => {
+          const d = document.createElement("div"); d.className = "field";
+          const l = document.createElement("label"); l.textContent = lbl; l.htmlFor = "fd_" + name;
+          const inp = document.createElement("input"); inp.id = "fd_" + name; inp.name = name; inp.type = type; inp.required = true; inp.autocomplete = ac; inp.placeholder = ph;
+          d.appendChild(l); d.appendChild(inp); form.appendChild(d);
+        });
+
+        const cbLbl = document.createElement("div"); cbLbl.style.fontSize = ".8rem"; cbLbl.style.fontWeight = "700"; cbLbl.style.marginBottom = ".35rem"; cbLbl.textContent = "Preferred Callback Window";
+        form.appendChild(cbLbl);
+        const cbRow = document.createElement("div"); cbRow.className = "cb-row";
+        ["Morning", "Afternoon"].forEach((slot) => {
+          const b = document.createElement("button"); b.type = "button"; b.className = "cb-btn";
+          b.setAttribute("aria-pressed", callbackPref === slot ? "true" : "false");
+          b.textContent = slot;
+          b.addEventListener("click", () => {
+            callbackPref = slot;
+            cbRow.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === slot ? "true" : "false"));
+          });
+          cbRow.appendChild(b);
+        });
+        form.appendChild(cbRow);
+
+        const sub = document.createElement("button"); sub.type = "submit"; sub.className = "submit-btn"; sub.textContent = "Send My 2027 Trade Inquiry →";
+        form.appendChild(sub);
+
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          if (hp.value || (Date.now() - startedAt) < 1200) return;
+          sub.disabled = true; sub.textContent = "Sending...";
+          const fd = Object.fromEntries(new FormData(form).entries());
+          delete fd.company_url;
+          const payload = {
+            brand: "fastenerdirect.ca",
+            funnel: "/start/2027-trade-fasteners/",
+            name: fd.name,
+            phone: fd.phone,
+            city: fd.city,
+            callbackPreference: callbackPref,
+            answers,
+            submittedAt: new Date().toISOString()
+          };
+          try {
+            await fetch("https://portfolio-lead-intake.saieashh.workers.dev/api/lead", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload)
+            });
+          } catch (_) {}
+          sub.textContent = "Inquiry Sent ✓";
+          elStatus.textContent = "Received. Our FastenerDirect.ca trade desk will follow up in your preferred " + callbackPref.toLowerCase() + " window.";
+        });
+        elStage.appendChild(form);
+      }
+
+      elBack.addEventListener("click", () => { if (idx > 0) { idx--; render(); } });
+      render();
+    })();
+  </script>
+</body>
+</html>
