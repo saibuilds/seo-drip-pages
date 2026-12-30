@@ -13960,9 +13960,25 @@
       "ticket": "MAR-450",
       "type": "material-flask-showcase",
       "addedAt": "2026-12-30"
+    },
+    {
+      "domain": "djcustomreno.ca",
+      "path": "/start/our-process-and-craft/",
+      "url": "https://djcustomreno.ca/start/our-process-and-craft/",
+      "ticket": "MAR-462",
+      "type": "warm-retargeting-walkthrough",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "domain": "refinishdepot.ca",
+      "path": "/start/factory-finish-process/",
+      "url": "https://refinishdepot.ca/start/factory-finish-process/",
+      "ticket": "MAR-462",
+      "type": "warm-retargeting-walkthrough",
+      "addedAt": "2026-12-30"
     }
   ],
-  "total": 1545,
-  "updatedAt": "2026-12-30T21:45:20.614Z",
+  "total": 1547,
+  "updatedAt": "2026-12-30T22:45:27.124Z",
   "updated": "2026-12-30T20:01:11.824Z"
 }
