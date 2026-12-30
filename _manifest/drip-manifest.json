@@ -13758,73 +13758,83 @@
       "path": "/start/whole-home-case-study/",
       "published": "2026-12-30",
       "ticket": "MAR-398",
-      "type": "meta-ad-replica-funnel"
+      "type": "meta-ad-replica-funnel",
+      "url": "https://djcustomreno.ca/start/whole-home-case-study/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "path": "/start/contractor-lead-blueprint/",
       "published": "2026-12-30",
       "ticket": "MAR-398",
-      "type": "meta-ad-replica-funnel"
+      "type": "meta-ad-replica-funnel",
+      "url": "https://creativemarketinginc.ca/start/contractor-lead-blueprint/"
     },
     {
       "domain": "closetnorth.ca",
       "path": "/start/closet-transformation-quiz/",
       "published": "2026-12-30",
       "ticket": "MAR-398",
-      "type": "meta-ad-replica-funnel"
+      "type": "meta-ad-replica-funnel",
+      "url": "https://closetnorth.ca/start/closet-transformation-quiz/"
     },
     {
       "domain": "cabinetspray.ca",
       "path": "/start/kitchen-refresh-quiz/",
       "published": "2026-12-30",
       "ticket": "MAR-398",
-      "type": "meta-ad-replica-funnel"
+      "type": "meta-ad-replica-funnel",
+      "url": "https://cabinetspray.ca/start/kitchen-refresh-quiz/"
     },
     {
       "domain": "gardensuite4you.ca",
       "path": "/start/laneway-suite-planner/",
       "published": "2026-12-30",
       "ticket": "MAR-403",
-      "type": "luxury-photo-card-funnel"
+      "type": "luxury-photo-card-funnel",
+      "url": "https://gardensuite4you.ca/start/laneway-suite-planner/"
     },
     {
       "domain": "commercialbuildouts.ca",
       "path": "/start/office-retail-buildout/",
       "published": "2026-12-30",
       "ticket": "MAR-403",
-      "type": "luxury-photo-card-funnel"
+      "type": "luxury-photo-card-funnel",
+      "url": "https://commercialbuildouts.ca/start/office-retail-buildout/"
     },
     {
       "domain": "sathideals.ca",
       "path": "/start/rent-to-own-home-match/",
       "published": "2026-12-30",
       "ticket": "MAR-403",
-      "type": "luxury-photo-card-funnel"
+      "type": "luxury-photo-card-funnel",
+      "url": "https://sathideals.ca/start/rent-to-own-home-match/"
     },
     {
       "domain": "closetdepot.ca",
       "path": "/start/wholesale-closet-quote/",
       "published": "2026-12-30",
       "ticket": "MAR-408",
-      "type": "b2b-photo-card-funnel"
+      "type": "b2b-photo-card-funnel",
+      "url": "https://closetdepot.ca/start/wholesale-closet-quote/"
     },
     {
       "domain": "fastenerdirect.ca",
       "path": "/start/contractor-bulk-pricing/",
       "published": "2026-12-30",
       "ticket": "MAR-408",
-      "type": "b2b-photo-card-funnel"
+      "type": "b2b-photo-card-funnel",
+      "url": "https://fastenerdirect.ca/start/contractor-bulk-pricing/"
     },
     {
       "domain": "commercialfixtures.ca",
       "path": "/start/retail-display-quote/",
       "published": "2026-12-30",
       "ticket": "MAR-408",
-      "type": "b2b-photo-card-funnel"
+      "type": "b2b-photo-card-funnel",
+      "url": "https://commercialfixtures.ca/start/retail-display-quote/"
     }
   ],
   "total": 1529,
   "updatedAt": "2026-12-30T16:30:57.856Z",
-  "updated": "2026-12-30T17:44:54.209Z"
+  "updated": "2026-12-30T17:45:06.746Z"
 }
