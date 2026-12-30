@@ -117,6 +117,11 @@ for (const f of files) {
         console.error(`[MANIFEST] Shrink blocked: ${prev.pages.length} -> ${cur.pages.length}`);
         totalErrors++;
       }
+      const badEntries = (cur.pages || []).filter((p) => !p || !p.domain || !p.path || !p.url);
+      if (badEntries.length > 0) {
+        console.error(`[MANIFEST] ${badEntries.length} entry(s) missing required 'domain', 'path', or 'url' (site-only entries are blocked): ${JSON.stringify(badEntries[0])}`);
+        totalErrors++;
+      }
     } catch {}
     continue;
   }
