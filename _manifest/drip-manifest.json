@@ -13801,9 +13801,30 @@
       "published": "2026-12-30",
       "ticket": "MAR-403",
       "type": "luxury-photo-card-funnel"
+    },
+    {
+      "domain": "closetdepot.ca",
+      "path": "/start/wholesale-closet-quote/",
+      "published": "2026-12-30",
+      "ticket": "MAR-408",
+      "type": "b2b-photo-card-funnel"
+    },
+    {
+      "domain": "fastenerdirect.ca",
+      "path": "/start/contractor-bulk-pricing/",
+      "published": "2026-12-30",
+      "ticket": "MAR-408",
+      "type": "b2b-photo-card-funnel"
+    },
+    {
+      "domain": "commercialfixtures.ca",
+      "path": "/start/retail-display-quote/",
+      "published": "2026-12-30",
+      "ticket": "MAR-408",
+      "type": "b2b-photo-card-funnel"
     }
   ],
-  "total": 1526,
+  "total": 1529,
   "updatedAt": "2026-12-30T16:30:57.856Z",
-  "updated": "2026-12-30T17:33:25.359Z"
+  "updated": "2026-12-30T17:44:54.209Z"
 }
