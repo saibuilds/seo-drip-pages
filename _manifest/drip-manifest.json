@@ -13944,9 +13944,25 @@
       "ticket": "MAR-445",
       "type": "material-flask-showcase",
       "addedAt": "2026-12-30"
+    },
+    {
+      "domain": "fastenerdirect.ca",
+      "path": "/start/contractor-hardware-showcase/",
+      "url": "https://fastenerdirect.ca/start/contractor-hardware-showcase/",
+      "ticket": "MAR-450",
+      "type": "material-flask-showcase",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "domain": "commercialfixtures.ca",
+      "path": "/start/retail-fixture-showcase/",
+      "url": "https://commercialfixtures.ca/start/retail-fixture-showcase/",
+      "ticket": "MAR-450",
+      "type": "material-flask-showcase",
+      "addedAt": "2026-12-30"
     }
   ],
-  "total": 1543,
-  "updatedAt": "2026-12-30T21:04:10.525Z",
+  "total": 1545,
+  "updatedAt": "2026-12-30T21:45:20.614Z",
   "updated": "2026-12-30T20:01:11.824Z"
 }
