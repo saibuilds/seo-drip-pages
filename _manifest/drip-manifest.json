@@ -13848,9 +13848,41 @@
       "published": "2026-12-30",
       "ticket": "MAR-409",
       "type": "photo-card-funnel"
+    },
+    {
+      "domain": "sathideals.ca",
+      "path": "/start/2027-home-path-finder/",
+      "url": "https://sathideals.ca/start/2027-home-path-finder/",
+      "published": "2026-12-30",
+      "ticket": "MAR-418",
+      "type": "standalone-funnel"
+    },
+    {
+      "domain": "sathideals.ca",
+      "path": "/start/rto-home-match/",
+      "url": "https://sathideals.ca/start/rto-home-match/",
+      "published": "2026-12-30",
+      "ticket": "MAR-418",
+      "type": "standalone-funnel"
+    },
+    {
+      "domain": "sathideals.ca",
+      "path": "/start/credit-rebuild-to-own/",
+      "url": "https://sathideals.ca/start/credit-rebuild-to-own/",
+      "published": "2026-12-30",
+      "ticket": "MAR-418",
+      "type": "standalone-funnel"
+    },
+    {
+      "domain": "sathideals.ca",
+      "path": "/start/seller-fast-close/",
+      "url": "https://sathideals.ca/start/seller-fast-close/",
+      "published": "2026-12-30",
+      "ticket": "MAR-418",
+      "type": "standalone-funnel"
     }
   ],
-  "total": 1531,
+  "total": 1535,
   "updatedAt": "2026-12-30T16:30:57.856Z",
-  "updated": "2026-12-30T18:01:11.131Z"
+  "updated": "2026-12-30T18:45:08.927Z"
 }
