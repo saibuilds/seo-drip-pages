@@ -13912,9 +13912,25 @@
       "published": "2026-12-30",
       "ticket": "MAR-431",
       "type": "before-after-showcase-funnel"
+    },
+    {
+      "domain": "gardensuite4you.ca",
+      "path": "/start/backyard-suite-showcase/",
+      "url": "https://gardensuite4you.ca/start/backyard-suite-showcase/",
+      "published": "2026-12-30",
+      "ticket": "MAR-435",
+      "type": "before-after-showcase-funnel"
+    },
+    {
+      "domain": "commercialbuildouts.ca",
+      "path": "/start/commercial-transformation-showcase/",
+      "url": "https://commercialbuildouts.ca/start/commercial-transformation-showcase/",
+      "published": "2026-12-30",
+      "ticket": "MAR-435",
+      "type": "before-after-showcase-funnel"
     }
   ],
-  "total": 1539,
+  "total": 1541,
   "updatedAt": "2026-12-30T16:30:57.856Z",
-  "updated": "2026-12-30T19:30:02.177Z"
+  "updated": "2026-12-30T20:01:11.824Z"
 }
