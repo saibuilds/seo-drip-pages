@@ -95,6 +95,14 @@
     .success ul { margin:12px 0 0 18px; color:var(--muted); font-size:.9rem; }
     footer { max-width:1160px; margin:0 auto; padding:24px 20px 40px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
     footer a { color:var(--muted); }
+    /* MAR-442 CWV & Mobile Polish */
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+    .btn-pill, .opt-btn, .back-link, .time-btn, .submit-btn, .hs-btn, .tier-btn { min-height: 44px; }
+    @media (max-width: 520px) {
+      .ba-tag { font-size: .62rem !important; padding: 4px 8px !important; top: 8px !important; max-width: 44% !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .ba-tag.left { left: 8px !important; }
+      .ba-tag.right { right: 8px !important; }
+    }
   </style>
 </head>
 <body>
@@ -102,7 +110,7 @@
   <header class="hdr">
     <div class="hdr-in">
       <div class="brand">
-        <img src="/assets/closetnorth-logo.webp" alt="ClosetNorth" height="40" />
+        <img src="/assets/closetnorth-logo.webp" alt="ClosetNorth" height="40" / width="160">
         
       </div>
       <div class="hdr-right">
@@ -119,9 +127,9 @@
       <p>Slide to inspect how floor-to-ceiling towers, soft-close drawers, and integrated warm LEDs transform everyday mornings — then match your space in 60 seconds.</p>
 
       <div class="ba-stage" id="baStage">
-        <img class="ba-img" src="/assets/studio/type-walkin-island.webp" alt="After: Custom ClosetNorth" loading="eager" />
+        <img class="ba-img" src="/assets/studio/type-walkin-island.webp" alt="After: Custom ClosetNorth" loading="eager" / width="1280" height="720">
         <div class="ba-before-wrap" id="baBeforeWrap">
-          <img id="baBeforeImg" src="/assets/studio/type-fullback-builtin.webp" alt="Before: Basic Shelving" loading="eager" />
+          <img id="baBeforeImg" src="/assets/studio/type-fullback-builtin.webp" alt="Before: Basic Shelving" loading="eager" / width="1280" height="720">
         </div>
         <span class="ba-tag left">Before: Basic Shelving</span>
         <span class="ba-tag right">After: Custom ClosetNorth</span>
@@ -140,7 +148,7 @@
 
     <section class="chapters">
       <article class="chap">
-        <div class="chap-media"><img src="/assets/studio/type-walkin-island.webp" alt="Custom Walk-In Closet with Island" loading="lazy" /></div>
+        <div class="chap-media"><img src="/assets/studio/type-walkin-island.webp" alt="Custom Walk-In Closet with Island" loading="lazy" / width="1280" height="720"></div>
         <div>
           <div class="chap-num">Chapter 01</div>
           <h2>Custom Walk-In Closets &amp; Dressing Islands</h2>
@@ -148,7 +156,7 @@
         </div>
       </article>
       <article class="chap rev">
-        <div class="chap-media"><img src="/assets/studio/type-mudroom-lockers.webp" alt="Mudroom Lockers and Built-In Bench" loading="lazy" /></div>
+        <div class="chap-media"><img src="/assets/studio/type-mudroom-lockers.webp" alt="Mudroom Lockers and Built-In Bench" loading="lazy" / width="1280" height="720"></div>
         <div>
           <div class="chap-num">Chapter 02</div>
           <h2>Mudrooms, Pantries &amp; Concealed Storage</h2>

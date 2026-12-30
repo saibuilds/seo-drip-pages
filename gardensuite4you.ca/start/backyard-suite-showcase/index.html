@@ -83,6 +83,14 @@
     .success ul { margin:12px 0 0 18px; color:var(--muted); font-size:.9rem; }
     footer { max-width:1160px; margin:0 auto; padding:24px 20px 40px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
     footer a { color:var(--muted); }
+    /* MAR-442 CWV & Mobile Polish */
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+    .btn-pill, .opt-btn, .back-link, .time-btn, .submit-btn, .hs-btn, .tier-btn { min-height: 44px; }
+    @media (max-width: 520px) {
+      .ba-tag { font-size: .62rem !important; padding: 4px 8px !important; top: 8px !important; max-width: 44% !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .ba-tag.left { left: 8px !important; }
+      .ba-tag.right { right: 8px !important; }
+    }
   </style>
 </head>
 <body>

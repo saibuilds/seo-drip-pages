@@ -95,6 +95,14 @@
     .success ul { margin:12px 0 0 18px; color:var(--muted); font-size:.9rem; }
     footer { max-width:1160px; margin:0 auto; padding:24px 20px 40px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.8rem; color:var(--muted); }
     footer a { color:var(--muted); }
+    /* MAR-442 CWV & Mobile Polish */
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+    .btn-pill, .opt-btn, .back-link, .time-btn, .submit-btn, .hs-btn, .tier-btn { min-height: 44px; }
+    @media (max-width: 520px) {
+      .ba-tag { font-size: .62rem !important; padding: 4px 8px !important; top: 8px !important; max-width: 44% !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .ba-tag.left { left: 8px !important; }
+      .ba-tag.right { right: 8px !important; }
+    }
   </style>
 </head>
 <body>
@@ -102,7 +110,7 @@
   <header class="hdr">
     <div class="hdr-in">
       <div class="brand">
-        <img src="/assets/dj-custom-reno-brand-square-96.png" alt="DJ Custom Renovations" height="40" />
+        <img src="/assets/dj-custom-reno-brand-square-96.png" alt="DJ Custom Renovations" height="40" / width="40">
         <span class="brand-txt">DJ Custom Renovations</span>
       </div>
       <div class="hdr-right">
@@ -119,9 +127,9 @@
       <p>Drag the interactive slider below to compare an outdated layout against a full DJ Custom Renovations architectural kitchen transformation, then map your scope in 60 seconds.</p>
 
       <div class="ba-stage" id="baStage">
-        <img class="ba-img" src="/images/2027/dj-hero-kitchen-2027.jpg" alt="After: Custom DJ Kitchen" loading="eager" />
+        <img class="ba-img" src="/images/2027/dj-hero-kitchen-2027.jpg" alt="After: Custom DJ Kitchen" loading="eager" / width="1280" height="720">
         <div class="ba-before-wrap" id="baBeforeWrap">
-          <img id="baBeforeImg" src="/images/2027/dj-opt-kitchen-2027.jpg" alt="Before: Dated Layout" loading="eager" />
+          <img id="baBeforeImg" src="/images/2027/dj-opt-kitchen-2027.jpg" alt="Before: Dated Layout" loading="eager" / width="1280" height="720">
         </div>
         <span class="ba-tag left">Before: Dated Layout</span>
         <span class="ba-tag right">After: Custom DJ Kitchen</span>
@@ -140,7 +148,7 @@
 
     <section class="chapters">
       <article class="chap">
-        <div class="chap-media"><img src="/images/2027/dj-opt-millwork-2027.jpg" alt="Custom Millwork and Cabinetry" loading="lazy" /></div>
+        <div class="chap-media"><img src="/images/2027/dj-opt-millwork-2027.jpg" alt="Custom Millwork and Cabinetry" loading="lazy" / width="1280" height="720"></div>
         <div>
           <div class="chap-num">Chapter 01</div>
           <h2>Custom Millwork &amp; Cabinetry Built to Your Walls</h2>
@@ -148,7 +156,7 @@
         </div>
       </article>
       <article class="chap rev">
-        <div class="chap-media"><img src="/images/2027/dj-hero-kitchen-2027.jpg" alt="Quartz Island and Waterfall Countertop" loading="lazy" /></div>
+        <div class="chap-media"><img src="/images/2027/dj-hero-kitchen-2027.jpg" alt="Quartz Island and Waterfall Countertop" loading="lazy" / width="1280" height="720"></div>
         <div>
           <div class="chap-num">Chapter 02</div>
           <h2>Quartz Island &amp; Waterfall Centrepiece</h2>
@@ -156,7 +164,7 @@
         </div>
       </article>
       <article class="chap">
-        <div class="chap-media"><img src="/images/2027/dj-opt-kitchen-2027.jpg" alt="Architectural Kitchen Lighting and Hardware" loading="lazy" /></div>
+        <div class="chap-media"><img src="/images/2027/dj-opt-kitchen-2027.jpg" alt="Architectural Kitchen Lighting and Hardware" loading="lazy" / width="1280" height="720"></div>
         <div>
           <div class="chap-num">Chapter 03</div>
           <h2>Architectural Lighting, Flooring &amp; Hardware</h2>
