@@ -400,6 +400,10 @@
       .brand-wordmark .top { font-size: 1.25rem; }
     }
   </style>
+  <!-- Meta Pixel Code -->
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2456916581456752');fbq('track','PageView');</script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2456916581456752&ev=PageView&noscript=1" alt="" /></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 <body>
   <header class="funnel-header">
@@ -697,5 +701,75 @@
     })();
   </script>
 <script data-antispam-guard="v1">(function(){var t0=Date.now();document.addEventListener('submit',function(e){var f=e.target;if(!f||f.tagName!=='FORM')return;var hp1=f.querySelector('input[name="website_url"]');var hp2=f.querySelector('input[name="company_fax"]');var elapsed=Date.now()-t0;if((hp1&&hp1.value.trim()!=='')||(hp2&&hp2.value.trim()!=='')||elapsed<3000){e.preventDefault();e.stopImmediatePropagation();var msg=f.querySelector('[data-antispam-ack]');if(!msg){msg=document.createElement('p');msg.setAttribute('data-antispam-ack','1');msg.style.cssText='margin-top:0.75rem;font-size:0.9rem;color:#15803d;font-weight:600;';f.appendChild(msg);}msg.textContent='Thank you. Your inquiry has been received.';return false;}},true);})();</script>
+<!-- MAR-181 Tiered Meta CAPI / Pixel Deduplication -->
+<script data-mar181-tiered-meta="true">
+(function(){
+  if (window.__mar181Init) return;
+  window.__mar181Init = true;
+  const slug = (location.pathname.split('/').filter(Boolean).pop() || 'funnel').replace(/[^a-z0-9_-]/gi, '');
+  const siteTag = location.hostname.includes('sathideals') ? 'sd' : 'cmi';
+  const fired = { lead: false, qualified: false, schedule: false };
+  function genId(tier) {
+    return siteTag + '_' + slug + '_' + tier + '_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+  }
+  function fireMeta(evName, tier, extra, isCustom) {
+    const eventID = genId(tier);
+    const params = Object.assign({ content_name: slug, event_tier: tier, source_host: location.hostname }, extra || {});
+    try {
+      if (typeof window.fbq === 'function') {
+        window.fbq(isCustom ? 'trackCustom' : 'track', evName, params, { eventID });
+      }
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'meta_tiered_conversion', meta_event_name: evName, event_id: eventID, funnel: slug, event_tier: tier });
+    } catch {}
+    return eventID;
+  }
+  window.__mar181Fire = fireMeta;
+
+  const origFetch = window.fetch;
+  if (typeof origFetch === 'function') {
+    window.fetch = function(input, init) {
+      try {
+        const url = typeof input === 'string' ? input : (input && input.url) || '';
+        if (url.includes('portfolio-lead-intake') && init && typeof init.body === 'string') {
+          const data = JSON.parse(init.body);
+          const stage = String(data.stage || data.step || data.priority || '').toLowerCase();
+          let eid = data.event_id || data.meta_event_id;
+          if (/callback|schedule|book|instant/.test(stage)) {
+            eid = fireMeta('Schedule', 'callback_or_booking', { stage });
+            fired.schedule = true;
+          } else if (/q2|partial|early|step2/.test(stage)) {
+            eid = fireMeta('Lead', 'q2_capture', { stage });
+            fired.lead = true;
+          } else {
+            if (!fired.lead) {
+              eid = fireMeta('Lead', 'final_lead', { stage: stage || 'submitted' });
+              fired.lead = true;
+            }
+            if (!fired.qualified) {
+              const appId = fireMeta('SubmitApplication', 'qualified_complete', { stage: stage || 'submitted' });
+              fireMeta('QualifiedLead', 'qualified_complete', { stage: stage || 'submitted' }, true);
+              eid = eid || appId;
+              fired.qualified = true;
+            }
+          }
+          data.event_id = eid;
+          data.meta_event_id = eid;
+          init = Object.assign({}, init, { body: JSON.stringify(data) });
+        }
+      } catch {}
+      return origFetch.call(this, input, init);
+    };
+  }
+
+  document.addEventListener('click', function(e) {
+    const el = e.target && e.target.closest ? e.target.closest('a[href^="tel:"], button[id*="Cb"], button[id*="callback" i], [data-schedule]') : null;
+    if (el && !fired.schedule) {
+      fireMeta('Schedule', 'callback_or_booking', { trigger: el.id || el.getAttribute('href') || 'click' });
+      fired.schedule = true;
+    }
+  }, { passive: true });
+})();
+</script>
 </body>
 </html>
