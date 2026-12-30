@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:56:11.902Z",
+  "updated_at": "2026-12-30T04:33:32.171Z",
   "pages": [
     {
       "site": "cabinetspray.ca",
@@ -12176,8 +12176,40 @@
       "title": "Ready-to-Fund Ontario Mortgage Deal Flow | Creative Marketing Inc.",
       "description": "Ontario mortgage broker pre-screened deal-flow partner funnel.",
       "lastmod": "2026-12-29"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/catalog/",
+      "url": "https://torontobuildingsupply.ca/catalog/",
+      "title": "Toronto Building Supply Showroom Catalog",
+      "description": "Flooring, Tiling, RTA Cabinets, Doors, Trim & Vanities.",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/catalog/flooring/",
+      "url": "https://torontobuildingsupply.ca/catalog/flooring/",
+      "title": "Flooring & Tiling Catalog | Toronto Building Supply",
+      "description": "Ultra Core SPC Vinyl Click 6mm/7mm/8mm, Engineered Oak, Laminate & Porcelain Tile.",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/catalog/rta-kitchen-cabinets/",
+      "url": "https://torontobuildingsupply.ca/catalog/rta-kitchen-cabinets/",
+      "title": "In-Stock RTA Kitchen Cabinets | Toronto Building Supply",
+      "description": "Shaker & Modern Slab RTA kitchen cabinets.",
+      "lastmod": "2026-12-29"
+    },
+    {
+      "site": "torontobuildingsupply.ca",
+      "path": "/catalog/doors-trim-and-vanities/",
+      "url": "https://torontobuildingsupply.ca/catalog/doors-trim-and-vanities/",
+      "title": "Interior Doors, Trim & Vanities | Toronto Building Supply",
+      "description": "Interior doors, baseboards, casing, crown, stair nosing & bathroom vanities.",
+      "lastmod": "2026-12-29"
     }
   ],
-  "total": 1485,
+  "total": 1489,
   "updatedAt": "2026-12-29T15:48:25.561Z"
 }
