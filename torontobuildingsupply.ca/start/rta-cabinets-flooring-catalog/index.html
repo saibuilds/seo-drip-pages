@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RTA &amp; RTI Cabinets + Flooring Solutions Catalog | Toronto Building Supply</title>
+  <meta name="description" content="Explore trade-ready RTA and RTI cabinets, wide-plank engineered oak, waterproof SPC vinyl, commercial laminate, and porcelain tile from Toronto Building Supply.">
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --accent: #1E3A8A;
+      --accent-soft: #DBEAFE;
+      --teal: #0F766E;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; line-height: 1.5; overflow-x: hidden; }
+    .topbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 16px; position: sticky; top: 0; z-index: 50; }
+    .topbar-inner { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { font-weight: 800; font-size: 16px; color: var(--ink); text-decoration: none; letter-spacing: -0.02em; }
+    .btn { min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+    .btn-primary:hover { background: #1E40AF; }
+    .btn.active { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 16px 64px; }
+    .hero { margin-bottom: 24px; }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(24px, 4vw, 34px); letter-spacing: -0.025em; }
+    .hero p { margin: 0; color: var(--muted); font-size: 15px; max-width: 760px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-bottom: 32px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .card img { width: 100%; height: 210px; object-fit: cover; display: block; background: #E2E8F0; }
+    .card-body { padding: 14px 16px; }
+    .card-tag { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); background: var(--accent-soft); padding: 3px 8px; border-radius: 999px; margin-bottom: 6px; }
+    .card h2 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; font-size: 13px; color: var(--muted); }
+    .card-foot { padding: 0 16px 16px; }
+    /* Style Comparison Slider */
+    .compare-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; margin-bottom: 32px; }
+    .compare-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .compare-stage { position: relative; width: 100%; max-width: 820px; margin: 0 auto; aspect-ratio: 4/3; overflow: hidden; border-radius: 10px; background: #E2E8F0; }
+    .compare-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .compare-top { position: absolute; inset: 0; width: 50%; overflow: hidden; }
+    .compare-top img { width: 100%; max-width: none; height: 100%; object-fit: cover; }
+    .compare-line { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: #FFFFFF; box-shadow: 0 0 8px rgba(15,23,42,0.5); pointer-events: none; }
+    .compare-tag { position: absolute; bottom: 12px; background: rgba(15,23,42,0.86); color: #FFFFFF; padding: 5px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; pointer-events: none; }
+    .compare-tag.left { left: 12px; }
+    .compare-tag.right { right: 12px; }
+    .compare-range { width: 100%; max-width: 820px; display: block; margin: 12px auto 0; min-height: 44px; cursor: ew-resize; }
+    /* Quote Form */
+    .quote-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; max-width: 720px; margin: 0 auto; }
+    .form-grid { display: grid; gap: 12px; }
+    .field label { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+    .field input, .field select, .field textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 14px; font-family: inherit; }
+    .toggle-row { display: flex; gap: 8px; }
+    .toggle-btn { flex: 1; min-height: 44px; border: 1px solid #CBD5E1; border-radius: 8px; background: var(--surface); font-weight: 600; cursor: pointer; }
+    .toggle-btn.active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+    footer { text-align: center; padding: 24px 16px; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--border); }
+    footer a { color: var(--muted); display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://torontobuildingsupply.ca/">Toronto Building Supply</a>
+      <a class="btn btn-primary" href="#quote-form">Request Trade Quote</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>RTA &amp; RTI Cabinets + Flooring Solutions Catalog</h1>
+      <p>Browse our local Ontario stock across ready-to-assemble (RTA) &amp; ready-to-install (RTI) cabinetry and commercial-grade flooring lines. Select items below to pre-fill your 60-second project quote.</p>
+    </section>
+
+    <div class="tabs" role="tablist" aria-label="Catalog Category Filter">
+      <button type="button" class="btn active" data-cat="ALL">Both / Full Project (9)</button>
+      <button type="button" class="btn" data-cat="cabinets">RTA / RTI Cabinets (5)</button>
+      <button type="button" class="btn" data-cat="flooring">Flooring Solutions (4)</button>
+    </div>
+
+    <section class="grid" id="catalogGrid" aria-label="Product Catalog"></section>
+
+    <section class="compare-box" aria-label="Interactive Style Comparison">
+      <div class="compare-head">
+        <div>
+          <h2 style="margin:0;font-size:18px;">Compare Style A &#8644; Style B</h2>
+          <p style="margin:2px 0 0;font-size:13px;color:#475569;">Drag the slider to compare White Shaker against Rift White Oak Slab side by side.</p>
+        </div>
+      </div>
+      <div class="compare-stage" id="compareStage">
+        <img src="https://cdn.jsdelivr.net/gh/saibuilds/seo-drip-pages@main/torontobuildingsupply.ca/images/catalog/cabinet-rift-oak.jpg" alt="Style B: Rift White Oak Slab Cabinet" width="960" height="720" loading="lazy">
+        <div class="compare-top" id="compareTop">
+          <img src="https://cdn.jsdelivr.net/gh/saibuilds/seo-drip-pages@main/torontobuildingsupply.ca/images/catalog/cabinet-white-shaker.jpg" alt="Style A: White Shaker Cabinet" width="960" height="720" loading="lazy">
+        </div>
+        <div class="compare-line" id="compareLine"></div>
+        <span class="compare-tag left">Style A: White Shaker</span>
+        <span class="compare-tag right">Style B: Rift White Oak</span>
+      </div>
+      <input class="compare-range" id="compareRange" type="range" min="5" max="95" value="50" aria-label="Compare Style A and Style B">
+    </section>
+
+    <section class="quote-card" id="quote-form">
+      <h2 style="margin:0 0 6px;font-size:20px;">Request a Trade or Project Quote</h2>
+      <p style="margin:0 0 16px;font-size:13.5px;color:#475569;">Share your selected lines and preferred callback window. No obligation.</p>
+      <form id="tbsForm" class="form-grid">
+        <div class="field">
+          <label for="fScope">Project Scope</label>
+          <select id="fScope" name="scope" required>
+            <option value="RTA/RTI Cabinets">RTA / RTI Cabinets</option>
+            <option value="Flooring Solutions">Flooring Solutions</option>
+            <option value="Both / Full Project">Both / Full Project</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fNotes">Selected Lines / Approximate Sq Ft or Door Count</label>
+          <textarea id="fNotes" name="notes" rows="3" placeholder="e.g., White Shaker + Wide-Plank White Oak, ~1,200 sq ft"></textarea>
+        </div>
+        <div class="field">
+          <label>Preferred Callback Window</label>
+          <div class="toggle-row">
+            <button type="button" class="toggle-btn active" data-win="Morning">Morning</button>
+            <button type="button" class="toggle-btn" data-win="Afternoon">Afternoon</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="fName">Your Name</label>
+          <input id="fName" name="name" type="text" required placeholder="Full name">
+        </div>
+        <div class="field">
+          <label for="fPhone">Your phone number</label>
+          <input id="fPhone" name="phone" type="tel" required placeholder="Your phone number">
+        </div>
+        <div class="field">
+          <label for="fEmail">Email Address</label>
+          <input id="fEmail" name="email" type="email" required placeholder="you@company.ca">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Submit Quote Request</button>
+        <div id="fStatus" style="font-size:13px;font-weight:600;color:#0F766E;"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <span>Toronto Building Supply &middot; Ontario Trade &amp; Project Supply</span>
+    <a href="https://torontobuildingsupply.ca/privacy/">Privacy Policy</a>
+  </footer>
+
+  <script>
+    (() => {
+      const CDN = "https://cdn.jsdelivr.net/gh/saibuilds/seo-drip-pages@main/torontobuildingsupply.ca/images/catalog/";
+      const ITEMS = [
+        { cat: "cabinets", tag: "RTA / RTI Cabinets", name: "White Shaker", desc: "Classic matte white shaker doors with 3/4-inch plywood box construction and soft-close hardware.", img: CDN + "cabinet-white-shaker.jpg" },
+        { cat: "cabinets", tag: "RTA / RTI Cabinets", name: "Rift White Oak Slab", desc: "Clean vertical-grain rift white oak flat-panel doors built for contemporary Ontario kitchens.", img: CDN + "cabinet-rift-oak.jpg" },
+        { cat: "cabinets", tag: "RTA / RTI Cabinets", name: "Matte Charcoal Shaker", desc: "Deep matte charcoal shaker finish with durable 2K-style surface resistance and concealed hinges.", img: CDN + "cabinet-matte-charcoal.jpg" },
+        { cat: "cabinets", tag: "RTA / RTI Cabinets", name: "Espresso / Walnut Shaker", desc: "Rich dark walnut-toned shaker cabinetry suited for warm kitchens and custom islands.", img: CDN + "cabinet-espresso-walnut.jpg" },
+        { cat: "cabinets", tag: "RTA / RTI Cabinets", name: "Bathroom Vanity", desc: "Moisture-resistant floating and freestanding vanity cabinets ready for quartz tops.", img: CDN + "cabinet-bathroom-vanity.jpg" },
+        { cat: "flooring", tag: "Flooring Solutions", name: "Wide-Plank White Oak Engineered Hardwood", desc: "Multi-ply stable European white oak planks engineered for Ontario seasonal humidity.", img: CDN + "flooring-white-oak.jpg" },
+        { cat: "flooring", tag: "Flooring Solutions", name: "Waterproof SPC Rigid-Core Vinyl Plank", desc: "100% waterproof rigid-core click planks with acoustic underlayment for basements and condos.", img: CDN + "flooring-spc-vinyl.jpg" },
+        { cat: "flooring", tag: "Flooring Solutions", name: "Commercial Laminate AC4 / AC5", desc: "High-abrasion AC4/AC5 rated laminate built for busy retail, office, and family spaces.", img: CDN + "flooring-commercial-laminate.jpg" },
+        { cat: "flooring", tag: "Flooring Solutions", name: "Porcelain Floor & Wall Tile", desc: "Large-format rectified matte porcelain tile for foyers, kitchens, and commercial lobbies.", img: CDN + "flooring-porcelain-tile.jpg" }
+      ];
+
+      const grid = document.getElementById("catalogGrid");
+      const notesEl = document.getElementById("fNotes");
+      let activeCat = "ALL";
+      let callbackWindow = "Morning";
+
+      function renderCatalog() {
+        while (grid.firstChild) grid.removeChild(grid.firstChild);
+        ITEMS.filter((it) => activeCat === "ALL" || it.cat === activeCat).forEach((it) => {
+          const card = document.createElement("article"); card.className = "card";
+          const img = document.createElement("img");
+          img.src = it.img; img.alt = it.name; img.width = 960; img.height = 720; img.loading = "lazy";
+          const body = document.createElement("div"); body.className = "card-body";
+          const tag = document.createElement("span"); tag.className = "card-tag"; tag.textContent = it.tag;
+          const h2 = document.createElement("h2"); h2.textContent = it.name;
+          const p = document.createElement("p"); p.textContent = it.desc;
+          body.appendChild(tag); body.appendChild(h2); body.appendChild(p);
+
+          const foot = document.createElement("div"); foot.className = "card-foot";
+          const btn = document.createElement("button"); btn.type = "button"; btn.className = "btn"; btn.style.width = "100%"; btn.textContent = "Add to Quote";
+          btn.addEventListener("click", () => {
+            const cur = notesEl.value.trim();
+            if (!cur.includes(it.name)) notesEl.value = cur ? cur + ", " + it.name : it.name;
+            document.getElementById("quote-form").scrollIntoView({ behavior: "smooth" });
+          });
+          foot.appendChild(btn);
+
+          card.appendChild(img); card.appendChild(body); card.appendChild(foot);
+          grid.appendChild(card);
+        });
+      }
+
+      document.querySelectorAll("[data-cat]").forEach((b) => {
+        b.addEventListener("click", () => {
+          document.querySelectorAll("[data-cat]").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          activeCat = b.getAttribute("data-cat");
+          renderCatalog();
+        });
+      });
+
+      const range = document.getElementById("compareRange");
+      const topBox = document.getElementById("compareTop");
+      const line = document.getElementById("compareLine");
+      range.addEventListener("input", () => {
+        const v = range.value + "%";
+        topBox.style.width = v;
+        line.style.left = v;
+      });
+
+      document.querySelectorAll("[data-win]").forEach((b) => {
+        b.addEventListener("click", () => {
+          document.querySelectorAll("[data-win]").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          callbackWindow = b.getAttribute("data-win");
+        });
+      });
+
+      document.getElementById("tbsForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const st = document.getElementById("fStatus");
+        st.textContent = "Submitting...";
+        try {
+          const res = await fetch("https://portfolio-lead-intake.saibuilds.workers.dev/api/leads", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              domain: "torontobuildingsupply.ca",
+              funnel: "/start/rta-cabinets-flooring-catalog/",
+              scope: document.getElementById("fScope").value,
+              notes: notesEl.value,
+              callback_window: callbackWindow,
+              name: document.getElementById("fName").value,
+              phone: document.getElementById("fPhone").value,
+              email: document.getElementById("fEmail").value
+            })
+          });
+          if (res.ok) st.textContent = "Quote request received. Our trade desk will follow up.";
+          else st.textContent = "Please check your details and try again.";
+        } catch (_) {
+          st.textContent = "Network error. Please try again.";
+        }
+      });
+
+      renderCatalog();
+    })();
+  </script>
+</body>
+</html>
