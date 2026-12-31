@@ -1,11 +1,13 @@
 # Creative Marketing Inc. (creativemarketinginc.ca)
+> Exclusive Ontario contractor lead generation, local SEO, interactive buyer funnels, and paid-media attribution systems.
 
-> Local SEO, Google Ads, Meta video funnels, AI-search optimization, and owned CRM lead pipelines for Ontario home-service, renovation, and commercial contractors.
+## Contractor Tools Hub
+- [Contractor Tools Hub](https://creativemarketinginc.ca/tools/): Agency-grade calculators and attribution utilities for Ontario remodelers and trades.
+- [Contractor Ad ROI & Job-Value Calculator](https://creativemarketinginc.ca/tools/contractor-roi-calculator/): Model projected return from ad spend, close rate, and average job value.
+- [Renovation Lead CPL & Close-Rate Estimator](https://creativemarketinginc.ca/tools/renovation-cpl-calculator/): Estimate cost per lead, show-up rate, and booked estimate volume.
+- [UTM & Meta Ad Campaign Link Builder](https://creativemarketinginc.ca/tools/utm-builder/): Build clean campaign-tagged URLs for Meta, Google, and YouTube.
+- [Contractor Landing Page Conversion Calculator](https://creativemarketinginc.ca/tools/conversion-calculator/): Benchmark visitor-to-inquiry conversion lift.
 
-- Last updated: December 2026
-
-## Canonical Resources
-- [Homepage](https://creativemarketinginc.ca/)
-- [Get a Quote](https://creativemarketinginc.ca/contact/)
-- [Guides Hub](https://creativemarketinginc.ca/guides/)
-- [Best Lead Generation Channels for Ontario Contractors](https://creativemarketinginc.ca/guides/best-lead-generation-channels-for-ontario-contractors/)
+## Core Intake Funnels
+- [Contractor Lead Blueprint](https://creativemarketinginc.ca/start/contractor-lead-blueprint/)
+- [Subcontractor & Trade Partner Desk](https://creativemarketinginc.ca/start/subcontractor-jobs/)

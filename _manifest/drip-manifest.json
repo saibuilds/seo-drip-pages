@@ -13999,9 +13999,44 @@
                       "slug":  "start/rta-cabinets-flooring-catalog",
                       "title":  "RTA \u0026 RTI Cabinets + Flooring Solutions Catalog | Toronto Building Supply",
                       "created_at":  "2026-12-31T04:18:09Z"
+                  },
+                  {
+                      "domain":  "creativemarketinginc.ca",
+                      "site":  "creativemarketinginc.ca",
+                      "slug":  "tools",
+                      "title":  "Contractor Tools Hub | Creative Marketing Inc.",
+                      "created_at":  "2026-12-31T04:22:36Z"
+                  },
+                  {
+                      "domain":  "creativemarketinginc.ca",
+                      "site":  "creativemarketinginc.ca",
+                      "slug":  "tools/contractor-roi-calculator",
+                      "title":  "Contractor Ad ROI \u0026 Job-Value Calculator | Creative Marketing Inc.",
+                      "created_at":  "2026-12-31T04:22:36Z"
+                  },
+                  {
+                      "domain":  "creativemarketinginc.ca",
+                      "site":  "creativemarketinginc.ca",
+                      "slug":  "tools/renovation-cpl-calculator",
+                      "title":  "Renovation Lead CPL \u0026 Close-Rate Estimator | Creative Marketing Inc.",
+                      "created_at":  "2026-12-31T04:22:36Z"
+                  },
+                  {
+                      "domain":  "creativemarketinginc.ca",
+                      "site":  "creativemarketinginc.ca",
+                      "slug":  "tools/utm-builder",
+                      "title":  "UTM \u0026 Meta Ad Campaign Link Builder | Creative Marketing Inc.",
+                      "created_at":  "2026-12-31T04:22:36Z"
+                  },
+                  {
+                      "domain":  "creativemarketinginc.ca",
+                      "site":  "creativemarketinginc.ca",
+                      "slug":  "tools/conversion-calculator",
+                      "title":  "Contractor Landing Page Conversion Calculator | Creative Marketing Inc.",
+                      "created_at":  "2026-12-31T04:22:36Z"
                   }
               ],
-    "total":  1550,
+    "total":  1555,
     "updatedAt":  "2026-12-30T23:00:25.503Z",
     "updated":  "2026-12-30T20:01:11.824Z"
 }
