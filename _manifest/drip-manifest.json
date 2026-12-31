@@ -13998,42 +13998,54 @@
       "site": "torontobuildingsupply.ca",
       "slug": "start/rta-cabinets-flooring-catalog",
       "title": "RTA & RTI Cabinets + Flooring Solutions Catalog | Toronto Building Supply",
-      "created_at": "2026-12-31T04:18:09Z"
+      "created_at": "2026-12-31T04:18:09Z",
+      "path": "/start/rta-cabinets-flooring-catalog/",
+      "url": "https://torontobuildingsupply.ca/start/rta-cabinets-flooring-catalog/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools",
       "title": "Contractor Tools Hub | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/",
+      "url": "https://creativemarketinginc.ca/tools/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/contractor-roi-calculator",
       "title": "Contractor Ad ROI & Job-Value Calculator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/contractor-roi-calculator/",
+      "url": "https://creativemarketinginc.ca/tools/contractor-roi-calculator/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/renovation-cpl-calculator",
       "title": "Renovation Lead CPL & Close-Rate Estimator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/renovation-cpl-calculator/",
+      "url": "https://creativemarketinginc.ca/tools/renovation-cpl-calculator/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/utm-builder",
       "title": "UTM & Meta Ad Campaign Link Builder | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/utm-builder/",
+      "url": "https://creativemarketinginc.ca/tools/utm-builder/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/conversion-calculator",
       "title": "Contractor Landing Page Conversion Calculator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/conversion-calculator/",
+      "url": "https://creativemarketinginc.ca/tools/conversion-calculator/"
     },
     {
       "domain": "sathideals.ca",
@@ -14043,6 +14055,24 @@
       "url": "https://sathideals.ca/start/happy-new-year-2027/",
       "kind": "Funnel",
       "added_at": "2026-12-31T14:44:15.531Z"
+    },
+    {
+      "domain": "sathideals.ca",
+      "site": "sathideals.ca",
+      "path": "/start/keys-to-your-home-rto/",
+      "file": "sathideals.ca/start/keys-to-your-home-rto/index.html",
+      "url": "https://sathideals.ca/start/keys-to-your-home-rto/",
+      "kind": "Funnel",
+      "published": "2026-12-31"
+    },
+    {
+      "domain": "sathideals.ca",
+      "site": "sathideals.ca",
+      "path": "/start/keys-to-your-home-buyer/",
+      "file": "sathideals.ca/start/keys-to-your-home-buyer/index.html",
+      "url": "https://sathideals.ca/start/keys-to-your-home-buyer/",
+      "kind": "Funnel",
+      "published": "2026-12-31"
     }
   ],
   "total": 1555,
