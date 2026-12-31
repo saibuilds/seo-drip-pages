@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Custom Closet & Walk-In Showcase | ClosetNorth</title>
-  <meta name="description" content="Drag to compare wire-shelf clutter against custom built-in walk-in closets, LED lighting, and soft-close millwork by ClosetNorth." />
+  <title>Compare Custom Closet &amp; Walk-In Options | ClosetNorth</title>
+  <meta name="description" content="Drag to compare full-back built-in organizers against custom walk-in island closets with LED lighting and soft-close millwork by ClosetNorth." />
   <link rel="canonical" href="https://closetnorth.ca/start/custom-closet-showcase/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -122,22 +122,22 @@
 
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Interactive Walk-In Closet Showcase</span>
-      <h1>Turn Wire-Shelf Clutter Into a Calm, Boutique-Style Custom Walk-In Closet</h1>
-      <p>Slide to inspect how floor-to-ceiling towers, soft-close drawers, and integrated warm LEDs transform everyday mornings — then match your space in 60 seconds.</p>
+      <span class="eyebrow">Interactive Closet Option Comparison</span>
+      <h1>Compare Custom Built-In &amp; Boutique Walk-In Closet Layouts Side by Side</h1>
+      <p>Drag the slider below to compare a full-back built-in organizer against a custom walk-in island layout — then match your space in 60 seconds.</p>
 
       <div class="ba-stage" id="baStage">
-        <img class="ba-img" src="/assets/studio/type-walkin-island.webp" alt="After: Custom ClosetNorth" loading="eager" / width="1280" height="720">
+        <img class="ba-img" src="/assets/studio/type-walkin-island.webp" alt="Option B: Walk-In Island Closet System" loading="eager" / width="1280" height="720">
         <div class="ba-before-wrap" id="baBeforeWrap">
-          <img id="baBeforeImg" src="/assets/studio/type-fullback-builtin.webp" alt="Before: Basic Shelving" loading="eager" / width="1280" height="720">
+          <img id="baBeforeImg" src="/assets/studio/type-fullback-builtin.webp" alt="Option A: Full-Back Built-In Closet" loading="eager" / width="1280" height="720">
         </div>
-        <span class="ba-tag left">Before: Basic Shelving</span>
-        <span class="ba-tag right">After: Custom ClosetNorth</span>
+        <span class="ba-tag left">Option A: Full-Back Built-In</span>
+        <span class="ba-tag right">Option B: Walk-In Island</span>
         <div class="ba-line" id="baLine"></div>
         <div class="ba-knob" id="baKnob" aria-hidden="true">&#8644;</div>
-        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag to compare before and after" />
+        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag slider to compare options side by side" />
       </div>
-      <div class="ba-hint">&#8592; Drag slider left or right to compare Before &amp; After &#8594;</div>
+      <div class="ba-hint">&#8592; Drag slider left or right to compare Option A &amp; Option B &#8594;</div>
 
       <div class="hotspots-bar">
         <button type="button" class="hs-btn active" data-hs="25"><strong>01 · Floor-to-Ceiling Towers</strong><span>Zero wasted vertical space with double hanging and adjustable shelving.</span></button>
@@ -316,7 +316,7 @@
     busy = true; const btn = document.getElementById('submitBtn'); const orig = btn.textContent; btn.disabled = true; btn.textContent = 'Sending...';
     const att = 'att_' + Date.now() + '_' + Math.random().toString(36).slice(2,7);
     try {
-      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"closetnorth.ca", brand:"ClosetNorth", city: answers.city || 'Toronto', project_type: "Custom Closet & Walk-In Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "custom-closet-showcase", ticket: "MAR-427", preferred_call_time: callTime }) }) });
+      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"closetnorth.ca", brand:"ClosetNorth", city: answers.city || 'Toronto', project_type: "Custom Closet Option Comparison Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "custom-closet-showcase", ticket: "MAR-427", preferred_call_time: callTime }) }) });
       const d = await r.json().catch(() => ({}));
       const id = d.id || d.lead_id || d.leadId || '';
       if (!r.ok || d.ignored || !String(id).startsWith('ld_')) throw new Error(d.error || 'Could not confirm submission.');

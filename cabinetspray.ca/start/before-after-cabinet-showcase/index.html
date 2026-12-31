@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Before & After Cabinet Refinishing Showcase | CabinetSpray</title>
-  <meta name="description" content="Drag to compare dated oak cabinets against factory-sprayed satin matte-white shaker cabinets by CabinetSpray." />
+  <title>Compare Cabinet Finish Styles &amp; Colours | CabinetSpray</title>
+  <meta name="description" content="Drag to compare classic wood tones against factory-sprayed satin matte-white shaker cabinet finishes by CabinetSpray." />
   <link rel="canonical" href="https://cabinetspray.ca/start/before-after-cabinet-showcase/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -122,22 +122,22 @@
 
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Interactive Before & After Showcase</span>
-      <h1>See How Factory-Sprayed Satin Refinishing Transforms Dated Oak Cabinets</h1>
-      <p>Keep your sturdy cabinet boxes and layout while upgrading every door and frame to a smooth, factory-cured finish. Drag the comparison bar below.</p>
+      <span class="eyebrow">Interactive Finish Style Comparison</span>
+      <h1>Compare Classic Wood Grain Against Factory-Sprayed Satin Matte White</h1>
+      <p>Keep your sturdy cabinet boxes and layout while upgrading every door and frame to a smooth, factory-cured finish. Drag the comparison bar below to compare finishes.</p>
 
       <div class="ba-stage" id="baStage">
-        <img class="ba-img" src="/images/2027/factory-matte-white-shaker.jpg" alt="After: Factory Matte White" loading="eager" / width="1280" height="720">
+        <img class="ba-img" src="/images/2027/factory-matte-white-shaker.jpg" alt="Finish B: Factory Matte White Shaker Cabinets" loading="eager" / width="1280" height="720">
         <div class="ba-before-wrap" id="baBeforeWrap">
-          <img id="baBeforeImg" src="/assets/ba-before.webp" alt="Before: Dated Oak" loading="eager" / width="1280" height="720">
+          <img id="baBeforeImg" src="/assets/ba-before.webp" alt="Finish A: Classic Wood Tone Cabinets" loading="eager" / width="1280" height="720">
         </div>
-        <span class="ba-tag left">Before: Dated Oak</span>
-        <span class="ba-tag right">After: Factory Matte White</span>
+        <span class="ba-tag left">Finish A: Classic Wood Tone</span>
+        <span class="ba-tag right">Finish B: Factory Matte White</span>
         <div class="ba-line" id="baLine"></div>
         <div class="ba-knob" id="baKnob" aria-hidden="true">&#8644;</div>
-        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag to compare before and after" />
+        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag slider to compare options side by side" />
       </div>
-      <div class="ba-hint">&#8592; Drag slider left or right to compare Before &amp; After &#8594;</div>
+      <div class="ba-hint">&#8592; Drag slider left or right to compare Finish A &amp; Finish B &#8594;</div>
 
       <div class="hotspots-bar">
         <button type="button" class="hs-btn active" data-hs="25"><strong>01 · Degrease & Sanding Prep</strong><span>Every door is removed, cleaned, grain-filled, and sanded smooth in-shop.</span></button>
@@ -316,7 +316,7 @@
     busy = true; const btn = document.getElementById('submitBtn'); const orig = btn.textContent; btn.disabled = true; btn.textContent = 'Sending...';
     const att = 'att_' + Date.now() + '_' + Math.random().toString(36).slice(2,7);
     try {
-      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"cabinetspray.ca", brand:"CabinetSpray", city: answers.city || 'Toronto', project_type: "Before & After Cabinet Refinishing Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "before-after-cabinet-showcase", ticket: "MAR-431", preferred_call_time: callTime }) }) });
+      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"cabinetspray.ca", brand:"CabinetSpray", city: answers.city || 'Toronto', project_type: "Cabinet Finish Style Comparison Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "before-after-cabinet-showcase", ticket: "MAR-431", preferred_call_time: callTime }) }) });
       const d = await r.json().catch(() => ({}));
       const id = d.id || d.lead_id || d.leadId || '';
       if (!r.ok || d.ignored || !String(id).startsWith('ld_')) throw new Error(d.error || 'Could not confirm submission.');

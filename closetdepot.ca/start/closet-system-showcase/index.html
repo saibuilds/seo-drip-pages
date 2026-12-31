@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Custom Closet System Before &amp; After Showcase | ClosetDepot</title>
-  <meta name="description" content="Drag to compare empty wire-rack closets against precision-cut Canadian melamine walk-in islands, reach-in built-ins, and walnut glass systems from ClosetDepot." />
+  <title>Compare Custom Closet Systems &amp; Material Options | ClosetDepot</title>
+  <meta name="description" content="Drag to compare Canadian melamine material options against custom walk-in island closet systems from ClosetDepot." />
   <link rel="canonical" href="https://closetdepot.ca/start/closet-system-showcase/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,7 +31,7 @@
     .ba-stage { position:relative; border-radius:22px; overflow:hidden; border:1px solid var(--border); box-shadow:0 22px 54px rgba(28,25,23,.09); background:#1C1917; aspect-ratio:16/9; user-select:none; touch-action:pan-y; }
     .ba-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; pointer-events:none; }
     .ba-before-wrap { position:absolute; inset:0; width:50%; overflow:hidden; }
-    .ba-before-wrap img { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; filter:grayscale(0.65) brightness(0.84) contrast(0.92); }
+    .ba-before-wrap img { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover;  }
     .ba-line { position:absolute; top:0; bottom:0; left:50%; width:3px; background:#FFFFFF; box-shadow:0 0 12px rgba(0,0,0,.45); transform:translateX(-50%); pointer-events:none; }
     .ba-knob { position:absolute; top:50%; left:50%; width:46px; height:46px; border-radius:999px; background:#FFFFFF; color:var(--ink); display:flex; align-items:center; justify-content:center; font-weight:800; box-shadow:0 6px 22px rgba(0,0,0,.35); transform:translate(-50%,-50%); pointer-events:none; border:2px solid var(--accent); }
     .ba-range { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; z-index:10; margin:0; }
@@ -102,22 +102,22 @@
 
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Interactive Closet System Showcase</span>
-      <h1>See How Basic Closet Walls Transform Into Precision-Cut Built-In Systems</h1>
-      <p>Drag the interactive slider below to compare standard shelving against a full Canadian melamine walk-in island system, then choose your build tier.</p>
+      <span class="eyebrow">Interactive Closet System Comparison</span>
+      <h1>Compare Canadian Melamine Finishes &amp; Custom Walk-In Island Systems</h1>
+      <p>Drag the interactive slider below to compare our Canadian melamine finish options against a full walk-in island closet system, then choose your build tier.</p>
 
       <div class="ba-stage" id="baStage">
-        <img class="ba-img" src="/assets/studio/type-walkin-island.webp" alt="After: Custom Walk-In Closet Island System" width="1280" height="720" loading="eager" fetchpriority="high" />
+        <img class="ba-img" src="/assets/studio/type-walkin-island.webp" alt="System B: Custom Walk-In Closet Island System" width="1280" height="720" loading="eager" fetchpriority="high" />
         <div class="ba-before-wrap" id="baBeforeWrap">
-          <img id="baBeforeImg" src="/assets/studio/mat-canadian-melamine.webp" alt="Before: Unorganized Shelving &amp; Raw Panel Stage" width="1280" height="720" loading="eager" />
+          <img id="baBeforeImg" src="/assets/studio/mat-canadian-melamine.webp" alt="System A: Canadian Melamine Panel Finish Options" width="1280" height="720" loading="eager" />
         </div>
-        <span class="ba-tag left">Before: Raw Panel Stage</span>
-        <span class="ba-tag right">After: Walk-In Island System</span>
+        <span class="ba-tag left">System A: Canadian Melamine</span>
+        <span class="ba-tag right">System B: Walk-In Island</span>
         <div class="ba-line" id="baLine"></div>
         <div class="ba-knob" id="baKnob" aria-hidden="true">&#8644;</div>
-        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag to compare before and after closet system" />
+        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag slider to compare options side by side" />
       </div>
-      <div class="ba-hint">&#8592; Drag slider left or right to compare Before &amp; After &#8594;</div>
+      <div class="ba-hint">&#8592; Drag slider left or right to compare System A &amp; System B &#8594;</div>
 
       <div class="tier-grid">
         <button type="button" class="tier-btn active" data-tier="Walk-In Island System" data-pos="25"><strong>Walk-In Island System</strong><span>Double hanging towers, center drawer island, soft-close slides, and shoe cubbies.</span></button>
@@ -282,7 +282,7 @@
     busy = true; const btn = document.getElementById('submitBtn'); const orig = btn.textContent; btn.disabled = true; btn.textContent = 'Sending...';
     const att = 'att_' + Date.now() + '_' + Math.random().toString(36).slice(2,7);
     try {
-      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"closetdepot.ca", brand:"ClosetDepot", city: answers.city || 'Toronto', project_type: "Custom Closet System Before & After Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "closet-system-showcase", ticket: 'MAR-445', preferred_call_time: callTime }) }) });
+      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"closetdepot.ca", brand:"ClosetDepot", city: answers.city || 'Toronto', project_type: "Custom Closet System Comparison Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "closet-system-showcase", ticket: 'MAR-445', preferred_call_time: callTime }) }) });
       const d = await r.json().catch(() => ({}));
       const id = d.id || d.lead_id || d.leadId || '';
       if (!r.ok || d.ignored || !String(id).startsWith('ld_')) throw new Error(d.error || 'Could not confirm submission.');

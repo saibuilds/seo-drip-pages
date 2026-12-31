@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Before & After Kitchen Refinishing Showcase | Refinish Depot</title>
-  <meta name="description" content="Drag to compare worn kitchen doors against factory-refinished two-tone sage and white shaker cabinetry by Refinish Depot." />
+  <title>Compare Kitchen Refinishing Styles &amp; Finishes | Refinish Depot</title>
+  <meta name="description" content="Drag to compare classic bright white cabinetry against two-tone sage and white factory-finished shaker kitchens by Refinish Depot." />
   <link rel="canonical" href="https://refinishdepot.ca/start/before-after-refinishing-showcase/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -122,22 +122,22 @@
 
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Studio Refinishing & Door Upgrade</span>
-      <h1>Compare Worn Cabinet Doors Against a Two-Tone Factory Refinished Kitchen</h1>
-      <p>Drag the interactive slider below to see how smooth shop-cured coatings and optional new shaker doors revitalize your kitchen without demolition.</p>
+      <span class="eyebrow">Interactive Finish &amp; Door Comparison</span>
+      <h1>Compare Clean Condo White Against Two-Tone Sage &amp; White Shaker Finishes</h1>
+      <p>Drag the interactive slider below to compare two shop-cured cabinet finishing styles and explore optional shaker door upgrades without demolition.</p>
 
       <div class="ba-stage" id="baStage">
-        <img class="ba-img" src="/images/2027/two-tone-sage-island.jpg" alt="After: Two-Tone Sage & White" loading="eager" / width="1280" height="720">
+        <img class="ba-img" src="/images/2027/two-tone-sage-island.jpg" alt="Finish B: Two-Tone Sage and White Shaker Finish" loading="eager" / width="1280" height="720">
         <div class="ba-before-wrap" id="baBeforeWrap">
-          <img id="baBeforeImg" src="/images/2027/toronto-condo-kitchen-refresh.jpg" alt="Before: Worn Finish" loading="eager" / width="1280" height="720">
+          <img id="baBeforeImg" src="/images/2027/toronto-condo-kitchen-refresh.jpg" alt="Finish A: Classic Bright White Kitchen Finish" loading="eager" / width="1280" height="720">
         </div>
-        <span class="ba-tag left">Before: Worn Finish</span>
-        <span class="ba-tag right">After: Two-Tone Sage & White</span>
+        <span class="ba-tag left">Finish A: Bright Condo White</span>
+        <span class="ba-tag right">Finish B: Two-Tone Sage &amp; White</span>
         <div class="ba-line" id="baLine"></div>
         <div class="ba-knob" id="baKnob" aria-hidden="true">&#8644;</div>
-        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag to compare before and after" />
+        <input class="ba-range" id="baRange" type="range" min="5" max="95" value="50" aria-label="Drag slider to compare options side by side" />
       </div>
-      <div class="ba-hint">&#8592; Drag slider left or right to compare Before &amp; After &#8594;</div>
+      <div class="ba-hint">&#8592; Drag slider left or right to compare Finish A &amp; Finish B &#8594;</div>
 
       <div class="hotspots-bar">
         <button type="button" class="hs-btn active" data-hs="25"><strong>01 · Multi-Coat Shop Curing</strong><span>Catalyzed industrial coatings resist everyday moisture, heat, and fingerprints.</span></button>
@@ -316,7 +316,7 @@
     busy = true; const btn = document.getElementById('submitBtn'); const orig = btn.textContent; btn.disabled = true; btn.textContent = 'Sending...';
     const att = 'att_' + Date.now() + '_' + Math.random().toString(36).slice(2,7);
     try {
-      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"refinishdepot.ca", brand:"Refinish Depot", city: answers.city || 'Toronto', project_type: "Before & After Kitchen Refinishing Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "before-after-refinishing-showcase", ticket: "MAR-431", preferred_call_time: callTime }) }) });
+      const r = await fetch(INTAKE_URL, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name, phone, email, domain:"refinishdepot.ca", brand:"Refinish Depot", city: answers.city || 'Toronto', project_type: "Kitchen Refinishing Style Comparison Showcase", source_url: location.href, attempt_id: att, utm: attrib, fields: Object.assign({}, answers, { funnel: "before-after-refinishing-showcase", ticket: "MAR-431", preferred_call_time: callTime }) }) });
       const d = await r.json().catch(() => ({}));
       const id = d.id || d.lead_id || d.leadId || '';
       if (!r.ok || d.ignored || !String(id).startsWith('ld_')) throw new Error(d.error || 'Could not confirm submission.');
