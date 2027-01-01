@@ -47,8 +47,19 @@ a{color:inherit;text-decoration:none}
 .du-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin:14px 0 6px;font-size:12.5px;font-weight:700;color:var(--muted)}
 .du-sub-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
 .du-mini-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);background:#f8fafc;color:var(--ink);font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
-.du-instant-box{display:none;max-width:460px;margin:16px auto 0;padding:16px;border-radius:16px;background:var(--accent-soft);border:1.5px solid var(--line);text-align:left}
+.du-instant-box{display:none;max-width:460px;margin:16px auto 0;padding:22px 18px;border-radius:20px;background:#0b0c10;color:#fff;border:1px solid #27272a;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.35)}
 .du-instant-box.open{display:block}
+.du-live-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#e4e4e7;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.du-orb-wrap{display:flex;justify-content:center;margin:6px 0 18px}
+.du-orb{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d9f99d,#a3e635);box-shadow:0 0 0 10px rgba(163,230,53,.18),0 0 36px rgba(163,230,53,.45);animation:orbPulse 2s ease-in-out infinite}
+@keyframes orbPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 10px rgba(163,230,53,.18),0 0 32px rgba(163,230,53,.45)}50%{transform:scale(1.07);box-shadow:0 0 0 16px rgba(163,230,53,.08),0 0 46px rgba(163,230,53,.65)}}
+.du-live-eyebrow{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#bef264;margin-bottom:6px}
+.du-live-title{margin:0 0 6px;font-size:28px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.du-live-sub{margin:0 auto 16px;font-size:13.5px;color:#a1a1aa;line-height:1.45;max-width:340px}
+.du-instant-box .lbl{color:#e4e4e7;text-align:left}
+.du-instant-box .inp{background:#18181b;border-color:#3f3f46;color:#fff}
+.du-instant-box .cta{background:#bef264;color:#09090b}
+.du-pick-instead{display:inline-block;margin-top:12px;font-size:12.5px;color:#a1a1aa;text-decoration:underline}
 .du-alt-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:14px;font-weight:800;color:var(--ink);padding:10px 16px;border-radius:999px;background:#f1f5f9;min-height:44px}
 .rpf-card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:22px 18px 24px;box-shadow:0 16px 38px rgba(15,23,42,.06)}
 .rpf-eyebrow{text-align:center;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
@@ -107,16 +118,20 @@ a{color:inherit;text-decoration:none}
     <div class="du-sub-btns"><button type="button" class="du-mini-btn" id="openInstantCall">⚡ Or Request an Instant Callback</button><a class="du-mini-btn" href="https://wa.me/16478382378?text=Hi%20SathiDeals!%20I%20would%20like%20to%20speak%20with%20a%20specialist%20right%20now." target="_blank" rel="noopener">💬 Live WhatsApp</a></div>
 
     <div class="du-instant-box" id="instantBox">
+      <div class="du-live-pill">✓ You're in. Connecting your call now</div>
+      <div class="du-orb-wrap"><div class="du-orb"></div></div>
+      <div class="du-live-eyebrow">A SPECIALIST IS AVAILABLE RIGHT NOW</div>
+      <h2 class="du-live-title">Stay right here.</h2>
+      <p class="du-live-sub">Someone from our Ontario team is joining you in seconds. Drop your number below for an immediate ringback:</p>
       <form id="instantForm" data-antispam-guard novalidate>
-        <div style="font-weight:800;font-size:14.5px;margin-bottom:4px">⚡ Instant Live Callback — Right Now</div>
-        <div style="font-size:12.5px;color:var(--muted);margin-bottom:8px">Enter your name and number and our Ontario specialist will ring you right away.</div>
         <label class="lbl" for="iName">Your Name *</label>
         <input class="inp" id="iName" required placeholder="First name" autocomplete="name">
         <label class="lbl" for="iPhone">Phone Number *</label>
         <input class="inp" id="iPhone" type="tel" required placeholder="Your phone number" autocomplete="tel">
         <div class="err" id="iErr" hidden></div>
-        <button type="submit" class="cta" id="iSub">Call Me Right Now &#8250;</button>
+        <button type="submit" class="cta" id="iSub">Connect My Call Now &#8250;</button>
       </form>
+      <a class="du-pick-instead" href="#belowSection">Not a good time? Pick a time instead</a>
     </div>
 
     <div>
