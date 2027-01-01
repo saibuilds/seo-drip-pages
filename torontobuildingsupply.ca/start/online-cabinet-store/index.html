@@ -29,9 +29,16 @@
     .btn.active { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
     .badge { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: #FFFFFF; color: var(--accent); font-size: 12px; font-weight: 800; }
     .wrap { max-width: 1240px; margin: 0 auto; padding: 28px 16px 72px; }
-    .hero { margin-bottom: 22px; }
+    .hero { margin-bottom: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: center; }
     .hero h1 { margin: 0 0 8px; font-size: clamp(24px, 4vw, 34px); letter-spacing: -0.025em; }
-    .hero p { margin: 0; color: var(--muted); font-size: 15px; max-width: 780px; }
+    .hero p { margin: 0; color: var(--muted); font-size: 15px; max-width: 560px; }
+    .reel-card { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); background: #0F172A; aspect-ratio: 16/10; box-shadow: 0 12px 30px rgba(15,23,42,0.08); }
+    .reel-slide { position: absolute; inset: 0; opacity: 0; transform: scale(1.06); transition: opacity 0.7s ease, transform 4.5s cubic-bezier(0.22,1,0.36,1); }
+    .reel-slide.active { opacity: 1; transform: scale(1); }
+    .reel-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .reel-hud { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; background: rgba(15,23,42,0.78); backdrop-filter: blur(8px); padding: 8px 12px; border-radius: 10px; color: #FFFFFF; font-size: 12px; }
+    .reel-btn { min-height: 36px; padding: 0 12px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.12); color: #FFFFFF; font-weight: 600; cursor: pointer; font-size: 12px; }
+    @media (prefers-reduced-motion: reduce) { .reel-slide { transition: opacity 0.2s ease; transform: none !important; } }
     .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin: 20px 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
     .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
     .swatches { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
@@ -81,8 +88,20 @@
 
   <main class="wrap">
     <section class="hero">
-      <h1>Online RTA/RTI Cabinet &amp; Flooring Storefront</h1>
-      <p>Select your cabinet styles, vanity widths, and flooring specifications below. Build your itemized project bag and submit a direct Ontario trade or homeowner quote request.</p>
+      <div>
+        <h1>Online RTA/RTI Cabinet &amp; Flooring Storefront</h1>
+        <p>Select your cabinet styles, vanity widths, and flooring specifications below. Build your itemized project bag and submit a direct Ontario trade or homeowner quote request.</p>
+      </div>
+      <div class="reel-card" aria-label="Loopable Studio Product Motion Reel">
+        <div class="reel-slide active" data-rlabel="White Shaker · 3/4-Inch Plywood RTA"><img src="https://cdn.jsdelivr.net/gh/saibuilds/seo-drip-pages@main/torontobuildingsupply.ca/images/catalog/cabinet-white-shaker.jpg" alt="White Shaker Cabinet Studio Loop" width="960" height="720"></div>
+        <div class="reel-slide" data-rlabel="Rift White Oak · Architectural Slab"><img src="https://cdn.jsdelivr.net/gh/saibuilds/seo-drip-pages@main/torontobuildingsupply.ca/images/catalog/cabinet-rift-oak.jpg" alt="Rift White Oak Slab Studio Loop" width="960" height="720" loading="lazy"></div>
+        <div class="reel-slide" data-rlabel="Matte Charcoal · Soft-Close Shaker"><img src="https://cdn.jsdelivr.net/gh/saibuilds/seo-drip-pages@main/torontobuildingsupply.ca/images/catalog/cabinet-matte-charcoal.jpg" alt="Matte Charcoal Cabinet Studio Loop" width="960" height="720" loading="lazy"></div>
+        <div class="reel-slide" data-rlabel="Wide-Plank European White Oak Flooring"><img src="https://cdn.jsdelivr.net/gh/saibuilds/seo-drip-pages@main/torontobuildingsupply.ca/images/catalog/flooring-white-oak.jpg" alt="Wide-Plank White Oak Flooring Studio Loop" width="960" height="720" loading="lazy"></div>
+        <div class="reel-hud">
+          <span id="reelCaption">White Shaker · 3/4-Inch Plywood RTA</span>
+          <button type="button" class="reel-btn" id="reelToggle">Pause Reel</button>
+        </div>
+      </div>
     </section>
 
     <div class="filter-bar">
@@ -288,6 +307,28 @@
           st.textContent = "Network error. Please try again.";
         }
       });
+
+      // Loopable Studio Motion Reel (respects prefers-reduced-motion)
+      const slides = Array.from(document.querySelectorAll(".reel-slide"));
+      const captionEl = document.getElementById("reelCaption");
+      const toggleEl = document.getElementById("reelToggle");
+      let rIdx = 0;
+      let playing = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let rTimer = null;
+      function showSlide(i) {
+        slides.forEach((s, idx) => s.classList.toggle("active", idx === i));
+        if (captionEl && slides[i]) captionEl.textContent = slides[i].getAttribute("data-rlabel") || "";
+      }
+      function startReel() {
+        clearInterval(rTimer);
+        if (!playing) { toggleEl.textContent = "Play Reel"; return; }
+        toggleEl.textContent = "Pause Reel";
+        rTimer = setInterval(() => { rIdx = (rIdx + 1) % slides.length; showSlide(rIdx); }, 3800);
+      }
+      if (toggleEl) {
+        toggleEl.addEventListener("click", () => { playing = !playing; startReel(); });
+        startReel();
+      }
 
       renderCart();
       renderGrid();
