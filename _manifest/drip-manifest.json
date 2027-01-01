@@ -13998,183 +13998,85 @@
       "site": "torontobuildingsupply.ca",
       "slug": "start/rta-cabinets-flooring-catalog",
       "title": "RTA & RTI Cabinets + Flooring Solutions Catalog | Toronto Building Supply",
-      "created_at": "2026-12-31T04:18:09Z",
-      "path": "/start/rta-cabinets-flooring-catalog/",
-      "url": "https://torontobuildingsupply.ca/start/rta-cabinets-flooring-catalog/"
+      "created_at": "2026-12-31T04:18:09Z"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools",
       "title": "Contractor Tools Hub | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z",
-      "path": "/tools/",
-      "url": "https://creativemarketinginc.ca/tools/"
+      "created_at": "2026-12-31T04:22:36Z"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/contractor-roi-calculator",
       "title": "Contractor Ad ROI & Job-Value Calculator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z",
-      "path": "/tools/contractor-roi-calculator/",
-      "url": "https://creativemarketinginc.ca/tools/contractor-roi-calculator/"
+      "created_at": "2026-12-31T04:22:36Z"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/renovation-cpl-calculator",
       "title": "Renovation Lead CPL & Close-Rate Estimator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z",
-      "path": "/tools/renovation-cpl-calculator/",
-      "url": "https://creativemarketinginc.ca/tools/renovation-cpl-calculator/"
+      "created_at": "2026-12-31T04:22:36Z"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/utm-builder",
       "title": "UTM & Meta Ad Campaign Link Builder | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z",
-      "path": "/tools/utm-builder/",
-      "url": "https://creativemarketinginc.ca/tools/utm-builder/"
+      "created_at": "2026-12-31T04:22:36Z"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/conversion-calculator",
       "title": "Contractor Landing Page Conversion Calculator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z",
-      "path": "/tools/conversion-calculator/",
-      "url": "https://creativemarketinginc.ca/tools/conversion-calculator/"
-    },
-    {
-      "domain": "sathideals.ca",
-      "site": "sathideals.ca",
-      "path": "/start/happy-new-year-2027/",
-      "file": "sathideals.ca/start/happy-new-year-2027/index.html",
-      "url": "https://sathideals.ca/start/happy-new-year-2027/",
-      "kind": "Funnel",
-      "added_at": "2026-12-31T14:44:15.531Z"
-    },
-    {
-      "domain": "sathideals.ca",
-      "site": "sathideals.ca",
-      "path": "/start/keys-to-your-home-rto/",
-      "file": "sathideals.ca/start/keys-to-your-home-rto/index.html",
-      "url": "https://sathideals.ca/start/keys-to-your-home-rto/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
-    },
-    {
-      "domain": "sathideals.ca",
-      "site": "sathideals.ca",
-      "path": "/start/keys-to-your-home-buyer/",
-      "file": "sathideals.ca/start/keys-to-your-home-buyer/index.html",
-      "url": "https://sathideals.ca/start/keys-to-your-home-buyer/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
-    },
-    {
-      "domain": "sathideals.ca",
-      "site": "sathideals.ca",
-      "path": "/start/talk-to-sathi-live/",
-      "file": "sathideals.ca/start/talk-to-sathi-live/index.html",
-      "url": "https://sathideals.ca/start/talk-to-sathi-live/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
-    },
-    {
-      "domain": "creditrepairpath.ca",
-      "site": "creditrepairpath.ca",
-      "path": "/start/talk-to-a-specialist-live/",
-      "file": "creditrepairpath.ca/start/talk-to-a-specialist-live/index.html",
-      "url": "https://creditrepairpath.ca/start/talk-to-a-specialist-live/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
+      "created_at": "2026-12-31T04:22:36Z"
     },
     {
       "domain": "creativemarketinginc.ca",
-      "site": "creativemarketinginc.ca",
-      "path": "/start/talk-to-a-specialist-live/",
-      "file": "creativemarketinginc.ca/start/talk-to-a-specialist-live/index.html",
-      "url": "https://creativemarketinginc.ca/start/talk-to-a-specialist-live/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
+      "path": "/start/ai-follow-up-department/",
+      "url": "https://creativemarketinginc.ca/start/ai-follow-up-department/",
+      "ticket": "MAR-469",
+      "type": "s-tier-offer-funnel",
+      "addedAt": "2027-01-01"
     },
     {
-      "domain": "sathideals.ca",
-      "site": "sathideals.ca",
-      "path": "/start/new-year-2027-call-sathi/",
-      "file": "sathideals.ca/start/new-year-2027-call-sathi/index.html",
-      "url": "https://sathideals.ca/start/new-year-2027-call-sathi/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
+      "domain": "refinishdepot.ca",
+      "path": "/start/instant-refinishing-call/",
+      "url": "https://refinishdepot.ca/start/instant-refinishing-call/",
+      "ticket": "MAR-469",
+      "type": "doubleup-remodelpro-hybrid",
+      "addedAt": "2027-01-01"
     },
     {
-      "domain": "sathideals.ca",
-      "site": "sathideals.ca",
-      "path": "/start/instant-home-match/",
-      "file": "sathideals.ca/start/instant-home-match/index.html",
-      "url": "https://sathideals.ca/start/instant-home-match/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
-    },
-    {
-      "domain": "cabinetspray.ca",
-      "site": "cabinetspray.ca",
-      "path": "/start/instant-cabinet-quote/",
-      "file": "cabinetspray.ca/start/instant-cabinet-quote/index.html",
-      "url": "https://cabinetspray.ca/start/instant-cabinet-quote/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
-    },
-    {
-      "domain": "closetnorth.ca",
-      "site": "closetnorth.ca",
+      "domain": "closetdepot.ca",
       "path": "/start/instant-closet-quote/",
-      "file": "closetnorth.ca/start/instant-closet-quote/index.html",
-      "url": "https://closetnorth.ca/start/instant-closet-quote/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
+      "url": "https://closetdepot.ca/start/instant-closet-quote/",
+      "ticket": "MAR-469",
+      "type": "doubleup-remodelpro-hybrid",
+      "addedAt": "2027-01-01"
     },
     {
-      "domain": "gardensuite4you.ca",
-      "site": "gardensuite4you.ca",
-      "path": "/start/instant-suite-check/",
-      "file": "gardensuite4you.ca/start/instant-suite-check/index.html",
-      "url": "https://gardensuite4you.ca/start/instant-suite-check/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
+      "domain": "commercialfixtures.ca",
+      "path": "/start/instant-fixture-quote/",
+      "url": "https://commercialfixtures.ca/start/instant-fixture-quote/",
+      "ticket": "MAR-469",
+      "type": "doubleup-remodelpro-hybrid",
+      "addedAt": "2027-01-01"
     },
     {
-      "domain": "commercialbuildouts.ca",
-      "site": "commercialbuildouts.ca",
-      "path": "/start/instant-buildout-quote/",
-      "file": "commercialbuildouts.ca/start/instant-buildout-quote/index.html",
-      "url": "https://commercialbuildouts.ca/start/instant-buildout-quote/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
-    },
-    {
-      "domain": "gardensuite4you.ca",
-      "site": "gardensuite4you.ca",
-      "path": "/start/interactive-suite-designer/",
-      "file": "gardensuite4you.ca/start/interactive-suite-designer/index.html",
-      "url": "https://gardensuite4you.ca/start/interactive-suite-designer/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
-    },
-    {
-      "domain": "creativemarketinginc.ca",
-      "site": "creativemarketinginc.ca",
-      "path": "/start/winwin-growth-flow/",
-      "file": "creativemarketinginc.ca/start/winwin-growth-flow/index.html",
-      "url": "https://creativemarketinginc.ca/start/winwin-growth-flow/",
-      "kind": "Funnel",
-      "published": "2026-12-31"
+      "domain": "fastenerdirect.ca",
+      "path": "/start/instant-trade-quote/",
+      "url": "https://fastenerdirect.ca/start/instant-trade-quote/",
+      "ticket": "MAR-469",
+      "type": "doubleup-remodelpro-hybrid",
+      "addedAt": "2027-01-01"
     }
   ],
-  "total": 1555,
-  "updatedAt": "2026-12-30T23:00:25.503Z",
+  "total": 1560,
+  "updatedAt": "2027-01-01T23:03:38.004Z",
   "updated": "2026-12-30T20:01:11.824Z"
 }
