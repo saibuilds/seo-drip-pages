@@ -13998,42 +13998,54 @@
       "site": "torontobuildingsupply.ca",
       "slug": "start/rta-cabinets-flooring-catalog",
       "title": "RTA & RTI Cabinets + Flooring Solutions Catalog | Toronto Building Supply",
-      "created_at": "2026-12-31T04:18:09Z"
+      "created_at": "2026-12-31T04:18:09Z",
+      "path": "/start/rta-cabinets-flooring-catalog/",
+      "url": "https://torontobuildingsupply.ca/start/rta-cabinets-flooring-catalog/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools",
       "title": "Contractor Tools Hub | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/",
+      "url": "https://creativemarketinginc.ca/tools/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/contractor-roi-calculator",
       "title": "Contractor Ad ROI & Job-Value Calculator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/contractor-roi-calculator/",
+      "url": "https://creativemarketinginc.ca/tools/contractor-roi-calculator/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/renovation-cpl-calculator",
       "title": "Renovation Lead CPL & Close-Rate Estimator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/renovation-cpl-calculator/",
+      "url": "https://creativemarketinginc.ca/tools/renovation-cpl-calculator/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/utm-builder",
       "title": "UTM & Meta Ad Campaign Link Builder | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/utm-builder/",
+      "url": "https://creativemarketinginc.ca/tools/utm-builder/"
     },
     {
       "domain": "creativemarketinginc.ca",
       "site": "creativemarketinginc.ca",
       "slug": "tools/conversion-calculator",
       "title": "Contractor Landing Page Conversion Calculator | Creative Marketing Inc.",
-      "created_at": "2026-12-31T04:22:36Z"
+      "created_at": "2026-12-31T04:22:36Z",
+      "path": "/tools/conversion-calculator/",
+      "url": "https://creativemarketinginc.ca/tools/conversion-calculator/"
     },
     {
       "domain": "creativemarketinginc.ca",
@@ -14080,7 +14092,9 @@
       "site": "torontobuildingsupply.ca",
       "slug": "start/online-cabinet-store",
       "title": "Online RTA/RTI Cabinet & Flooring Storefront | Toronto Building Supply",
-      "created_at": "2027-01-01T23:04:40Z"
+      "created_at": "2027-01-01T23:04:40Z",
+      "path": "/start/online-cabinet-store/",
+      "url": "https://torontobuildingsupply.ca/start/online-cabinet-store/"
     },
     {
       "domain": "torontobuildingsupply.ca",
