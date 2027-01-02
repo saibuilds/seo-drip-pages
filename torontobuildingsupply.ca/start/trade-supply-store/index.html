@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Toronto Building Supply — GTA Contractor Trade Store &amp; Project Quote Cart</title>
+  <meta name="description" content="Shop GTA trade-grade kitchen cabinets, engineered hardwood, SPC luxury vinyl plank flooring, soft-close hardware, and fasteners. Build your project quote cart in seconds." />
+  <style>
+    :root { --bg:#f8f8f6; --surface:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --accent:#0f172a; --amber:#b45309; --amber-soft:#fef3c7; --radius:16px; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased; }
+    .topbar { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.95); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+    .brand { display:inline-flex; align-items:center; gap:10px; font-weight:800; font-size:16px; letter-spacing:-.02em; }
+    .tbs-lmark { display:inline-grid; place-items:center; width:38px; height:38px; border-radius:10px; background:#0f172a; color:#f59e0b; font-weight:900; font-size:13px; letter-spacing:.04em; }
+    .tbs-word em { font-style:normal; color:var(--amber); }
+    .search-wrap { flex:1 1 260px; max-width:440px; }
+    .search-input { width:100%; padding:10px 14px; border:1.5px solid var(--line); border-radius:999px; font-size:14px; background:#fff; }
+    .cart-trigger { display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:999px; border:0; background:var(--accent); color:#fff; font-weight:800; font-size:13px; cursor:pointer; min-height:44px; }
+    .cart-badge { background:#f59e0b; color:#0f172a; border-radius:999px; padding:2px 8px; font-size:12px; font-weight:900; }
+    .hero { max-width:1200px; margin:0 auto; padding:28px 20px 18px; display:grid; grid-template-columns:1.2fr 1fr; gap:24px; align-items:center; }
+    @media (max-width:860px) { .hero { grid-template-columns:1fr; } }
+    .eyebrow { display:inline-block; font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.08em; color:var(--amber); margin-bottom:8px; }
+    h1 { margin:0 0 10px; font-size:clamp(28px,4vw,44px); line-height:1.08; letter-spacing:-.03em; font-weight:900; }
+    .sub { margin:0; color:var(--muted); font-size:16px; max-width:560px; }
+    .hero-img { width:100%; height:240px; object-fit:cover; border-radius:18px; border:1px solid var(--line); box-shadow:0 16px 40px rgba(15,23,42,.08); }
+    .wrap { max-width:1200px; margin:0 auto; padding:0 20px 64px; }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 22px; }
+    .fbtn { padding:10px 16px; border-radius:999px; border:1.5px solid var(--line); background:#fff; color:var(--ink); font-size:13px; font-weight:700; cursor:pointer; min-height:44px; }
+    .fbtn.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(265px,1fr)); gap:18px; }
+    .card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; transition:transform .16s,box-shadow .16s; }
+    .card:hover { transform:translateY(-2px); box-shadow:0 14px 32px rgba(15,23,42,.07); }
+    .card img { width:100%; height:175px; object-fit:cover; display:block; background:#e2e8f0; }
+    .card-body { padding:16px; display:flex; flex-direction:column; gap:8px; flex:1; }
+    .cat-tag { font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.06em; color:var(--amber); }
+    .sku-name { margin:0; font-size:16px; font-weight:800; letter-spacing:-.01em; }
+    .sku-meta { margin:0; font-size:13px; color:var(--muted); }
+    .stock { font-size:12px; font-weight:700; color:#047857; }
+    .add-btn { margin-top:auto; width:100%; min-height:44px; border-radius:10px; border:1.5px solid var(--accent); background:#fff; color:var(--accent); font-weight:800; font-size:13px; cursor:pointer; transition:.15s; }
+    .add-btn:hover, .add-btn.added { background:var(--accent); color:#fff; }
+    .bundle-section { margin-top:42px; background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:26px 22px; }
+    .bundle-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:16px; }
+    .bundle-card { border:1.5px solid var(--line); border-radius:14px; padding:16px; background:#fafaf8; display:flex; flex-direction:column; gap:8px; }
+    .drawer-backdrop { position:fixed; inset:0; background:rgba(15,23,42,.45); z-index:80; display:none; }
+    .drawer-backdrop.open { display:block; }
+    .drawer { position:fixed; top:0; right:0; bottom:0; width:min(440px,100%); background:#fff; z-index:90; transform:translateX(100%); transition:transform .24s ease; display:flex; flex-direction:column; box-shadow:-12px 0 40px rgba(15,23,42,.18); }
+    .drawer.open { transform:translateX(0); }
+    .drawer-head { padding:18px 20px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }
+    .drawer-body { padding:18px 20px; overflow:auto; flex:1; }
+    .cart-row { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:10px 0; border-bottom:1px solid var(--line); font-size:14px; }
+    .qty-ctrl { display:inline-flex; align-items:center; gap:6px; }
+    .qty-btn { width:30px; height:30px; border-radius:8px; border:1px solid var(--line); background:#fff; font-weight:800; cursor:pointer; }
+    .field { width:100%; padding:11px 13px; border:1.5px solid var(--line); border-radius:10px; font-size:15px; margin-bottom:10px; }
+    .window-toggle { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
+    .wbtn { min-height:44px; border-radius:10px; border:1.5px solid var(--line); background:#fff; font-weight:700; font-size:13px; cursor:pointer; }
+    .wbtn.active { border-color:var(--accent); background:#f1f5f9; }
+    .submit-btn { width:100%; min-height:48px; border:0; border-radius:12px; background:var(--accent); color:#fff; font-weight:800; font-size:15px; cursor:pointer; }
+    .hp { position:absolute; left:-9999px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="tbs-lmark">TBS</span><span class="tbs-word">Toronto<em>BuildingSupply</em>.ca</span></div>
+    <div class="search-wrap"><input id="searchInput" class="search-input" type="search" placeholder="Search cabinets, SPC vinyl, white oak, hardware..." /></div>
+    <button type="button" class="cart-trigger" id="openCartBtn">Project Quote Cart <span class="cart-badge" id="cartCount">0</span></button>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="eyebrow">GTA Contractor &amp; Homeowner Trade Store</span>
+      <h1>Cabinets, Flooring &amp; Trade Supplies — Ready for GTA Pickup or Delivery.</h1>
+      <p class="sub">Build your project list from our stocked RTA &amp; custom cabinet boxes, engineered hardwood, SPC luxury vinyl plank, soft-close hardware, and fasteners. Trade pricing confirmed directly by our Toronto desk.</p>
+    </div>
+    <img class="hero-img" src="/images/catalog/trade-supply-banner.jpg" alt="Toronto Building Supply Trade Catalog" loading="eager" />
+  </section>
+
+  <main class="wrap">
+    <div class="filters" id="catFilters">
+      <button type="button" class="fbtn active" data-cat="All">All Products</button>
+      <button type="button" class="fbtn" data-cat="Cabinets">Kitchen Cabinets</button>
+      <button type="button" class="fbtn" data-cat="Flooring">Hardwood &amp; SPC Vinyl</button>
+      <button type="button" class="fbtn" data-cat="Hardware">Soft-Close Hardware</button>
+      <button type="button" class="fbtn" data-cat="Bundles">Contractor Bundles</button>
+    </div>
+
+    <div class="grid" id="productGrid"></div>
+
+    <section class="bundle-section">
+      <span class="eyebrow">Quick Contractor Starter Kits</span>
+      <h2 style="margin:0 0 6px;font-size:24px;font-weight:900;">Pick Your Job Type — Add a Full Material Kit in 1 Tap</h2>
+      <p style="margin:0;color:#475569;font-size:14px;">Stop chasing three different yards. Add a pre-matched GTA trade starter kit straight to your Project Quote Cart.</p>
+      <div class="bundle-grid">
+        <div class="bundle-card">
+          <strong>Kitchen Flip / RTA Upgrade Kit</strong>
+          <span style="font-size:13px;color:#475569;">Wood Grey Wall Cabinets + White Shaker Base Boxes + Soft-Close Hinge Pack</span>
+          <button type="button" class="add-btn" data-bundle="Kitchen Flip / RTA Upgrade Kit">Add Kit to Quote →</button>
+        </div>
+        <div class="bundle-card">
+          <strong>Whole-Home Flooring Package</strong>
+          <span style="font-size:13px;color:#475569;">Engineered White Oak Hardwood + Matching Flush Stair Nosings + Underlayment</span>
+          <button type="button" class="add-btn" data-bundle="Whole-Home Flooring Package">Add Kit to Quote →</button>
+        </div>
+        <div class="bundle-card">
+          <strong>Legal Basement / Garden Suite Kit</strong>
+          <span style="font-size:13px;color:#475569;">Waterproof SPC Luxury Vinyl Plank + Compact Kitchenette Cabinet Set + Fasteners</span>
+          <button type="button" class="add-btn" data-bundle="Legal Basement / Garden Suite Kit">Add Kit to Quote →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer" aria-label="Project Quote Cart">
+    <div class="drawer-head">
+      <strong style="font-size:17px;">Your Project Quote Cart</strong>
+      <button type="button" id="closeCartBtn" style="background:none;border:0;font-size:22px;cursor:pointer;">×</button>
+    </div>
+    <div class="drawer-body">
+      <div id="cartItems" style="margin-bottom:18px;"></div>
+      <form id="quoteForm" data-antispam-guard="true">
+        <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" />
+        <input class="field" type="text" name="name" placeholder="Your full name / company" required />
+        <input class="field" type="tel" name="phone" placeholder="Your phone number" required />
+        <input class="field" type="email" name="email" placeholder="Your email address" required />
+        <input class="field" type="text" name="city" placeholder="Delivery City (GTA &amp; Ontario)" required />
+        <div class="window-toggle">
+          <button type="button" class="wbtn active" data-win="Morning (9am–12pm)">Morning (9am–12pm)</button>
+          <button type="button" class="wbtn" data-win="Afternoon (12pm–4pm)">Afternoon (12pm–4pm)</button>
+        </div>
+        <textarea class="field" name="notes" rows="2" placeholder="Approx. sq ft, cabinet count, or target delivery date..."></textarea>
+        <button type="submit" class="submit-btn" id="submitQuoteBtn">Request GTA Trade Pricing →</button>
+        <p id="quoteStatus" style="font-size:13px;color:#047857;font-weight:700;margin-top:10px;"></p>
+      </form>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      const ENDPOINT = 'https://portfolio-lead-intake.saieashh.workers.dev/api/lead';
+      const PRODUCTS = [
+        { id:'M-W3315', cat:'Cabinets', name:'Wood Grey Wall Cabinet (M-W3315)', meta:'33"W × 15"H · Solid plywood box · Soft-close ready', img:'/images/catalog/rta-cabinets-hero.jpg' },
+        { id:'B36-WS', cat:'Cabinets', name:'White Shaker Base Cabinet (B36)', meta:'36"W × 34.5"H · Full-extension dovetail drawer', img:'/images/catalog/rta-cabinets-hero.jpg' },
+        { id:'P2484-WS', cat:'Cabinets', name:'Tall Pantry Cabinet (24" × 84")', meta:'Adjustable shelves · RTA or pre-assembled GTA pickup', img:'/images/catalog/rta-cabinets-hero.jpg' },
+        { id:'SPC-NAT-OAK', cat:'Flooring', name:'SPC Waterproof Luxury Vinyl Plank — Natural Oak', meta:'6.5mm rigid core · Attached IXPE pad · Commercial wear layer', img:'/images/catalog/flooring-spc-hero.jpg' },
+        { id:'SPC-WARM-GRY', cat:'Flooring', name:'SPC Waterproof Luxury Vinyl Plank — Warm Greige', meta:'Click-lock install · Ideal for basements & rental suites', img:'/images/catalog/flooring-spc-hero.jpg' },
+        { id:'ENG-WO-75', cat:'Flooring', name:'Engineered White Oak Hardwood (7.5" Wide)', meta:'Wire-brushed matte UV urethane · Canadian climate stable', img:'/images/catalog/engineered-oak-plank.jpg' },
+        { id:'ENG-HICK-65', cat:'Flooring', name:'Engineered European Oak Plank — Natural Matte', meta:'Long-length boards · Matching flush stair nosings available', img:'/images/catalog/engineered-oak-plank.jpg' },
+        { id:'HW-BLUM-SC', cat:'Hardware', name:'Soft-Close Concealed Cabinet Hinge Pack (20-Pack)', meta:'6-way adjustable · Heavy-duty nickel-plated trade grade', img:'/images/catalog/trade-supply-banner.jpg' },
+        { id:'HW-SLIDE-21', cat:'Hardware', name:'Undermount Full-Extension Drawer Slides (21")', meta:'Soft-close damped · Rated for deep pot drawers', img:'/images/catalog/trade-supply-banner.jpg' },
+        { id:'BND-KITCHEN', cat:'Bundles', name:'10×10 Contractor Kitchen Cabinet Box Package', meta:'Matched wall + base boxes · Fast GTA warehouse staging', img:'/images/catalog/rta-cabinets-hero.jpg' },
+        { id:'BND-FLOOR1K', cat:'Bundles', name:'1,000 sq ft Flooring + Trim Trade Bundle', meta:'SPC or Engineered Oak + transition moldings + underlayment', img:'/images/catalog/flooring-spc-hero.jpg' },
+        { id:'FAST-PRO-BOX', cat:'Hardware', name:'Cabinetry & Framing Trade Fastener Assortment', meta:'Structural cabinet screws, trim nails & contractor staples', img:'/images/catalog/trade-supply-banner.jpg' }
+      ];
+
+      let activeCat = 'All';
+      let query = '';
+      let callbackWindow = 'Morning (9am–12pm)';
+      const cart = new Map();
+
+      const grid = document.getElementById('productGrid');
+      const countEl = document.getElementById('cartCount');
+      const cartItemsEl = document.getElementById('cartItems');
+
+      function renderProducts() {
+        const list = PRODUCTS.filter(p => (activeCat === 'All' || p.cat === activeCat) && (!query || (p.name + ' ' + p.meta + ' ' + p.id).toLowerCase().includes(query)));
+        grid.innerHTML = list.map(p => {
+          const inCart = cart.has(p.id);
+          return `<article class="card">
+            <img src="${p.img}" alt="${p.name}" loading="lazy" />
+            <div class="card-body">
+              <span class="cat-tag">${p.cat} · ${p.id}</span>
+              <h3 class="sku-name">${p.name}</h3>
+              <p class="sku-meta">${p.meta}</p>
+              <span class="stock">● In Stock — GTA Pickup / Delivery</span>
+              <button type="button" class="add-btn ${inCart ? 'added' : ''}" data-add="${p.id}">${inCart ? ('In Quote Cart (' + cart.get(p.id).qty + ') + Add Another') : 'Add to Project Quote'}</button>
+            </div>
+          </article>`;
+        }).join('');
+        grid.querySelectorAll('[data-add]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const p = PRODUCTS.find(x => x.id === btn.dataset.add);
+            if (!p) return;
+            const cur = cart.get(p.id) || { name: p.name, qty: 0 };
+            cur.qty += 1;
+            cart.set(p.id, cur);
+            syncCart();
+            renderProducts();
+          });
+        });
+      }
+
+      function syncCart() {
+        let total = 0;
+        cart.forEach(v => total += v.qty);
+        countEl.textContent = String(total);
+        if (!cart.size) {
+          cartItemsEl.innerHTML = '<p style="font-size:14px;color:#475569;">Your quote cart is empty — tap any product or contractor kit to add items, or submit your project notes below.</p>';
+          return;
+        }
+        cartItemsEl.innerHTML = Array.from(cart.entries()).map(([id, item]) => `
+          <div class="cart-row">
+            <div><strong>${item.name}</strong><div style="font-size:12px;color:#64748b;">SKU: ${id}</div></div>
+            <div class="qty-ctrl">
+              <button type="button" class="qty-btn" data-dec="${id}">−</button>
+              <strong>${item.qty}</strong>
+              <button type="button" class="qty-btn" data-inc="${id}">+</button>
+            </div>
+          </div>
+        `).join('');
+        cartItemsEl.querySelectorAll('[data-inc]').forEach(b => b.addEventListener('click', () => { cart.get(b.dataset.inc).qty++; syncCart(); renderProducts(); }));
+        cartItemsEl.querySelectorAll('[data-dec]').forEach(b => b.addEventListener('click', () => {
+          const item = cart.get(b.dataset.dec);
+          if (item.qty <= 1) cart.delete(b.dataset.dec); else item.qty--;
+          syncCart(); renderProducts();
+        }));
+      }
+
+      function setDrawer(open) {
+        document.getElementById('drawer').classList.toggle('open', open);
+        document.getElementById('backdrop').classList.toggle('open', open);
+      }
+
+      document.getElementById('openCartBtn').addEventListener('click', () => setDrawer(true));
+      document.getElementById('closeCartBtn').addEventListener('click', () => setDrawer(false));
+      document.getElementById('backdrop').addEventListener('click', () => setDrawer(false));
+      document.getElementById('searchInput').addEventListener('input', (e) => { query = e.target.value.trim().toLowerCase(); renderProducts(); });
+
+      document.querySelectorAll('#catFilters .fbtn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#catFilters .fbtn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeCat = btn.dataset.cat;
+          renderProducts();
+        });
+      });
+
+      document.querySelectorAll('[data-bundle]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = 'KIT-' + btn.dataset.bundle.slice(0, 8).toUpperCase().replace(/\s+/g, '');
+          const cur = cart.get(key) || { name: btn.dataset.bundle, qty: 0 };
+          cur.qty += 1;
+          cart.set(key, cur);
+          syncCart();
+          setDrawer(true);
+        });
+      });
+
+      document.querySelectorAll('[data-win]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-win]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          callbackWindow = btn.dataset.win;
+        });
+      });
+
+      document.getElementById('quoteForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const f = e.target;
+        if (f.website_hp && f.website_hp.value) return;
+        const btn = document.getElementById('submitQuoteBtn');
+        btn.disabled = true;
+        btn.textContent = 'Submitting Quote List...';
+        const items = Array.from(cart.entries()).map(([id, v]) => `${v.qty}x ${v.name} (${id})`);
+        const payload = {
+          brand: 'Toronto Building Supply',
+          domain: 'torontobuildingsupply.ca',
+          source: 'tbs-start-trade-supply-store',
+          name: f.name.value.trim(),
+          phone: f.phone.value.trim(),
+          email: f.email.value.trim(),
+          city: f.city.value.trim(),
+          notes: JSON.stringify({ callback_window: callbackWindow, cart_items: items, project_notes: f.notes.value.trim() })
+        };
+        try {
+          await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+        } catch {}
+        document.getElementById('quoteStatus').textContent = 'Quote list received — our Toronto Building Supply trade desk will confirm pricing and availability during your selected window.';
+        btn.textContent = 'Quote Submitted ✓';
+      });
+
+      renderProducts();
+      syncCart();
+    })();
+  </script>
+</body>
+</html>
