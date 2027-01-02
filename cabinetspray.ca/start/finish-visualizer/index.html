@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CabinetSpray.ca — Real Photo Factory-Finish Before &amp; After Slider</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --ink: #171717;
+      --muted: #57534e;
+      --border: #e7e5e0;
+      --accent: #18181b;
+      --gold: #a16207;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 24px 16px 56px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(26px, 3.6vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .sub { color: var(--muted); max-width: 700px; font-size: 16px; margin-bottom: 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 880px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 8px 30px rgba(23, 23, 23, 0.05);
+    }
+
+    /* Real Photo Comparison Slider */
+    .compare-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #141312;
+      user-select: none;
+      touch-action: pan-y;
+      cursor: ew-resize;
+      margin-bottom: 16px;
+    }
+    .compare-stage img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+    .after-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      clip-path: inset(0 0 0 50%);
+    }
+    .after-layer img {
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .after-layer img.active { opacity: 1; }
+    .divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: #ffffff;
+      box-shadow: 0 0 12px rgba(0,0,0,0.45);
+      z-index: 4;
+      pointer-events: none;
+    }
+    .handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.32);
+      z-index: 5;
+      pointer-events: none;
+    }
+    .pill {
+      position: absolute;
+      top: 14px;
+      z-index: 4;
+      background: rgba(20, 19, 18, 0.78);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+    .pill.left { left: 14px; }
+    .pill.right { right: 14px; }
+    .range-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 6;
+      margin: 0;
+    }
+
+    .swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+    .swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all 0.2s ease;
+    }
+    .swatch:hover { border-color: var(--gold); }
+    .swatch.active {
+      border-color: var(--accent);
+      background: #f6f4ef;
+      box-shadow: 0 0 0 2px rgba(24, 24, 27, 0.12);
+    }
+    .dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.18);
+      flex-shrink: 0;
+    }
+    .caption { font-size: 13px; color: var(--muted); margin-top: 10px; }
+
+    /* NEPQ Panel */
+    .panel-title { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    .panel-sub { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+    .step-bar { display: flex; gap: 6px; margin-bottom: 16px; }
+    .step-dot { flex: 1; height: 4px; border-radius: 99px; background: var(--border); }
+    .step-dot.done { background: var(--accent); }
+    .step { display: none; }
+    .step.active { display: block; }
+    .q-label { font-size: 15px; font-weight: 700; margin-bottom: 10px; display: block; }
+    .opt-list { display: grid; gap: 8px; }
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      min-height: 48px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .opt-btn:hover { border-color: var(--accent); background: #f6f4ef; }
+    .field { width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 10px; border: 1.5px solid var(--border); font-size: 15px; margin-bottom: 10px; }
+    .cta-btn {
+      width: 100%;
+      min-height: 50px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .summary-chip {
+      background: #f6f4ef;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .ok-box {
+      padding: 16px;
+      border-radius: 12px;
+      background: #eef7f1;
+      border: 1px solid #b7dfc4;
+      color: #14532d;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">CabinetSpray.ca — GTA Factory-Sprayed Refinishing</div>
+    <h1>Compare Styles: Oak vs. Factory-Sprayed Lacquer</h1>
+    <p class="sub">Drag the slider across matched same-angle kitchen photographs and tap any factory-sprayed finish below to preview the exact transformation.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="compare-stage" id="stage">
+          <img src="./cabinetspray-viz-before-oak.jpg" alt="Original dated honey-oak kitchen cabinets before refinishing" />
+          <div class="after-layer" id="afterLayer">
+            <img src="./cabinetspray-viz-after-white.jpg" alt="Kitchen cabinets factory-sprayed in Satin White lacquer" data-finish="white" class="active" />
+            <img src="./cabinetspray-viz-after-greige.jpg" alt="Kitchen cabinets factory-sprayed in Warm Greige satin lacquer" data-finish="greige" />
+            <img src="./cabinetspray-viz-after-charcoal.jpg" alt="Kitchen cabinets factory-sprayed in Matte Charcoal satin lacquer" data-finish="charcoal" />
+            <img src="./cabinetspray-viz-after-navy.jpg" alt="Kitchen cabinets factory-sprayed in Heritage Navy satin lacquer" data-finish="navy" />
+          </div>
+          <span class="pill left">Before · Honey Oak</span>
+          <span class="pill right" id="afterLabel">After · Satin White</span>
+          <div class="divider" id="divider"></div>
+          <div class="handle" id="handle" aria-hidden="true">↔</div>
+          <input type="range" min="5" max="95" value="50" class="range-overlay" id="slider" aria-label="Slide to compare before and after kitchen finish" />
+        </div>
+
+        <div class="swatches" role="group" aria-label="Select factory lacquer finish">
+          <button type="button" class="swatch active" data-finish="white">
+            <span class="dot" style="background:#f5f5f2;"></span> Satin White
+          </button>
+          <button type="button" class="swatch" data-finish="greige">
+            <span class="dot" style="background:#cfc4b4;"></span> Warm Greige
+          </button>
+          <button type="button" class="swatch" data-finish="charcoal">
+            <span class="dot" style="background:#373a3d;"></span> Matte Charcoal
+          </button>
+          <button type="button" class="swatch" data-finish="navy">
+            <span class="dot" style="background:#243447;"></span> Heritage Navy
+          </button>
+        </div>
+        <p class="caption">Doors are removed, prepped, and sprayed in our climate-controlled GTA spray shop using 2K Italian polyurethane coatings — zero brush marks.</p>
+      </div>
+
+      <div class="card">
+        <h2 class="panel-title">See What Your Kitchen Qualifies For</h2>
+        <p class="panel-sub">Answer 3 quick questions so our refinishing specialist prepares an accurate project estimate.</p>
+
+        <div class="step-bar">
+          <div class="step-dot done" id="d1"></div>
+          <div class="step-dot" id="d2"></div>
+          <div class="step-dot" id="d3"></div>
+          <div class="step-dot" id="d4"></div>
+        </div>
+
+        <form id="nepqForm" data-antispam-guard="true" novalidate>
+          <input type="text" name="website_url" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true" />
+
+          <div class="step active" data-step="1">
+            <span class="q-label">1. What are your current cabinet doors made of?</span>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-field="material" data-val="Solid Wood (Oak / Maple / Cherry)">Solid Wood (Oak / Maple / Cherry)</button>
+              <button type="button" class="opt-btn" data-field="material" data-val="Painted or Stained MDF">Painted or Stained MDF</button>
+              <button type="button" class="opt-btn" data-field="material" data-val="Peeling Thermofoil (Looking at New Doors)">Peeling Thermofoil (Looking at New Doors)</button>
+              <button type="button" class="opt-btn" data-field="material" data-val="Not Sure Yet">Not Sure Yet</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="2">
+            <span class="q-label">2. What matters most to you for this kitchen update?</span>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-field="priority" data-val="Factory-smooth finish that will not chip or peel">Factory-smooth finish that will not chip or peel</button>
+              <button type="button" class="opt-btn" data-field="priority" data-val="Fast 5–7 day turnaround without gutting the kitchen">Fast 5–7 day turnaround without gutting the kitchen</button>
+              <button type="button" class="opt-btn" data-field="priority" data-val="Modernizing before selling or hosting">Modernizing before selling or hosting</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="3">
+            <span class="q-label">3. Preferred callback window?</span>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-field="window" data-val="Morning (9am–12pm)">Morning (9am–12pm)</button>
+              <button type="button" class="opt-btn" data-field="window" data-val="Afternoon (12pm–5pm)">Afternoon (12pm–5pm)</button>
+              <button type="button" class="opt-btn" data-field="window" data-val="Early Evening (5pm–7pm)">Early Evening (5pm–7pm)</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="4">
+            <div class="summary-chip" id="summaryChip">Previewed Finish: Satin White</div>
+            <span class="q-label">4. Where should we send your project estimate?</span>
+            <input class="field" type="text" name="name" placeholder="Your full name" required />
+            <input class="field" type="tel" name="phone" placeholder="Your phone number" required />
+            <input class="field" type="text" name="city" placeholder="GTA City (e.g., Toronto, Vaughan, Mississauga)" required />
+            <button type="submit" class="cta-btn">Get My Project Estimate</button>
+          </div>
+        </form>
+        <div class="ok-box" id="okBox" style="display:none;">
+          Thank you! Your preferred factory finish and kitchen details are recorded. A CabinetSpray.ca specialist will call during your chosen window.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const labels = { white: 'Satin White', greige: 'Warm Greige', charcoal: 'Matte Charcoal', navy: 'Heritage Navy' };
+    const state = { finish: 'white', material: '', priority: '', window: '' };
+    const slider = document.getElementById('slider');
+    const afterLayer = document.getElementById('afterLayer');
+    const divider = document.getElementById('divider');
+    const handle = document.getElementById('handle');
+    const afterLabel = document.getElementById('afterLabel');
+    const summaryChip = document.getElementById('summaryChip');
+
+    function updateSplit(pct) {
+      afterLayer.style.clipPath = `inset(0 0 0 ${pct}%)`;
+      divider.style.left = pct + '%';
+      handle.style.left = pct + '%';
+    }
+    slider.addEventListener('input', (e) => updateSplit(e.target.value));
+
+    document.querySelectorAll('.swatch').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.finish = btn.dataset.finish;
+        document.querySelectorAll('.swatch').forEach((b) => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('#afterLayer img').forEach((img) => {
+          img.classList.toggle('active', img.dataset.finish === state.finish);
+        });
+        afterLabel.textContent = `After · ${labels[state.finish]}`;
+        summaryChip.textContent = `Previewed Finish: ${labels[state.finish]}${state.material ? ' · ' + state.material : ''}`;
+      });
+    });
+
+    let curStep = 1;
+    function goStep(n) {
+      curStep = n;
+      document.querySelectorAll('.step').forEach((s) => s.classList.toggle('active', Number(s.dataset.step) === n));
+      [1,2,3,4].forEach((i) => document.getElementById('d' + i).classList.toggle('done', i <= n));
+      summaryChip.textContent = `Previewed Finish: ${labels[state.finish]}${state.material ? ' · ' + state.material : ''}`;
+    }
+    document.querySelectorAll('.opt-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state[b.dataset.field] = b.dataset.val;
+        goStep(curStep + 1);
+      });
+    });
+
+    const form = document.getElementById('nepqForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (form.website_url.value.trim()) return;
+      if (!form.name.value.trim() || !form.phone.value.trim()) return;
+      form.style.display = 'none';
+      document.getElementById('okBox').style.display = 'block';
+    });
+    updateSplit(50);
+  
+  (function(){
+    const f = document.getElementById('nepqForm');
+    if (!f) return;
+    f.addEventListener('submit', async function(){
+      try {
+        const fd = new FormData(f);
+        const obj = Object.fromEntries(fd.entries());
+        if (obj.website || obj.website_url) return;
+        await fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            brand: 'CabinetSpray.ca',
+            domain: 'cabinetspray.ca',
+            source: 'cs-start-finish-visualizer',
+            name: String(obj.name || obj.full_name || '').trim(),
+            phone: String(obj.phone || '').trim(),
+            email: String(obj.email || '').trim(),
+            city: String(obj.city || '').trim(),
+            notes: JSON.stringify(obj)
+          })
+        });
+      } catch {}
+    });
+  })();
+</script>
+</body>
+</html>

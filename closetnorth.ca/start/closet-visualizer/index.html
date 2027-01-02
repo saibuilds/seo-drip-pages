@@ -1,196 +1,398 @@
-<!doctype html>
-<html lang="en-CA">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-  <title>Instant Custom Closet Layout & Finish Visualizer | Closet North Canada</title>
-  <meta name="description" content="Preview 3/4-inch custom walk-in and reach-in closet finishes and hardware on your space in seconds. No-obligation preview serving Toronto and the GTA.">
-  <link rel="canonical" href="https://closetnorth.ca/start/closet-visualizer/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://closetnorth.ca/"},{"@type":"ListItem","position":2,"name":"Instant Custom Closet Layout & Finish Visualizer","item":"https://closetnorth.ca/start/closet-visualizer/"}]}</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClosetNorth — Custom Walk-In &amp; Reach-In Closet Finish Visualizer</title>
   <style>
-    :root{--bg:#ffffff;--ink:#0f172a;--mut:#33474e;--acc:#1e7d34;--btn:#1e7d34;--btnfg:#ffffff;--line:#e2e8f0}
-    *{box-sizing:border-box}
-    body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
-    header.f-hdr{background:#ffffff;border-bottom:1px solid var(--line);padding:16px 20px;text-align:center}
-    .f-hdr-in{max-width:1060px;margin:0 auto;display:flex;align-items:center;justify-content:center}
-    .f-brand{display:inline-flex;align-items:center;gap:12px;user-select:none}
-    main.wrap{max-width:1060px;margin:0 auto;padding:28px 20px 56px}
-    .hero{text-align:center;max-width:760px;margin:0 auto 24px}
-    .badge{display:inline-block;padding:5px 12px;border-radius:99px;background:rgba(0,0,0,.05);color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
-    h1{font-family:'Plus Jakarta Sans',system-ui,sans-serif;margin:0 0 10px;font-size:clamp(26px,4vw,40px);line-height:1.14;letter-spacing:-.02em}
-    .hero p{margin:0;color:var(--mut);font-size:15.5px}
-    .meta-upd{font-size:12px;color:var(--mut);margin-top:8px;font-weight:600}
-    .steps-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 24px}
-    .st-pill{padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:700;color:var(--mut);text-align:center}
-    .st-pill.on{border-color:var(--acc);color:var(--ink)}
-    .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
-    .stage-card,.ctrl-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 14px 32px -24px rgba(15,23,42,.2)}
-    .preview-box{position:relative;width:100%;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#e5e7eb}
-    .preview-box canvas{width:100%;height:100%;display:block}
-    .slider-row{margin-top:12px;display:flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;color:var(--mut)}
-    .slider-row input[type=range]{flex:1;accent-color:var(--acc)}
-    .upload-zone{margin-top:14px;border:1.5px dashed var(--line);border-radius:10px;padding:14px;text-align:center;background:rgba(0,0,0,.015);cursor:pointer;display:block}
-    .upload-zone:hover{border-color:var(--acc)}
-    .upload-zone input{display:none}
-    .upload-zone strong{display:block;font-size:14px;color:var(--ink)}
-    .upload-zone span{font-size:12.5px;color:var(--mut)}
-    .samples{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-    .smp-btn{flex:1;min-width:110px;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
-    .smp-btn.on{border-color:var(--acc);background:rgba(0,0,0,.04)}
-    .sec-lbl{font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--mut);margin:0 0 8px}
-    .swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:16px}
-    .sw{display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
-    .sw.on{border-color:var(--acc);box-shadow:0 0 0 2px rgba(0,0,0,.05)}
-    .dot{width:22px;height:22px;border-radius:6px;border:1px solid rgba(0,0,0,.18);flex-shrink:0}
-    .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
-    .ch{padding:7px 11px;border-radius:7px;border:1px solid var(--line);background:#fff;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
-    .ch.on{background:var(--btn);color:var(--btnfg);border-color:var(--btn)}
-    .fld{margin-bottom:10px}
-    .fld label{display:block;font-size:12.5px;font-weight:700;margin-bottom:4px}
-    .fld input,.fld select{width:100%;padding:10px 12px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
-    .btn-go{width:100%;padding:13px 16px;border:0;border-radius:9px;background:var(--btn);color:var(--btnfg);font:inherit;font-size:15px;font-weight:800;cursor:pointer;margin-top:4px}
-    .msg-ok{padding:16px;border-radius:10px;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;font-size:14.5px;font-weight:600}
-    .msg-err{color:#b91c1c;font-size:13px;margin:6px 0 0}
-    footer.f-ftr{background:#152238;color:#cbd5e1;padding:28px 20px 38px;font-size:13.5px;text-align:center}
-    @media(max-width:860px){.grid{grid-template-columns:1fr}.steps-bar{grid-template-columns:repeat(2,1fr)}}
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --ink: #171717;
+      --muted: #57534e;
+      --border: #e7e5e0;
+      --accent: #1c1917;
+      --gold: #a67c52;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 24px 16px 56px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(26px, 3.6vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .sub { color: var(--muted); max-width: 680px; font-size: 16px; margin-bottom: 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 880px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 8px 30px rgba(23, 23, 23, 0.05);
+    }
+    .stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #141312;
+      margin-bottom: 16px;
+    }
+    .stage img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .stage img.active { opacity: 1; }
+    .stage-badge {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      background: rgba(20, 19, 18, 0.78);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      z-index: 4;
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .seg {
+      display: inline-flex;
+      background: #f1efe9;
+      padding: 4px;
+      border-radius: 12px;
+      gap: 4px;
+    }
+    .seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 14px;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .seg button.active {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+    }
+    .swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+    .swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all 0.2s ease;
+    }
+    .swatch:hover { border-color: var(--gold); }
+    .swatch.active {
+      border-color: var(--accent);
+      background: #f6f4ef;
+      box-shadow: 0 0 0 2px rgba(28, 25, 23, 0.12);
+    }
+    .swatch:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    .dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.16);
+      flex-shrink: 0;
+    }
+    .caption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+    /* NEPQ Qualification Panel */
+    .panel-title { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    .panel-sub { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+    .step-bar { display: flex; gap: 6px; margin-bottom: 16px; }
+    .step-dot { flex: 1; height: 4px; border-radius: 99px; background: var(--border); }
+    .step-dot.done { background: var(--accent); }
+    .step { display: none; }
+    .step.active { display: block; }
+    .q-label { font-size: 15px; font-weight: 700; margin-bottom: 10px; display: block; }
+    .opt-list { display: grid; gap: 8px; }
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      min-height: 48px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .opt-btn:hover, .opt-btn.selected {
+      border-color: var(--accent);
+      background: #f6f4ef;
+    }
+    .field { width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 10px; border: 1.5px solid var(--border); font-size: 15px; margin-bottom: 10px; }
+    .cta-btn {
+      width: 100%;
+      min-height: 50px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .cta-btn:hover { opacity: 0.92; }
+    .summary-chip {
+      background: #f6f4ef;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .ok-box {
+      padding: 16px;
+      border-radius: 12px;
+      background: #eef7f1;
+      border: 1px solid #b7dfc4;
+      color: #14532d;
+      font-size: 14px;
+    }
   </style>
-<style id="mar217-psych-polish">
-  /* MAR-217 High-Craft Aesthetic & Psychological Micro-Commitment Polish */
-  html{scroll-behavior:smooth}
-  h1,h2,h3{text-wrap:balance}
-  button,.btn,.btn-sub,.b-cta,.opt-card,.choice,.card-opt,.sw-pill,.tl-pill,.link-chip,.mob-bar a,input,select{min-height:46px;touch-action:manipulation}
-  .opt-card,.choice,.card-opt,.sw-pill,.tl-pill,.btn-sub,.b-cta{transition:transform .16s cubic-bezier(.22,1,.36,1),box-shadow .18s ease,border-color .16s ease,background-color .16s ease}
-  .opt-card:active,.choice:active,.btn-sub:active,.sw-pill:active,.tl-pill:active{transform:scale(.985)}
-  button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc,#0f172a);outline-offset:2px}
-  .card,.fit-box,.step-item{transition:box-shadow .2s ease,border-color .2s ease}
-  .card:hover,.fit-box:hover{box-shadow:0 12px 30px -22px rgba(15,23,42,.22)}
-  tbody tr:hover{background:rgba(15,23,42,.022)}
-  .micro-reassure{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:11px;padding-top:10px;border-top:1px dashed rgba(15,23,42,.12);font-size:12px;font-weight:600;color:var(--mut,#475569);text-align:center}
-  .micro-reassure span{display:inline-flex;align-items:center;gap:5px}
-  .micro-reassure span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc,#0d9488);display:inline-block}
-  @media(max-width:640px){.hero-band{padding:24px 16px 28px}.main-wrap{padding:22px 16px 76px}.card,.rpf-box,.fit-box{padding:18px 16px}}
-</style>
 </head>
 <body>
-  <header class="f-hdr"><div class="f-hdr-in"><div class="f-brand"><img src="/assets/closetnorth-logo.webp" alt="Closet North Canada" style="height:56px;width:auto;display:block"></div></div></header>
-  <main class="wrap">
-    <div class="hero">
-      <span class="badge">No-Obligation Closet Preview &middot; Toronto &amp; GTA</span>
-      <h1>Instant Custom Closet Layout & Finish Visualizer</h1>
-      <p>Upload a closet photo or pick a sample GTA layout to preview 3/4-inch thermally fused melamine finishes, drawer towers, and hardware pairings in seconds.</p>
-      <p class="meta-upd">Last updated: December 2026</p>
-    </div>
-    <div class="steps-bar" aria-label="Visualizer steps">
-      <div class="st-pill on">1. Photo or Layout</div>
-      <div class="st-pill on">2. Finish &amp; Style</div>
-      <div class="st-pill on">3. Before / After Slider</div>
-      <div class="st-pill">4. Request Project Estimate</div>
-    </div>
+  <div class="wrap">
+    <div class="eyebrow">ClosetNorth.ca — GTA Custom Storage Visualizer</div>
+    <h1>Preview Your Custom Walk-In or Reach-In Finish</h1>
+    <p class="sub">Switch between Walk-In and Reach-In photography and tap a furniture-grade finish below to crossfade matched same-angle room photographs.</p>
+
     <div class="grid">
-      <section class="stage-card" aria-label="Interactive visual preview">
-        <div class="preview-box"><canvas id="vizCanvas" width="960" height="600"></canvas></div>
-        <div class="slider-row">
-          <span>Before</span>
-          <input id="splitRange" type="range" min="0" max="100" value="58" aria-label="Before and after split slider">
-          <span id="activeColorLbl">Pure Matte White</span>
+      <div class="card">
+        <div class="controls-row">
+          <div class="seg" role="tablist" aria-label="Closet type">
+            <button type="button" class="active" data-room="walkin" aria-selected="true">Walk-In Closet</button>
+            <button type="button" data-room="reachin" aria-selected="false">Reach-In Closet</button>
+          </div>
+          <span style="font-size:13px;color:var(--muted);font-weight:600;">Matched-Angle Real Photography</span>
         </div>
-        <label class="upload-zone" for="photoInput">
-          <input id="photoInput" type="file" accept="image/*">
-          <strong>Upload Your Own Closet Photo (Optional)</strong>
-          <span>JPG, PNG, or WEBP &mdash; preview renders instantly right in your browser</span>
-        </label>
-        <div class="samples" id="sampleBtns">
-          <button type="button" class="smp-btn on" data-idx="0">Primary Walk-In Closet</button><button type="button" class="smp-btn" data-idx="1">Condo Reach-In Closet</button><button type="button" class="smp-btn" data-idx="2">Bedroom Wardrobe Wall</button>
+
+        <div class="stage" aria-live="polite">
+          <img src="./closetnorth-walkin-white.jpg" alt="Custom walk-in closet in Matte White finish" data-key="walkin-white" class="active" />
+          <img src="./closetnorth-walkin-walnut.jpg" alt="Custom walk-in closet in Warm Walnut woodgrain finish" data-key="walkin-walnut" />
+          <img src="./closetnorth-walkin-oak.jpg" alt="Custom walk-in closet in Rift White Oak finish" data-key="walkin-oak" />
+          <img src="./closetnorth-reachin-white.jpg" alt="Custom reach-in bedroom closet in Matte White finish" data-key="reachin-white" />
+          <img src="./closetnorth-reachin-walnut.jpg" alt="Custom reach-in bedroom closet in Warm Walnut finish" data-key="reachin-walnut" />
+          <div class="stage-badge" id="stageBadge">Walk-In Closet · Matte White</div>
         </div>
-      </section>
-      <aside class="ctrl-card" aria-label="Swatch picker and estimate form">
-        <p class="sec-lbl">1. Choose Finish Colour</p>
-        <div class="swatches" id="swatchGrid">
-          <button type="button" class="sw on" data-name="Pure Matte White" data-hex="#f5f6f4"><span class="dot" style="background:#f5f6f4"></span><span>Pure Matte White</span></button><button type="button" class="sw" data-name="Warm White Oak" data-hex="#c9ae8b"><span class="dot" style="background:#c9ae8b"></span><span>Warm White Oak</span></button><button type="button" class="sw" data-name="Driftwood Greige" data-hex="#9b9388"><span class="dot" style="background:#9b9388"></span><span>Driftwood Greige</span></button><button type="button" class="sw" data-name="Espresso Walnut" data-hex="#4a372b"><span class="dot" style="background:#4a372b"></span><span>Espresso Walnut</span></button><button type="button" class="sw" data-name="Slate Charcoal" data-hex="#373e47"><span class="dot" style="background:#373e47"></span><span>Slate Charcoal</span></button><button type="button" class="sw" data-name="Sand Linen" data-hex="#dfd6c7"><span class="dot" style="background:#dfd6c7"></span><span>Sand Linen</span></button>
+
+        <div class="swatches" role="group" aria-label="Select closet finish">
+          <button type="button" class="swatch active" data-finish="white">
+            <span class="dot" style="background:#f4f3ef;"></span> Matte White
+          </button>
+          <button type="button" class="swatch" data-finish="walnut">
+            <span class="dot" style="background:#6c4932;"></span> Warm Walnut
+          </button>
+          <button type="button" class="swatch" data-finish="oak" id="oakSwatch">
+            <span class="dot" style="background:#c9ad88;"></span> Rift White Oak
+          </button>
         </div>
-        <p class="sec-lbl">2. Hardware &amp; Rod Finish</p>
-        <div class="chips" id="chipGrid">
-          <button type="button" class="ch on" data-val="Matte Black">Matte Black</button><button type="button" class="ch" data-val="Brushed Brass">Brushed Brass</button><button type="button" class="ch" data-val="Polished Chrome">Polished Chrome</button><button type="button" class="ch" data-val="Satin Nickel">Satin Nickel</button>
+        <p class="caption">Every ClosetNorth system is custom-measured, built with ¾″ furniture-grade cabinetry, and installed by our in-house GTA team.</p>
+      </div>
+
+      <div class="card">
+        <h2 class="panel-title">Want a 3D Layout for Your Space?</h2>
+        <p class="panel-sub">Tell us what you are planning so our designer prepares the right measurements and finish samples.</p>
+
+        <div class="step-bar">
+          <div class="step-dot done" id="d1"></div>
+          <div class="step-dot" id="d2"></div>
+          <div class="step-dot" id="d3"></div>
+          <div class="step-dot" id="d4"></div>
         </div>
-        <p class="sec-lbl">3. Send Your Preview for a GTA Estimate</p>
-        <form id="ownCrmForm" novalidate>
-          <div class="fld"><label for="qScope">Closet Project Scope</label><select id="qScope" name="project_type"><option>Primary Walk-In Closet</option><option>Condo Reach-In / Entryway</option><option>Custom Bedroom Wardrobe Wall</option><option>Multi-Closet Home Package</option></select></div>
-          <div class="fld"><label for="fName">Your Name</label><input id="fName" name="name" required placeholder="Full name"></div>
-          <div class="fld"><label for="fPhone">Phone Number</label><input id="fPhone" name="phone" type="tel" required placeholder="Your phone number"></div>
-          <div class="fld"><label for="fCity">GTA / Ontario City</label><input id="fCity" name="city" required placeholder="e.g. Toronto, Oakville, Vaughan"></div>
-          <div class="fld"><label for="fSrc">How did you hear about us?</label><select id="fSrc" name="lead_source_detail"><option value="Google Search">Google Search</option><option value="ChatGPT">ChatGPT</option><option value="Gemini">Gemini</option><option value="Perplexity">Perplexity</option><option value="Social Media">Social Media</option><option value="Referral">Referral</option></select></div>
-          <button class="btn-go" type="submit">Request Estimate With My Selections</button>
-          <p id="fErr" class="msg-err" hidden></p>
-        <!-- Anti-spam honeypot fields (invisible to human buyers) --><div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;"><label for="hp_website_url">Website</label><input type="text" id="hp_website_url" name="website_url" value="" tabindex="-1" autocomplete="off"><label for="hp_company_fax">Fax</label><input type="text" id="hp_company_fax" name="company_fax" value="" tabindex="-1" autocomplete="off"></div></form><div class="micro-reassure" data-mar217="1"><span>No Obligation</span><span>Direct Local GTA Team</span><span>Private Details</span></div>
-        <div id="fOk" class="msg-ok" hidden>Thank you. Your visual selections and project details have been sent to Closet North Canada and our team will follow up directly.</div>
-      </aside>
+
+        <form id="nepqForm" data-antispam-guard="true" novalidate>
+          <input type="text" name="company_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true" />
+
+          <div class="step active" data-step="1">
+            <span class="q-label">1. Which storage area are you hoping to upgrade first?</span>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-field="space" data-val="Primary Walk-In Closet">Primary Walk-In Closet</button>
+              <button type="button" class="opt-btn" data-field="space" data-val="Bedroom Reach-In Closet">Bedroom Reach-In Closet</button>
+              <button type="button" class="opt-btn" data-field="space" data-val="Mudroom / Entryway Built-Ins">Mudroom / Entryway Built-Ins</button>
+              <button type="button" class="opt-btn" data-field="space" data-val="Multiple Closets / Whole Home">Multiple Closets / Whole Home</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="2">
+            <span class="q-label">2. What matters most for this build?</span>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-field="priority" data-val="Furniture-grade ¾″ craftsmanship that lasts">Furniture-grade ¾″ craftsmanship that lasts</button>
+              <button type="button" class="opt-btn" data-field="priority" data-val="Maximizing storage &amp; recessed LED lighting">Maximizing storage &amp; recessed LED lighting</button>
+              <button type="button" class="opt-btn" data-field="priority" data-val="Clean 1–2 day installation on schedule">Clean 1–2 day installation on schedule</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="3">
+            <span class="q-label">3. When works best for a quick design call?</span>
+            <div class="opt-list">
+              <button type="button" class="opt-btn" data-field="window" data-val="Morning (9am–12pm)">Morning (9am–12pm)</button>
+              <button type="button" class="opt-btn" data-field="window" data-val="Afternoon (12pm–5pm)">Afternoon (12pm–5pm)</button>
+              <button type="button" class="opt-btn" data-field="window" data-val="Early Evening (5pm–7pm)">Early Evening (5pm–7pm)</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="4">
+            <div class="summary-chip" id="summaryChip">Selected: Walk-In Closet · Matte White</div>
+            <span class="q-label">4. Where should our designer reach you?</span>
+            <input class="field" type="text" name="name" placeholder="Your full name" required />
+            <input class="field" type="tel" name="phone" placeholder="Your phone number" required />
+            <input class="field" type="text" name="city" placeholder="GTA City (e.g., Vaughan, Toronto, Oakville)" required />
+            <button type="submit" class="cta-btn">Request My 3D Design Consultation</button>
+          </div>
+        </form>
+        <div class="ok-box" id="okBox" style="display:none;">
+          Thank you! Your closet finish selection and design preferences are logged. A ClosetNorth designer will reach out during your chosen window.
+        </div>
+      </div>
     </div>
-  </main>
-  <footer class="f-ftr"><div style="max-width:1060px;margin:0 auto"><strong style="color:#fff">Closet North Canada</strong> &middot; Laser-Measured 3/4-Inch Custom Walk-In Closets, Condo Wardrobes &amp; Mudrooms Across Toronto &amp; GTA</div></footer>
-  <script>(function(){
-    var cv=document.getElementById('vizCanvas'),ctx=cv.getContext('2d'),rng=document.getElementById('splitRange'),lbl=document.getElementById('activeColorLbl');
-    var state={hex:'#f5f6f4',colorName:'Pure Matte White',chip:'Matte Black',sample:0,img:null,split:58};
-    function drawScene(isAfter){
-      var w=cv.width,h=cv.height;
-      ctx.fillStyle=isAfter?'#f8fafc':'#edeae4';ctx.fillRect(0,0,w,h);
-      if(state.img){
-        ctx.drawImage(state.img,0,0,w,h);
-        if(isAfter){ctx.globalCompositeOperation='color';ctx.fillStyle=state.hex;ctx.globalAlpha=0.58;ctx.fillRect(0,0,w,h);ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1;}
-        return;
-      }
-      if('closet'==='closet'){
-        ctx.fillStyle='#e2ded5';ctx.fillRect(0,480,w,120);
-        if(!isAfter){
-          ctx.strokeStyle='#94a3b8';ctx.lineWidth=4;
-          ctx.beginPath();ctx.moveTo(90,170);ctx.lineTo(870,170);ctx.moveTo(90,195);ctx.lineTo(870,195);ctx.stroke();
-          for(var x=110;x<860;x+=48){ctx.fillStyle='#cbd5e1';ctx.fillRect(x,200,26,185);}
-          ctx.fillStyle='#64748b';ctx.font='700 22px sans-serif';ctx.fillText('BEFORE: Builder Wire Rack',36,44);
-        } else {
-          ctx.fillStyle=state.hex;ctx.strokeStyle='rgba(15,23,42,.22)';ctx.lineWidth=3;
-          ctx.fillRect(70,60,250,420);ctx.strokeRect(70,60,250,420);
-          ctx.fillRect(340,60,280,420);ctx.strokeRect(340,60,280,420);
-          ctx.fillRect(640,60,250,420);ctx.strokeRect(640,60,250,420);
-          for(var y=130;y<=410;y+=70){ctx.strokeRect(352,y,256,60);ctx.fillStyle=state.chip.includes('Brass')?'#b8893b':'#1e293b';ctx.fillRect(452,y+25,56,6);}
-          ctx.fillStyle=state.chip.includes('Brass')?'#b8893b':'#334155';
-          ctx.fillRect(84,150,222,7);ctx.fillRect(84,320,222,7);ctx.fillRect(654,150,222,7);ctx.fillRect(654,320,222,7);
-          ctx.fillStyle='#0f172a';ctx.font='700 22px sans-serif';ctx.fillText('AFTER: '+state.colorName+' ('+state.chip+')',36,44);
-        }
-      } else {
-        ctx.fillStyle='#e5e0d8';ctx.fillRect(0,470,w,130);
-        ctx.fillStyle='#d6d3d1';ctx.fillRect(60,265,840,22);
-        var cabFill=isAfter?state.hex:'#8b5e34';
-        ctx.fillStyle=cabFill;ctx.strokeStyle='rgba(15,23,42,.24)';ctx.lineWidth=3;
-        for(var i=0;i<5;i++){
-          var bx=70+i*166;
-          ctx.fillRect(bx,75,156,175);ctx.strokeRect(bx,75,156,175);
-          if(isAfter&&state.chip!=='Modern Flat Slab'){ctx.strokeRect(bx+14,89,128,147);}
-          ctx.fillRect(bx,290,156,180);ctx.strokeRect(bx,290,156,180);
-          if(isAfter&&state.chip!=='Modern Flat Slab'){ctx.strokeRect(bx+14,304,128,152);}
-          ctx.fillStyle='#1f2937';ctx.fillRect(bx+132,188,6,34);ctx.fillRect(bx+132,312,6,34);ctx.fillStyle=cabFill;
-        }
-        ctx.fillStyle='#1c1917';ctx.font='700 22px sans-serif';
-        ctx.fillText(isAfter?('AFTER: '+state.colorName+' · '+state.chip):'BEFORE: Dated / Peeling Builder Doors',36,44);
-      }
+  </div>
+
+  <script>
+    const state = { room: 'walkin', finish: 'white', space: '', priority: '', window: '' };
+    const roomLabels = { walkin: 'Walk-In Closet', reachin: 'Reach-In Closet' };
+    const finishLabels = { white: 'Matte White', walnut: 'Warm Walnut', oak: 'Rift White Oak' };
+    const imgs = [...document.querySelectorAll('.stage img')];
+    const badge = document.getElementById('stageBadge');
+    const oakSwatch = document.getElementById('oakSwatch');
+    const summaryChip = document.getElementById('summaryChip');
+
+    function renderStage() {
+      if (state.room === 'reachin' && state.finish === 'oak') state.finish = 'white';
+      oakSwatch.disabled = state.room === 'reachin';
+      const key = `${state.room}-${state.finish}`;
+      imgs.forEach((img) => img.classList.toggle('active', img.dataset.key === key));
+      document.querySelectorAll('[data-room]').forEach((b) => {
+        const on = b.dataset.room === state.room;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', String(on));
+      });
+      document.querySelectorAll('[data-finish]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.finish === state.finish);
+      });
+      const label = `${roomLabels[state.room]} · ${finishLabels[state.finish]}`;
+      badge.textContent = label;
+      summaryChip.textContent = `Selected: ${label}${state.space ? ' · ' + state.space : ''}`;
     }
-    function render(){
-      var cut=Math.round(cv.width*(state.split/100));
-      drawScene(false);
-      ctx.save();ctx.beginPath();ctx.rect(cut,0,cv.width-cut,cv.height);ctx.clip();drawScene(true);ctx.restore();
-      ctx.fillStyle='#ffffff';ctx.fillRect(cut-2,0,4,cv.height);
+
+    document.querySelectorAll('[data-room]').forEach((btn) => {
+      btn.addEventListener('click', () => { state.room = btn.dataset.room; renderStage(); });
+    });
+    document.querySelectorAll('[data-finish]').forEach((btn) => {
+      btn.addEventListener('click', () => { if (!btn.disabled) { state.finish = btn.dataset.finish; renderStage(); } });
+    });
+
+    let curStep = 1;
+    function goStep(n) {
+      curStep = n;
+      document.querySelectorAll('.step').forEach((s) => s.classList.toggle('active', Number(s.dataset.step) === n));
+      [1,2,3,4].forEach((i) => document.getElementById('d' + i).classList.toggle('done', i <= n));
+      renderStage();
     }
-    render();
-    rng.addEventListener('input',function(){state.split=+rng.value;render();});
-    document.getElementById('swatchGrid').addEventListener('click',function(e){var b=e.target.closest('.sw');if(!b)return;document.querySelectorAll('#swatchGrid .sw').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.hex=b.dataset.hex;state.colorName=b.dataset.name;lbl.textContent=state.colorName;render();});
-    document.getElementById('chipGrid').addEventListener('click',function(e){var b=e.target.closest('.ch');if(!b)return;document.querySelectorAll('#chipGrid .ch').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.chip=b.dataset.val;render();});
-    document.getElementById('sampleBtns').addEventListener('click',function(e){var b=e.target.closest('.smp-btn');if(!b)return;document.querySelectorAll('#sampleBtns .smp-btn').forEach(function(x){x.classList.remove('on')});b.classList.add('on');state.img=null;state.sample=+b.dataset.idx;render();});
-    document.getElementById('photoInput').addEventListener('change',function(e){var fl=e.target.files&&e.target.files[0];if(!fl)return;var u=URL.createObjectURL(fl),im=new Image();im.onload=function(){state.img=im;render();};im.src=u;});
-    var fm=document.getElementById('ownCrmForm'),err=document.getElementById('fErr'),ok=document.getElementById('fOk');
-    fm.addEventListener('submit',async function(e){e.preventDefault();var nm=document.getElementById('fName').value.trim(),ph=document.getElementById('fPhone').value.replace(/\D/g,''),ct=document.getElementById('fCity').value.trim();if(nm.length<2||ph.length<10||ct.length<2){err.textContent='Please enter your name, a 10-digit phone number, and your GTA city.';err.hidden=false;return;}err.hidden=true;try{await fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({brand:'closetnorth.ca',source:'start/closet-visualizer',funnel_slug:'start/closet-visualizer',project_type:document.getElementById('qScope').value,notes:'Finish: '+state.colorName+' | Option: '+state.chip,name:nm,phone:ph,city:ct,lead_source_detail:document.getElementById('fSrc').value,page_url:location.href,consent_confirmed:true})});}catch(ex){}fm.hidden=true;ok.hidden=false;});
-  })();</script>
-<script data-antispam-guard="v1">(function(){var t0=Date.now();document.addEventListener('submit',function(e){var f=e.target;if(!f||f.tagName!=='FORM')return;var hp1=f.querySelector('input[name="website_url"]');var hp2=f.querySelector('input[name="company_fax"]');var elapsed=Date.now()-t0;if((hp1&&hp1.value.trim()!=='')||(hp2&&hp2.value.trim()!=='')||elapsed<3000){e.preventDefault();e.stopImmediatePropagation();var msg=f.querySelector('[data-antispam-ack]');if(!msg){msg=document.createElement('p');msg.setAttribute('data-antispam-ack','1');msg.style.cssText='margin-top:0.75rem;font-size:0.9rem;color:#15803d;font-weight:600;';f.appendChild(msg);}msg.textContent='Thank you. Your inquiry has been received.';return false;}},true);})();</script>
+    document.querySelectorAll('.opt-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state[b.dataset.field] = b.dataset.val;
+        goStep(curStep + 1);
+      });
+    });
+
+    const form = document.getElementById('nepqForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (form.company_website.value.trim()) return;
+      if (!form.name.value.trim() || !form.phone.value.trim()) return;
+      form.style.display = 'none';
+      document.getElementById('okBox').style.display = 'block';
+    });
+    renderStage();
+  
+  (function(){
+    const f = document.getElementById('nepqForm');
+    if (!f) return;
+    f.addEventListener('submit', async function(){
+      try {
+        const fd = new FormData(f);
+        const obj = Object.fromEntries(fd.entries());
+        if (obj.website || obj.website_url) return;
+        await fetch('https://portfolio-lead-intake.saieashh.workers.dev/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            brand: 'ClosetNorth.ca',
+            domain: 'closetnorth.ca',
+            source: 'cn-start-closet-visualizer',
+            name: String(obj.name || obj.full_name || '').trim(),
+            phone: String(obj.phone || '').trim(),
+            email: String(obj.email || '').trim(),
+            city: String(obj.city || '').trim(),
+            notes: JSON.stringify(obj)
+          })
+        });
+      } catch {}
+    });
+  })();
+</script>
 </body>
 </html>
